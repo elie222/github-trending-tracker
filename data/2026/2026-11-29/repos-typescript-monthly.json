@@ -722,6 +722,245 @@
           "starsLabel": "this month"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-11-29T18:24:24.019Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=monthly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "milind-soni/OpenMausBot",
+          "url": "https://github.com/milind-soni/OpenMausBot",
+          "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+          "language": "TypeScript",
+          "stars": 29030,
+          "forks": 4124,
+          "starsToday": 23013,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 2,
+          "name": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "language": "TypeScript",
+          "stars": 83723,
+          "forks": 14705,
+          "starsToday": 52086,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 3,
+          "name": "thedotmack/claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+          "language": "TypeScript",
+          "stars": 120608,
+          "forks": 10494,
+          "starsToday": 17127,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 4,
+          "name": "backnotprop/plannotator",
+          "url": "https://github.com/backnotprop/plannotator",
+          "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+          "language": "TypeScript",
+          "stars": 15665,
+          "forks": 1494,
+          "starsToday": 5859,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 5,
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "language": "TypeScript",
+          "stars": 14204,
+          "forks": 1748,
+          "starsToday": 5210,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 6,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 92548,
+          "forks": 8650,
+          "starsToday": 17828,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 7,
+          "name": "JetBrains/thinkrail",
+          "url": "https://github.com/JetBrains/thinkrail",
+          "description": "ThinkRail is the agentic IDE that gets better every time you use it",
+          "language": "TypeScript",
+          "stars": 8495,
+          "forks": 544,
+          "starsToday": 3807,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 8,
+          "name": "CopilotKit/OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot",
+          "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+          "language": "TypeScript",
+          "stars": 13990,
+          "forks": 1755,
+          "starsToday": 6395,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 9,
+          "name": "vercel-labs/skills",
+          "url": "https://github.com/vercel-labs/skills",
+          "description": "The open agent skills tool - npx skills",
+          "language": "TypeScript",
+          "stars": 41372,
+          "forks": 3681,
+          "starsToday": 4396,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 10,
+          "name": "remotion-dev/remotion",
+          "url": "https://github.com/remotion-dev/remotion",
+          "description": "🎥 Make videos programmatically with React",
+          "language": "TypeScript",
+          "stars": 76531,
+          "forks": 6585,
+          "starsToday": 8003,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 11,
+          "name": "tashfeenahmed/freellmapi",
+          "url": "https://github.com/tashfeenahmed/freellmapi",
+          "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+          "language": "TypeScript",
+          "stars": 60112,
+          "forks": 8720,
+          "starsToday": 16890,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 12,
+          "name": "gitroomhq/postiz-app",
+          "url": "https://github.com/gitroomhq/postiz-app",
+          "description": "📨 The ultimate agentic social media scheduling tool 🤖",
+          "language": "TypeScript",
+          "stars": 42655,
+          "forks": 8184,
+          "starsToday": 2824,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 13,
+          "name": "QwenLM/qwen-code",
+          "url": "https://github.com/QwenLM/qwen-code",
+          "description": "An open-source AI coding agent that lives in your terminal.",
+          "language": "TypeScript",
+          "stars": 31033,
+          "forks": 3598,
+          "starsToday": 2386,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 14,
+          "name": "LibreSpark/LibreTV",
+          "url": "https://github.com/LibreSpark/LibreTV",
+          "description": "一分钟搭建影视站，支持Docker等部署方式",
+          "language": "TypeScript",
+          "stars": 26176,
+          "forks": 31844,
+          "starsToday": 3733,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 15,
+          "name": "ranxianglei/billion-context",
+          "url": "https://github.com/ranxianglei/billion-context",
+          "description": "A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K context is enough), billion-context is all you need .",
+          "language": "TypeScript",
+          "stars": 8716,
+          "forks": 711,
+          "starsToday": 5513,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 16,
+          "name": "lobehub/lobehub",
+          "url": "https://github.com/lobehub/lobehub",
+          "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+          "language": "TypeScript",
+          "stars": 86260,
+          "forks": 16374,
+          "starsToday": 2929,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 17,
+          "name": "ag-ui-protocol/ag-ui",
+          "url": "https://github.com/ag-ui-protocol/ag-ui",
+          "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+          "language": "TypeScript",
+          "stars": 22143,
+          "forks": 2204,
+          "starsToday": 5240,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 18,
+          "name": "github/docs",
+          "url": "https://github.com/github/docs",
+          "description": "The open-source repo for docs.github.com",
+          "language": "TypeScript",
+          "stars": 21579,
+          "forks": 69798,
+          "starsToday": 787,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 19,
+          "name": "anthropics/sandbox-runtime",
+          "url": "https://github.com/anthropics/sandbox-runtime",
+          "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+          "language": "TypeScript",
+          "stars": 7327,
+          "forks": 670,
+          "starsToday": 523,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 20,
+          "name": "google-gemini/gemini-cli",
+          "url": "https://github.com/google-gemini/gemini-cli",
+          "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+          "language": "TypeScript",
+          "stars": 109368,
+          "forks": 15040,
+          "starsToday": 1214,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 21,
+          "name": "elie222/rakazo",
+          "url": "https://github.com/elie222/rakazo",
+          "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+          "language": "TypeScript",
+          "stars": 10187,
+          "forks": 1827,
+          "starsToday": 4054,
+          "starsLabel": "this month"
+        }
+      ]
     }
   ],
   "best": [
