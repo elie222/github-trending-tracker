@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:29:39.198Z",
+  "updatedAt": "2026-11-30T18:27:29.847Z",
   "since": "2024-11-17",
   "sinceLabel": "November 2024",
   "sinceShort": "Nov 2024",
@@ -6699,11 +6699,11 @@
     },
     {
       "date": "2026-11-30",
-      "ts": null,
+      "ts": 18,
       "all": null,
       "tsKnown": true,
       "allKnown": true,
-      "tsRepo": null,
+      "tsRepo": "elie222/rakazo",
       "allRepo": null
     }
   ],
@@ -6711,12 +6711,12 @@
     "ts": {
       "daysAtOne": 75,
       "top10": 322,
-      "onList": 431,
+      "onList": 432,
       "longestOneStreak": 8,
       "longestOnListStreak": 54,
-      "currentStreak": 0,
+      "currentStreak": 1,
       "best": 1,
-      "today": null,
+      "today": 18,
       "todayKnown": true
     },
     "all": {
