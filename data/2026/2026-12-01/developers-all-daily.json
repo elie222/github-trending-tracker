@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "list": "developers",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-01T00:59:00.612Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "SaladDay",
+          "name": "SaladDay",
+          "url": "https://github.com/SaladDay",
+          "featuredRepo": {
+            "name": "SaladDay/cc-switch-cli",
+            "url": "https://github.com/SaladDay/cc-switch-cli",
+            "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI."
+          }
+        },
+        {
+          "rank": 2,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        },
+        {
+          "rank": 3,
+          "username": "ruvnet",
+          "name": "rUv",
+          "url": "https://github.com/ruvnet",
+          "featuredRepo": {
+            "name": "ruvnet/RuView",
+            "url": "https://github.com/ruvnet/RuView",
+            "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a …"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "colbymchenry",
+          "name": "Colby Mchenry",
+          "url": "https://github.com/colbymchenry",
+          "featuredRepo": {
+            "name": "colbymchenry/codegraph",
+            "url": "https://github.com/colbymchenry/codegraph",
+            "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilo…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "maziyarpanahi",
+          "name": "Maziyar Panahi",
+          "url": "https://github.com/maziyarpanahi",
+          "featuredRepo": {
+            "name": "maziyarpanahi/openmed",
+            "url": "https://github.com/maziyarpanahi/openmed",
+            "description": "Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed P…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "mattzcarey",
+          "name": "Matt",
+          "url": "https://github.com/mattzcarey",
+          "featuredRepo": {
+            "name": "mattzcarey/everystate",
+            "url": "https://github.com/mattzcarey/everystate",
+            "description": "lightning fast, formal verification engine"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "poteto",
+          "name": "lauren",
+          "url": "https://github.com/poteto",
+          "featuredRepo": {
+            "name": "poteto/hiring-without-whiteboards",
+            "url": "https://github.com/poteto/hiring-without-whiteboards",
+            "description": "⭐️ Companies that don't have a broken hiring process"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "Gaurav-Gosain",
+          "name": "Gaurav Gosain",
+          "url": "https://github.com/Gaurav-Gosain",
+          "featuredRepo": {
+            "name": "Gaurav-Gosain/tuios",
+            "url": "https://github.com/Gaurav-Gosain/tuios",
+            "description": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox …"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "DeusData",
+          "name": "Martin Vogel",
+          "url": "https://github.com/DeusData",
+          "featuredRepo": {
+            "name": "DeusData/codebase-memory-mcp",
+            "url": "https://github.com/DeusData/codebase-memory-mcp",
+            "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP too…"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "zcbenz",
+          "name": "Cheng",
+          "url": "https://github.com/zcbenz",
+          "featuredRepo": null
+        },
+        {
+          "rank": 11,
+          "username": "hannesrudolph",
+          "name": "Hannes Rudolph",
+          "url": "https://github.com/hannesrudolph",
+          "featuredRepo": {
+            "name": "hannesrudolph/mcp-ragdocs",
+            "url": "https://github.com/hannesrudolph/mcp-ragdocs",
+            "description": "An MCP server implementation that provides tools for retrieving and processing documentation through vector search, enabling AI assistant…"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "odykyi",
+          "name": "odykyi",
+          "url": "https://github.com/odykyi",
+          "featuredRepo": null
+        },
+        {
+          "rank": 13,
+          "username": "addyosmani",
+          "name": "Addy Osmani",
+          "url": "https://github.com/addyosmani",
+          "featuredRepo": {
+            "name": "addyosmani/agent-skills",
+            "url": "https://github.com/addyosmani/agent-skills",
+            "description": "Production-grade engineering skills for AI coding agents."
+          }
+        },
+        {
+          "rank": 14,
+          "username": "gtsteffaniak",
+          "name": "Graham Steffaniak",
+          "url": "https://github.com/gtsteffaniak",
+          "featuredRepo": {
+            "name": "gtsteffaniak/filebrowser",
+            "url": "https://github.com/gtsteffaniak/filebrowser",
+            "description": "📂 Web File Browser"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "evereq",
+          "name": "Ruslan Konviser",
+          "url": "https://github.com/evereq",
+          "featuredRepo": null
+        },
+        {
+          "rank": 16,
+          "username": "777genius",
+          "name": "Илия",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss, agents are your team. They handle tasks on their own, message each other, and review each other's work. You just watch t…"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "dannote",
+          "name": "Danila Poyarkov",
+          "url": "https://github.com/dannote",
+          "featuredRepo": {
+            "name": "dannote/pi-ios",
+            "url": "https://github.com/dannote/pi-ios",
+            "description": "Pi coding agent for iOS - native Bun + Ghostty terminal"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "devswha",
+          "name": "Hako",
+          "url": "https://github.com/devswha",
+          "featuredRepo": {
+            "name": "devswha/ovis",
+            "url": "https://github.com/devswha/ovis",
+            "description": "Ovis (formerly herdr web UI): free, open-source browser and phone client for herdr. Chat and live terminal for Claude Code, Codex and eve…"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "esengine",
+          "name": "YHH",
+          "url": "https://github.com/esengine",
+          "featuredRepo": {
+            "name": "esengine/DeepSeek-Reasonix",
+            "url": "https://github.com/esengine/DeepSeek-Reasonix",
+            "description": "A reliable coding agent for complex software engineering tasks."
+          }
+        },
+        {
+          "rank": 20,
+          "username": "shiaho777",
+          "name": "shiaho",
+          "url": "https://github.com/shiaho777",
+          "featuredRepo": {
+            "name": "shiaho777/web-to-app",
+            "url": "https://github.com/shiaho777/web-to-app",
+            "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "behdad",
+          "name": "Behdad Esfahbod",
+          "url": "https://github.com/behdad",
+          "featuredRepo": {
+            "name": "behdad/cu2qu-paper",
+            "url": "https://github.com/behdad/cu2qu-paper",
+            "description": "Accompaniment for https://behdad.org/doc/cu2qu"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "morluto",
+          "name": "morluto",
+          "url": "https://github.com/morluto",
+          "featuredRepo": {
+            "name": "morluto/rea",
+            "url": "https://github.com/morluto/rea",
+            "description": "Reverse engineer anything with agents, from app behavior down to native binaries."
+          }
+        },
+        {
+          "rank": 23,
+          "username": "vshulcz",
+          "name": "Vlad Shulcz",
+          "url": "https://github.com/vshulcz",
+          "featuredRepo": {
+            "name": "vshulcz/deja-vu",
+            "url": "https://github.com/vshulcz/deja-vu",
+            "description": "Claude Code, Codex & Cursor memory — local MCP memory, session history search & coding agent handoff."
+          }
+        },
+        {
+          "rank": 24,
+          "username": "chenyme",
+          "name": "Chenyme",
+          "url": "https://github.com/chenyme",
+          "featuredRepo": {
+            "name": "chenyme/grok2api",
+            "url": "https://github.com/chenyme/grok2api",
+            "description": "Multi-account API gateway for Grok Build, Grok Web, and Grok Console"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "zpoint",
+          "name": "zpoint",
+          "url": "https://github.com/zpoint",
+          "featuredRepo": {
+            "name": "zpoint/vibe-seller",
+            "url": "https://github.com/zpoint/vibe-seller",
+            "description": "跨境卖家的 AI 自动化框架（支持亚马逊、Noon、美客多、千牛等平台，紫鸟、稳卖、比特、悦互联、AdsPower、HubStudio、Chrome 等浏览器），自由接入任意大模型(AI automation framework for cross-border selle…"
+          }
+        }
+      ]
+    }
+  ],
+  "best": []
+}
