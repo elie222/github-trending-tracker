@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "list": "developers",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-02T02:52:40.830Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        },
+        {
+          "rank": 2,
+          "username": "SaladDay",
+          "name": "SaladDay",
+          "url": "https://github.com/SaladDay",
+          "featuredRepo": {
+            "name": "SaladDay/cc-switch-cli",
+            "url": "https://github.com/SaladDay/cc-switch-cli",
+            "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI."
+          }
+        },
+        {
+          "rank": 3,
+          "username": "tiensonqin",
+          "name": "Tienson Qin",
+          "url": "https://github.com/tiensonqin",
+          "featuredRepo": null
+        },
+        {
+          "rank": 4,
+          "username": "colbymchenry",
+          "name": "Colby Mchenry",
+          "url": "https://github.com/colbymchenry",
+          "featuredRepo": {
+            "name": "colbymchenry/codegraph",
+            "url": "https://github.com/colbymchenry/codegraph",
+            "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilo…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "mattzcarey",
+          "name": "Matt",
+          "url": "https://github.com/mattzcarey",
+          "featuredRepo": {
+            "name": "mattzcarey/everystate",
+            "url": "https://github.com/mattzcarey/everystate",
+            "description": "lightning fast, formal verification engine"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "ruvnet",
+          "name": "rUv",
+          "url": "https://github.com/ruvnet",
+          "featuredRepo": {
+            "name": "ruvnet/RuView",
+            "url": "https://github.com/ruvnet/RuView",
+            "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a …"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "gtsteffaniak",
+          "name": "Graham Steffaniak",
+          "url": "https://github.com/gtsteffaniak",
+          "featuredRepo": {
+            "name": "gtsteffaniak/filebrowser",
+            "url": "https://github.com/gtsteffaniak/filebrowser",
+            "description": "📂 Web File Browser"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "simonklee",
+          "name": "Simon Klee",
+          "url": "https://github.com/simonklee",
+          "featuredRepo": {
+            "name": "simonklee/opencode-native-preview",
+            "url": "https://github.com/simonklee/opencode-native-preview",
+            "description": "OpenCode Native CLI Preview builds"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "dogancanbakir",
+          "name": "Dogan Can Bakir",
+          "url": "https://github.com/dogancanbakir",
+          "featuredRepo": null
+        },
+        {
+          "rank": 10,
+          "username": "vshulcz",
+          "name": "Vlad Shulcz",
+          "url": "https://github.com/vshulcz",
+          "featuredRepo": {
+            "name": "vshulcz/deja-vu",
+            "url": "https://github.com/vshulcz/deja-vu",
+            "description": "Claude Code, Codex & Cursor memory — local MCP memory, session history search & coding agent handoff."
+          }
+        },
+        {
+          "rank": 11,
+          "username": "mwbrooks",
+          "name": "Michael Brooks",
+          "url": "https://github.com/mwbrooks",
+          "featuredRepo": {
+            "name": "mwbrooks/michaelbrooks.ca",
+            "url": "https://github.com/mwbrooks/michaelbrooks.ca",
+            "description": "Website for michaelbrooks.ca"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "devswha",
+          "name": "Hako",
+          "url": "https://github.com/devswha",
+          "featuredRepo": {
+            "name": "devswha/ovis",
+            "url": "https://github.com/devswha/ovis",
+            "description": "Ovis (formerly herdr web UI): free, open-source browser and phone client for herdr. Chat and live terminal for Claude Code, Codex and eve…"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "odykyi",
+          "name": "odykyi",
+          "url": "https://github.com/odykyi",
+          "featuredRepo": null
+        },
+        {
+          "rank": 14,
+          "username": "maziyarpanahi",
+          "name": "Maziyar Panahi",
+          "url": "https://github.com/maziyarpanahi",
+          "featuredRepo": {
+            "name": "maziyarpanahi/openmed",
+            "url": "https://github.com/maziyarpanahi/openmed",
+            "description": "Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed P…"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "lalalune",
+          "name": "Shaw",
+          "url": "https://github.com/lalalune",
+          "featuredRepo": {
+            "name": "lalalune/vibestack",
+            "url": "https://github.com/lalalune/vibestack",
+            "description": "Ship apps. Not slop."
+          }
+        },
+        {
+          "rank": 16,
+          "username": "emilk",
+          "name": "Emil Ernerfeldt",
+          "url": "https://github.com/emilk",
+          "featuredRepo": {
+            "name": "emilk/egui",
+            "url": "https://github.com/emilk/egui",
+            "description": "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "agalwood",
+          "name": "Dr_rOot",
+          "url": "https://github.com/agalwood",
+          "featuredRepo": {
+            "name": "agalwood/Motrix",
+            "url": "https://github.com/agalwood/Motrix",
+            "description": "A full-featured download manager."
+          }
+        },
+        {
+          "rank": 18,
+          "username": "joaomdmoura",
+          "name": "João Moura",
+          "url": "https://github.com/joaomdmoura",
+          "featuredRepo": null
+        },
+        {
+          "rank": 19,
+          "username": "LoopGlitch26",
+          "name": "LoopGlitch26",
+          "url": "https://github.com/LoopGlitch26",
+          "featuredRepo": null
+        },
+        {
+          "rank": 20,
+          "username": "rasbt",
+          "name": "Sebastian Raschka",
+          "url": "https://github.com/rasbt",
+          "featuredRepo": {
+            "name": "rasbt/LLMs-from-scratch",
+            "url": "https://github.com/rasbt/LLMs-from-scratch",
+            "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "zpoint",
+          "name": "zpoint",
+          "url": "https://github.com/zpoint",
+          "featuredRepo": {
+            "name": "zpoint/vibe-seller",
+            "url": "https://github.com/zpoint/vibe-seller",
+            "description": "跨境卖家的 AI 自动化框架（支持亚马逊、Noon、美客多、千牛等平台，紫鸟、稳卖、比特、悦互联、AdsPower、HubStudio、Chrome 等浏览器），自由接入任意大模型(AI automation framework for cross-border selle…"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "chenyme",
+          "name": "Chenyme",
+          "url": "https://github.com/chenyme",
+          "featuredRepo": {
+            "name": "chenyme/grok2api",
+            "url": "https://github.com/chenyme/grok2api",
+            "description": "Multi-account API gateway for Grok Build, Grok Web, and Grok Console"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "zts212653",
+          "name": "Lysander Su",
+          "url": "https://github.com/zts212653",
+          "featuredRepo": {
+            "name": "zts212653/clowder-ai",
+            "url": "https://github.com/zts212653/clowder-ai",
+            "description": "Build AI teams, not just agents. Hard rails, soft power, shared mission."
+          }
+        },
+        {
+          "rank": 24,
+          "username": "eric8810",
+          "name": "scotares",
+          "url": "https://github.com/eric8810",
+          "featuredRepo": {
+            "name": "eric8810/rutis",
+            "url": "https://github.com/eric8810/rutis",
+            "description": "Cordis core paradigm in idiomatic Rust: five-pillar kernel + minimal agent framework on the aimux LanguageModel seam"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "irvinebroque",
+          "name": "Brendan Irvine-Broque",
+          "url": "https://github.com/irvinebroque",
+          "featuredRepo": {
+            "name": "irvinebroque/poppy-demo",
+            "url": "https://github.com/irvinebroque/poppy-demo",
+            "description": null
+          }
+        }
+      ]
+    }
+  ],
+  "best": []
+}
