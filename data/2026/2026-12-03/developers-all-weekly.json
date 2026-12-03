@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "list": "developers",
+  "language": "all",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending/developers?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-03T07:40:37.000Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "SaladDay",
+          "name": "SaladDay",
+          "url": "https://github.com/SaladDay",
+          "featuredRepo": {
+            "name": "SaladDay/cc-switch-cli",
+            "url": "https://github.com/SaladDay/cc-switch-cli",
+            "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI."
+          }
+        },
+        {
+          "rank": 2,
+          "username": "t8y2",
+          "name": "t8y2",
+          "url": "https://github.com/t8y2",
+          "featuredRepo": {
+            "name": "t8y2/dbx",
+            "url": "https://github.com/t8y2/dbx",
+            "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, a…"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "cbcoutinho",
+          "name": "Chris Coutinho",
+          "url": "https://github.com/cbcoutinho",
+          "featuredRepo": {
+            "name": "cbcoutinho/nextcloud-mcp-server",
+            "url": "https://github.com/cbcoutinho/nextcloud-mcp-server",
+            "description": "Nextcloud MCP Server"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "MervinPraison",
+          "name": "Mervin Praison",
+          "url": "https://github.com/MervinPraison",
+          "featuredRepo": {
+            "name": "MervinPraison/PraisonAI",
+            "url": "https://github.com/MervinPraison/PraisonAI",
+            "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that …"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "jackulau",
+          "name": "Jack Lau",
+          "url": "https://github.com/jackulau",
+          "featuredRepo": {
+            "name": "jackulau/coding.sh",
+            "url": "https://github.com/jackulau/coding.sh",
+            "description": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost."
+          }
+        },
+        {
+          "rank": 6,
+          "username": "yairm210",
+          "name": "Yair Morgenstern",
+          "url": "https://github.com/yairm210",
+          "featuredRepo": {
+            "name": "yairm210/Unciv",
+            "url": "https://github.com/yairm210/Unciv",
+            "description": "Open-source Android/Desktop remake of Civ V"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        },
+        {
+          "rank": 8,
+          "username": "mvanhorn",
+          "name": "Matt Van Horn",
+          "url": "https://github.com/mvanhorn",
+          "featuredRepo": {
+            "name": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "hannesrudolph",
+          "name": "Hannes Rudolph",
+          "url": "https://github.com/hannesrudolph",
+          "featuredRepo": {
+            "name": "hannesrudolph/openclaw",
+            "url": "https://github.com/hannesrudolph/openclaw",
+            "description": "Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "hypery11",
+          "name": "hypery11",
+          "url": "https://github.com/hypery11",
+          "featuredRepo": {
+            "name": "hypery11/flipper-tesla-fsd",
+            "url": "https://github.com/hypery11/flipper-tesla-fsd",
+            "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN captu…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "ccch1mneyyy",
+          "name": "Chimney",
+          "url": "https://github.com/ccch1mneyyy",
+          "featuredRepo": {
+            "name": "ccch1mneyyy/dsh-Go",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "777genius",
+          "name": "Илия",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss, agents are your team. They handle tasks on their own, message each other, and review each other's work. You just watch t…"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "p-e-w",
+          "name": "Philipp Emanuel Weidmann",
+          "url": "https://github.com/p-e-w",
+          "featuredRepo": {
+            "name": "p-e-w/heretic",
+            "url": "https://github.com/p-e-w/heretic",
+            "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "Deicyde",
+          "name": "Jack McCarthy",
+          "url": "https://github.com/Deicyde",
+          "featuredRepo": {
+            "name": "Deicyde/diophantine-z-q",
+            "url": "https://github.com/Deicyde/diophantine-z-q",
+            "description": "WIP Lean 4 formalization of Elliot Glazer's 'Z is Diophantine in Q' Manuscript"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "tiensonqin",
+          "name": "Tienson Qin",
+          "url": "https://github.com/tiensonqin",
+          "featuredRepo": null
+        },
+        {
+          "rank": 16,
+          "username": "mxsm",
+          "name": "mxsm",
+          "url": "https://github.com/mxsm",
+          "featuredRepo": {
+            "name": "mxsm/rocketmq-rust",
+            "url": "https://github.com/mxsm/rocketmq-rust",
+            "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI…"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "yetone",
+          "name": "yetone",
+          "url": "https://github.com/yetone",
+          "featuredRepo": {
+            "name": "yetone/magpie",
+            "url": "https://github.com/yetone/magpie",
+            "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Cod…"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "tobi",
+          "name": "Tobias Lütke",
+          "url": "https://github.com/tobi",
+          "featuredRepo": {
+            "name": "tobi/qmd",
+            "url": "https://github.com/tobi/qmd",
+            "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "RockChinQ",
+          "name": "🍪",
+          "url": "https://github.com/RockChinQ",
+          "featuredRepo": {
+            "name": "RockChinQ/free-one-api",
+            "url": "https://github.com/RockChinQ/free-one-api",
+            "description": "LLM 逆向工程接口管理 | 通过标准 OpenAI API 访问 ChatGPT / gpt4free / Bard / Claude / HuggingChat / 通义千问 等 AI 的破解版 || ChatGPT reverse engineering API ma…"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "Wei-Shaw",
+          "name": "Wesley Liddick",
+          "url": "https://github.com/Wei-Shaw",
+          "featuredRepo": {
+            "name": "Wei-Shaw/sub2api",
+            "url": "https://github.com/Wei-Shaw/sub2api",
+            "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "rasbt",
+          "name": "Sebastian Raschka",
+          "url": "https://github.com/rasbt",
+          "featuredRepo": {
+            "name": "rasbt/LLMs-from-scratch",
+            "url": "https://github.com/rasbt/LLMs-from-scratch",
+            "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "TimeToBuildBob",
+          "name": "Bob",
+          "url": "https://github.com/TimeToBuildBob",
+          "featuredRepo": null
+        },
+        {
+          "rank": 24,
+          "username": "DouweM",
+          "name": "Douwe Maan",
+          "url": "https://github.com/DouweM",
+          "featuredRepo": {
+            "name": "DouweM/ai-harness-course",
+            "url": "https://github.com/DouweM/ai-harness-course",
+            "description": "Harness engineering with Pydantic AI: an interactive course"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "odykyi",
+          "name": "odykyi",
+          "url": "https://github.com/odykyi",
+          "featuredRepo": {
+            "name": "odykyi/javascript-idiosyncrasies",
+            "url": "https://github.com/odykyi/javascript-idiosyncrasies",
+            "description": "A bunch of Javascript idiosyncrasies to beginners."
+          }
+        }
+      ]
+    }
+  ],
+  "best": []
+}
