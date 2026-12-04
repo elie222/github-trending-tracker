@@ -189,6 +189,124 @@
           "starsLabel": "today"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-04T20:56:52.955Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars": 339413,
+          "forks": 28666,
+          "starsToday": 743,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "language": "C++",
+          "stars": 90986,
+          "forks": 39496,
+          "starsToday": 47,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 17075,
+          "forks": 1176,
+          "starsToday": 222,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "description": null,
+          "language": "Python",
+          "stars": 20351,
+          "forks": 2934,
+          "starsToday": 291,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "Universidade-Livre/ciencia-da-computacao",
+          "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+          "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+          "language": null,
+          "stars": 21281,
+          "forks": 1725,
+          "starsToday": 58,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "ravindu644/Droidspaces-OSS",
+          "url": "https://github.com/ravindu644/Droidspaces-OSS",
+          "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+          "language": "Kotlin",
+          "stars": 3030,
+          "forks": 338,
+          "starsToday": 134,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars": 31271,
+          "forks": 2545,
+          "starsToday": 102,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 21629,
+          "forks": 2614,
+          "starsToday": 279,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description": "Chrome DevTools for coding agents",
+          "language": "TypeScript",
+          "stars": 60564,
+          "forks": 4888,
+          "starsToday": 156,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "TauricResearch/TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "description": "TradingAgents: Towards Agentic Finance Research",
+          "language": "TypeScript",
+          "stars": 125021,
+          "forks": 23895,
+          "starsToday": 212,
+          "starsLabel": "today"
+        }
+      ]
     }
   ],
   "best": []

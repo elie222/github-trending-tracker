@@ -284,6 +284,281 @@
           }
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-04T20:56:52.955Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "tiensonqin",
+          "name": "Tienson Qin",
+          "url": "https://github.com/tiensonqin",
+          "featuredRepo": {
+            "name": "tiensonqin/pi-logseq",
+            "url": "https://github.com/tiensonqin/pi-logseq",
+            "description": null
+          }
+        },
+        {
+          "rank": 2,
+          "username": "mxsm",
+          "name": "mxsm",
+          "url": "https://github.com/mxsm",
+          "featuredRepo": {
+            "name": "mxsm/rocketmq-rust",
+            "url": "https://github.com/mxsm/rocketmq-rust",
+            "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI…"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "mattzcarey",
+          "name": "Matt",
+          "url": "https://github.com/mattzcarey",
+          "featuredRepo": {
+            "name": "mattzcarey/everystate",
+            "url": "https://github.com/mattzcarey/everystate",
+            "description": "lightning fast, formal verification engine"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "SaladDay",
+          "name": "SaladDay",
+          "url": "https://github.com/SaladDay",
+          "featuredRepo": {
+            "name": "SaladDay/cc-switch-cli",
+            "url": "https://github.com/SaladDay/cc-switch-cli",
+            "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI."
+          }
+        },
+        {
+          "rank": 5,
+          "username": "t8y2",
+          "name": "t8y2",
+          "url": "https://github.com/t8y2",
+          "featuredRepo": {
+            "name": "t8y2/dbx",
+            "url": "https://github.com/t8y2/dbx",
+            "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, a…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        },
+        {
+          "rank": 7,
+          "username": "DouweM",
+          "name": "Douwe Maan",
+          "url": "https://github.com/DouweM",
+          "featuredRepo": {
+            "name": "DouweM/ai-harness-course",
+            "url": "https://github.com/DouweM/ai-harness-course",
+            "description": "Harness engineering with Pydantic AI: an interactive course"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "MervinPraison",
+          "name": "Mervin Praison",
+          "url": "https://github.com/MervinPraison",
+          "featuredRepo": {
+            "name": "MervinPraison/PraisonAI",
+            "url": "https://github.com/MervinPraison/PraisonAI",
+            "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that …"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "cbcoutinho",
+          "name": "Chris Coutinho",
+          "url": "https://github.com/cbcoutinho",
+          "featuredRepo": {
+            "name": "cbcoutinho/nextcloud-mcp-server",
+            "url": "https://github.com/cbcoutinho/nextcloud-mcp-server",
+            "description": "Nextcloud MCP Server"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "yairm210",
+          "name": "Yair Morgenstern",
+          "url": "https://github.com/yairm210",
+          "featuredRepo": {
+            "name": "yairm210/Unciv",
+            "url": "https://github.com/yairm210/Unciv",
+            "description": "Open-source Android/Desktop remake of Civ V"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "ccch1mneyyy",
+          "name": "Chimney",
+          "url": "https://github.com/ccch1mneyyy",
+          "featuredRepo": {
+            "name": "ccch1mneyyy/dsh-Go",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "p-e-w",
+          "name": "Philipp Emanuel Weidmann",
+          "url": "https://github.com/p-e-w",
+          "featuredRepo": {
+            "name": "p-e-w/heretic",
+            "url": "https://github.com/p-e-w/heretic",
+            "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "josevalim",
+          "name": "José Valim",
+          "url": "https://github.com/josevalim",
+          "featuredRepo": {
+            "name": "josevalim/lynx",
+            "url": "https://github.com/josevalim/lynx",
+            "description": "Formally verify Erlang/Elixir programs through embedded LEAN proofs"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "jackulau",
+          "name": "Jack Lau",
+          "url": "https://github.com/jackulau",
+          "featuredRepo": {
+            "name": "jackulau/coding.sh",
+            "url": "https://github.com/jackulau/coding.sh",
+            "description": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost."
+          }
+        },
+        {
+          "rank": 15,
+          "username": "dogancanbakir",
+          "name": "Dogan Can Bakir",
+          "url": "https://github.com/dogancanbakir",
+          "featuredRepo": null
+        },
+        {
+          "rank": 16,
+          "username": "hannesrudolph",
+          "name": "Hannes Rudolph",
+          "url": "https://github.com/hannesrudolph",
+          "featuredRepo": {
+            "name": "hannesrudolph/openclaw",
+            "url": "https://github.com/hannesrudolph/openclaw",
+            "description": "Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "hypery11",
+          "name": "hypery11",
+          "url": "https://github.com/hypery11",
+          "featuredRepo": {
+            "name": "hypery11/flipper-tesla-fsd",
+            "url": "https://github.com/hypery11/flipper-tesla-fsd",
+            "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN captu…"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "zzet",
+          "name": "Andrew Kumanyaev",
+          "url": "https://github.com/zzet",
+          "featuredRepo": {
+            "name": "zzet/gortex",
+            "url": "https://github.com/zzet/gortex",
+            "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access …"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "rasbt",
+          "name": "Sebastian Raschka",
+          "url": "https://github.com/rasbt",
+          "featuredRepo": {
+            "name": "rasbt/LLMs-from-scratch",
+            "url": "https://github.com/rasbt/LLMs-from-scratch",
+            "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "mvanhorn",
+          "name": "Matt Van Horn",
+          "url": "https://github.com/mvanhorn",
+          "featuredRepo": {
+            "name": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "dsfaccini",
+          "name": "David SF",
+          "url": "https://github.com/dsfaccini",
+          "featuredRepo": null
+        },
+        {
+          "rank": 22,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "Deicyde",
+          "name": "Jack McCarthy",
+          "url": "https://github.com/Deicyde",
+          "featuredRepo": {
+            "name": "Deicyde/diophantine-z-q",
+            "url": "https://github.com/Deicyde/diophantine-z-q",
+            "description": "WIP Lean 4 formalization of Elliot Glazer's 'Z is Diophantine in Q' Manuscript"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "DeusData",
+          "name": "Martin Vogel",
+          "url": "https://github.com/DeusData",
+          "featuredRepo": {
+            "name": "DeusData/codebase-memory-mcp",
+            "url": "https://github.com/DeusData/codebase-memory-mcp",
+            "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP too…"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "1337isnot1337",
+          "name": "Cinna Davis",
+          "url": "https://github.com/1337isnot1337",
+          "featuredRepo": {
+            "name": "1337isnot1337/DOPPLERGEIST",
+            "url": "https://github.com/1337isnot1337/DOPPLERGEIST",
+            "description": "Python tool for aircraft Doppler audio geolocation using historical ADS-B flight data (Source-available)"
+          }
+        }
+      ]
     }
   ],
   "best": []
