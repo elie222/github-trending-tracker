@@ -134,6 +134,168 @@
           "starsLabel": "today"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-05T20:38:02.388Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars": 31857,
+          "forks": 2701,
+          "starsToday": 513,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "language": "Python",
+          "stars": 24424,
+          "forks": 2345,
+          "starsToday": 75,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "language": "Python",
+          "stars": 81134,
+          "forks": 7659,
+          "starsToday": 175,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars": 340369,
+          "forks": 28870,
+          "starsToday": 1117,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "language": "C++",
+          "stars": 91270,
+          "forks": 39646,
+          "starsToday": 309,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "language": "C++",
+          "stars": 51865,
+          "forks": 5993,
+          "starsToday": 787,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "description": "LLM inference in C/C++",
+          "language": "C++",
+          "stars": 137572,
+          "forks": 26647,
+          "starsToday": 169,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 21867,
+          "forks": 2741,
+          "starsToday": 276,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 18068,
+          "forks": 1319,
+          "starsToday": 969,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "Alishahryar1/free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "language": "Python",
+          "stars": 77147,
+          "forks": 12066,
+          "starsToday": 388,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "figma/mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "description": "A guide on how to use the Figma MCP server",
+          "language": "Python",
+          "stars": 2360,
+          "forks": 286,
+          "starsToday": 36,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description": "Chrome DevTools for coding agents",
+          "language": "TypeScript",
+          "stars": 60932,
+          "forks": 5027,
+          "starsToday": 346,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "language": null,
+          "stars": 134608,
+          "forks": 14803,
+          "starsToday": 1682,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 14,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars": 3216,
+          "forks": 7337,
+          "starsToday": 156,
+          "starsLabel": "today"
+        }
+      ]
     }
   ],
   "best": []

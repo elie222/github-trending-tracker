@@ -32,7 +32,7 @@ UTC day **2026-12-05**.
 
 | List | Result |
 | --- | --- |
-| TypeScript developers (daily) | **#5** elie222 · elie222/rakazo |
+| TypeScript developers (daily) | **#5** elie222 · latest scrape #14 · elie222/rakazo |
 | all languages developers (daily) | **#20** elie222 · elie222/rakazo |
 | TypeScript repositories (daily) | not listed |
 | all languages repositories (daily) | not listed |
