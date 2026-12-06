@@ -284,6 +284,289 @@
           }
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-06T20:39:06.639Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        },
+        {
+          "rank": 2,
+          "username": "mattzcarey",
+          "name": "Matt",
+          "url": "https://github.com/mattzcarey",
+          "featuredRepo": {
+            "name": "mattzcarey/everystate",
+            "url": "https://github.com/mattzcarey/everystate",
+            "description": "lightning fast, formal verification engine"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "ccch1mneyyy",
+          "name": "Chimney",
+          "url": "https://github.com/ccch1mneyyy",
+          "featuredRepo": {
+            "name": "ccch1mneyyy/dsh-Go",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "tiensonqin",
+          "name": "Tienson Qin",
+          "url": "https://github.com/tiensonqin",
+          "featuredRepo": {
+            "name": "tiensonqin/pi-logseq",
+            "url": "https://github.com/tiensonqin/pi-logseq",
+            "description": null
+          }
+        },
+        {
+          "rank": 5,
+          "username": "SaladDay",
+          "name": "SaladDay",
+          "url": "https://github.com/SaladDay",
+          "featuredRepo": {
+            "name": "SaladDay/cc-switch-cli",
+            "url": "https://github.com/SaladDay/cc-switch-cli",
+            "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI."
+          }
+        },
+        {
+          "rank": 6,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "t8y2",
+          "name": "t8y2",
+          "url": "https://github.com/t8y2",
+          "featuredRepo": {
+            "name": "t8y2/dbx",
+            "url": "https://github.com/t8y2/dbx",
+            "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, a…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "hoangsvit",
+          "name": "David Nguyen",
+          "url": "https://github.com/hoangsvit",
+          "featuredRepo": {
+            "name": "hoangsvit/google-ai",
+            "url": "https://github.com/hoangsvit/google-ai",
+            "description": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual …"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "pbakaus",
+          "name": "Paul Bakaus",
+          "url": "https://github.com/pbakaus",
+          "featuredRepo": {
+            "name": "pbakaus/impeccable",
+            "url": "https://github.com/pbakaus/impeccable",
+            "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+          }
+        },
+        {
+          "rank": 10,
+          "username": "backnotprop",
+          "name": "Michael Ramos",
+          "url": "https://github.com/backnotprop",
+          "featuredRepo": {
+            "name": "backnotprop/plannotator",
+            "url": "https://github.com/backnotprop/plannotator",
+            "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedba…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "cbcoutinho",
+          "name": "Chris Coutinho",
+          "url": "https://github.com/cbcoutinho",
+          "featuredRepo": {
+            "name": "cbcoutinho/nextcloud-mcp-server",
+            "url": "https://github.com/cbcoutinho/nextcloud-mcp-server",
+            "description": "Nextcloud MCP Server"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "DouweM",
+          "name": "Douwe Maan",
+          "url": "https://github.com/DouweM",
+          "featuredRepo": {
+            "name": "DouweM/ai-harness-course",
+            "url": "https://github.com/DouweM/ai-harness-course",
+            "description": "Harness engineering with Pydantic AI: an interactive course"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "p-e-w",
+          "name": "Philipp Emanuel Weidmann",
+          "url": "https://github.com/p-e-w",
+          "featuredRepo": {
+            "name": "p-e-w/heretic",
+            "url": "https://github.com/p-e-w/heretic",
+            "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "andreknieriem",
+          "name": "Andre Rinas",
+          "url": "https://github.com/andreknieriem",
+          "featuredRepo": {
+            "name": "andreknieriem/open-headunit",
+            "url": "https://github.com/andreknieriem/open-headunit",
+            "description": "Headunit App for displaying Android Auto and Apple CarPlay"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "rasbt",
+          "name": "Sebastian Raschka",
+          "url": "https://github.com/rasbt",
+          "featuredRepo": {
+            "name": "rasbt/LLMs-from-scratch",
+            "url": "https://github.com/rasbt/LLMs-from-scratch",
+            "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "hannesrudolph",
+          "name": "Hannes Rudolph",
+          "url": "https://github.com/hannesrudolph",
+          "featuredRepo": {
+            "name": "hannesrudolph/imessage-query-fastmcp-mcp-server",
+            "url": "https://github.com/hannesrudolph/imessage-query-fastmcp-mcp-server",
+            "description": "An MCP server that provides safe access to your iMessage database through Model Context Protocol (MCP). This server is built with the Fas…"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "hypery11",
+          "name": "hypery11",
+          "url": "https://github.com/hypery11",
+          "featuredRepo": {
+            "name": "hypery11/flipper-tesla-fsd",
+            "url": "https://github.com/hypery11/flipper-tesla-fsd",
+            "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN captu…"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "mvanhorn",
+          "name": "Matt Van Horn",
+          "url": "https://github.com/mvanhorn",
+          "featuredRepo": {
+            "name": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "MervinPraison",
+          "name": "Mervin Praison",
+          "url": "https://github.com/MervinPraison",
+          "featuredRepo": {
+            "name": "MervinPraison/PraisonAI",
+            "url": "https://github.com/MervinPraison/PraisonAI",
+            "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that …"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "fzyzcjy",
+          "name": "fzyzcjy",
+          "url": "https://github.com/fzyzcjy",
+          "featuredRepo": {
+            "name": "fzyzcjy/flutter_rust_bridge",
+            "url": "https://github.com/fzyzcjy/flutter_rust_bridge",
+            "description": "Flutter/Dart <-> Rust binding generator, feature-rich, but seamless and simple."
+          }
+        },
+        {
+          "rank": 21,
+          "username": "poteto",
+          "name": "lauren",
+          "url": "https://github.com/poteto",
+          "featuredRepo": {
+            "name": "poteto/hiring-without-whiteboards",
+            "url": "https://github.com/poteto/hiring-without-whiteboards",
+            "description": "⭐️ Companies that don't have a broken hiring process"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "slavakurilyak",
+          "name": "Slava Kurilyak",
+          "url": "https://github.com/slavakurilyak",
+          "featuredRepo": {
+            "name": "slavakurilyak/awesome-ai-agents",
+            "url": "https://github.com/slavakurilyak/awesome-ai-agents",
+            "description": "Awesome list of 300+ agentic AI resources"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "jackulau",
+          "name": "Jack Lau",
+          "url": "https://github.com/jackulau",
+          "featuredRepo": {
+            "name": "jackulau/coding.sh",
+            "url": "https://github.com/jackulau/coding.sh",
+            "description": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost."
+          }
+        },
+        {
+          "rank": 24,
+          "username": "zzet",
+          "name": "Andrew Kumanyaev",
+          "url": "https://github.com/zzet",
+          "featuredRepo": {
+            "name": "zzet/gortex",
+            "url": "https://github.com/zzet/gortex",
+            "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access …"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "zhayujie",
+          "name": "zhayujie",
+          "url": "https://github.com/zhayujie",
+          "featuredRepo": {
+            "name": "zhayujie/CowAgent",
+            "url": "https://github.com/zhayujie/CowAgent",
+            "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agen…"
+          }
+        }
+      ]
     }
   ],
   "best": []

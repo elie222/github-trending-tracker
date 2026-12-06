@@ -211,6 +211,223 @@
           "starsLabel": "this week"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-06T20:39:06.639Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 159984,
+          "forks": 10314,
+          "starsToday": 14537,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 19126,
+          "forks": 1405,
+          "starsToday": 2111,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "yc-software/qm",
+          "url": "https://github.com/yc-software/qm",
+          "description": "Multiplayer agent harness for teams",
+          "language": "TypeScript",
+          "stars": 16414,
+          "forks": 2035,
+          "starsToday": 530,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 22086,
+          "forks": 2776,
+          "starsToday": 1728,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "language": "TypeScript",
+          "stars": 16948,
+          "forks": 1940,
+          "starsToday": 2930,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+          "language": "TypeScript",
+          "stars": 82518,
+          "forks": 6234,
+          "starsToday": 2797,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "WhiteTowerAI/ohmygame",
+          "url": "https://github.com/WhiteTowerAI/ohmygame",
+          "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
+          "language": "TypeScript",
+          "stars": 5616,
+          "forks": 643,
+          "starsToday": 1590,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "opengeos/GeoLibre",
+          "url": "https://github.com/opengeos/GeoLibre",
+          "description": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
+          "language": "TypeScript",
+          "stars": 9249,
+          "forks": 1065,
+          "starsToday": 313,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "WhiskeySockets/Baileys",
+          "url": "https://github.com/WhiskeySockets/Baileys",
+          "description": "Socket-based TS/JavaScript API for WhatsApp Web",
+          "language": "TypeScript",
+          "stars": 11877,
+          "forks": 3589,
+          "starsToday": 112,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "fluxerapp/fluxer",
+          "url": "https://github.com/fluxerapp/fluxer",
+          "description": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
+          "language": "TypeScript",
+          "stars": 11370,
+          "forks": 912,
+          "starsToday": 265,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "danielmiessler/LifeOS",
+          "url": "https://github.com/danielmiessler/LifeOS",
+          "description": "⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.",
+          "language": "TypeScript",
+          "stars": 20803,
+          "forks": 2601,
+          "starsToday": 408,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars": 32492,
+          "forks": 2778,
+          "starsToday": 738,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "n8n-io/nod",
+          "url": "https://github.com/n8n-io/nod",
+          "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+          "language": "TypeScript",
+          "stars": 6984,
+          "forks": 1015,
+          "starsToday": 2161,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "trpc/trpc",
+          "url": "https://github.com/trpc/trpc",
+          "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
+          "language": "TypeScript",
+          "stars": 41045,
+          "forks": 1771,
+          "starsToday": 176,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "Marker-Inc-Korea/AutoRAG",
+          "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+          "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
+          "language": "TypeScript",
+          "stars": 6658,
+          "forks": 569,
+          "starsToday": 476,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars": 3537,
+          "forks": 7438,
+          "starsToday": 557,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 17,
+          "name": "hieunc229/mailflare",
+          "url": "https://github.com/hieunc229/mailflare",
+          "description": "Email and Workspace, open-source for Professionals and Teams",
+          "language": "TypeScript",
+          "stars": 8781,
+          "forks": 1603,
+          "starsToday": 894,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 18,
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "language": "TypeScript",
+          "stars": 217537,
+          "forks": 11655,
+          "starsToday": 5254,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 19,
+          "name": "alexgreensh/anidoodle",
+          "url": "https://github.com/alexgreensh/anidoodle",
+          "description": "Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.",
+          "language": "TypeScript",
+          "stars": 2841,
+          "forks": 256,
+          "starsToday": 638,
+          "starsLabel": "this week"
+        }
+      ]
     }
   ],
   "best": []
