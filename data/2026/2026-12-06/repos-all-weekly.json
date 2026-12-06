@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "list": "repos",
+  "language": "all",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-06T07:44:01.077Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "anthropics/formal-math",
+          "url": "https://github.com/anthropics/formal-math",
+          "description": null,
+          "language": "Lean",
+          "stars": 2058,
+          "forks": 264,
+          "starsToday": 864,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "p-e-w/heretic",
+          "url": "https://github.com/p-e-w/heretic",
+          "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+          "language": "Python",
+          "stars": 45770,
+          "forks": 8788,
+          "starsToday": 2158,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "language": null,
+          "stars": 135170,
+          "forks": 14850,
+          "starsToday": 4625,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "language": "Python",
+          "stars": 81168,
+          "forks": 7541,
+          "starsToday": 4425,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "language": "Python",
+          "stars": 35621,
+          "forks": 3528,
+          "starsToday": 8163,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "language": "Python",
+          "stars": 22434,
+          "forks": 3112,
+          "starsToday": 4478,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "language": "HTML",
+          "stars": 79670,
+          "forks": 5591,
+          "starsToday": 4816,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 158840,
+          "forks": 10249,
+          "starsToday": 14537,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars": 333464,
+          "forks": 29902,
+          "starsToday": 5922,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "language": "TypeScript",
+          "stars": 16812,
+          "forks": 1931,
+          "starsToday": 2930,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "yc-software/qm",
+          "url": "https://github.com/yc-software/qm",
+          "description": "Multiplayer agent harness for teams",
+          "language": "TypeScript",
+          "stars": 16380,
+          "forks": 2029,
+          "starsToday": 530,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 21977,
+          "forks": 2765,
+          "starsToday": 1728,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 18519,
+          "forks": 1351,
+          "starsToday": 2111,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "mjmirza/app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+          "language": "Shell",
+          "stars": 11291,
+          "forks": 956,
+          "starsToday": 3008,
+          "starsLabel": "this week"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
