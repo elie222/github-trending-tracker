@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "list": "developers",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-07T08:27:14.462Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "derekross",
+          "name": "Derek Ross",
+          "url": "https://github.com/derekross",
+          "featuredRepo": {
+            "name": "derekross/omamobile",
+            "url": "https://github.com/derekross/omamobile",
+            "description": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "hoangsvit",
+          "name": "David Nguyen",
+          "url": "https://github.com/hoangsvit",
+          "featuredRepo": {
+            "name": "hoangsvit/google-ai",
+            "url": "https://github.com/hoangsvit/google-ai",
+            "description": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual …"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "amir20",
+          "name": "Amir Raminfar",
+          "url": "https://github.com/amir20",
+          "featuredRepo": {
+            "name": "amir20/dozzle",
+            "url": "https://github.com/amir20/dozzle",
+            "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
+          }
+        },
+        {
+          "rank": 5,
+          "username": "tt-a1i",
+          "name": "tt-a1i",
+          "url": "https://github.com/tt-a1i",
+          "featuredRepo": {
+            "name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video an…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "hrydgard",
+          "name": "Henrik Rydgård",
+          "url": "https://github.com/hrydgard",
+          "featuredRepo": {
+            "name": "hrydgard/ppsspp",
+            "url": "https://github.com/hrydgard/ppsspp",
+            "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJ…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 8,
+          "username": "100yenadmin",
+          "name": "EVA",
+          "url": "https://github.com/100yenadmin",
+          "featuredRepo": {
+            "name": "100yenadmin/hermes-plan-mode",
+            "url": "https://github.com/100yenadmin/hermes-plan-mode",
+            "description": "Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you approve."
+          }
+        },
+        {
+          "rank": 9,
+          "username": "teng-lin",
+          "name": "Teng Lin",
+          "url": "https://github.com/teng-lin",
+          "featuredRepo": {
+            "name": "teng-lin/notebooklm-py",
+            "url": "https://github.com/teng-lin/notebooklm-py",
+            "description": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capa…"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "kim-em",
+          "name": "Kim Morrison",
+          "url": "https://github.com/kim-em",
+          "featuredRepo": {
+            "name": "kim-em/exotic-s4",
+            "url": "https://github.com/kim-em/exotic-s4",
+            "description": "Racing to a Lean formalization of the claimed Khovanov-homology disproof of the smooth 4D Poincaré conjecture"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "lfnovo",
+          "name": "Luis Novo",
+          "url": "https://github.com/lfnovo",
+          "featuredRepo": {
+            "name": "lfnovo/open-notebook",
+            "url": "https://github.com/lfnovo/open-notebook",
+            "description": "An Open Source implementation of Notebook LM with more flexibility and features"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "richiemcilroy",
+          "name": "Richie McIlroy",
+          "url": "https://github.com/richiemcilroy",
+          "featuredRepo": {
+            "name": "richiemcilroy/Tov",
+            "url": "https://github.com/richiemcilroy/Tov",
+            "description": "A TypeScript-shaped language built for coding agents. It compiles to small, fast native binaries."
+          }
+        },
+        {
+          "rank": 13,
+          "username": "christian-byrne",
+          "name": "Christian Byrne",
+          "url": "https://github.com/christian-byrne",
+          "featuredRepo": {
+            "name": "christian-byrne/python-interpreter-node",
+            "url": "https://github.com/christian-byrne/python-interpreter-node",
+            "description": "Embed scripts into workflows. Alter the node's input/outputs with python. Debug live. ComfyUI OS"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "backnotprop",
+          "name": "Michael Ramos",
+          "url": "https://github.com/backnotprop",
+          "featuredRepo": {
+            "name": "backnotprop/plannotator",
+            "url": "https://github.com/backnotprop/plannotator",
+            "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedba…"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "BlivionIaG",
+          "name": "BlivionIaG",
+          "url": "https://github.com/BlivionIaG",
+          "featuredRepo": {
+            "name": "BlivionIaG/xavier-os",
+            "url": "https://github.com/BlivionIaG/xavier-os",
+            "description": "Xavier OS — Reproducible Arch Linux ARM + Omarchy + Linux 7.3.6 + CUDA 12.6/13 + nvdriver distribution for Jetson AGX Xavier"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "sam-goodwin",
+          "name": "sam",
+          "url": "https://github.com/sam-goodwin",
+          "featuredRepo": {
+            "name": "sam-goodwin/vocs",
+            "url": "https://github.com/sam-goodwin/vocs",
+            "description": "Minimal Docs for Agents & Humans."
+          }
+        },
+        {
+          "rank": 17,
+          "username": "mvanhorn",
+          "name": "Matt Van Horn",
+          "url": "https://github.com/mvanhorn",
+          "featuredRepo": {
+            "name": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        },
+        {
+          "rank": 19,
+          "username": "ccch1mneyyy",
+          "name": "Chimney",
+          "url": "https://github.com/ccch1mneyyy",
+          "featuredRepo": {
+            "name": "ccch1mneyyy/dsh-Go",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "zhayujie",
+          "name": "zhayujie",
+          "url": "https://github.com/zhayujie",
+          "featuredRepo": {
+            "name": "zhayujie/CowAgent",
+            "url": "https://github.com/zhayujie/CowAgent",
+            "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agen…"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "pbakaus",
+          "name": "Paul Bakaus",
+          "url": "https://github.com/pbakaus",
+          "featuredRepo": {
+            "name": "pbakaus/impeccable",
+            "url": "https://github.com/pbakaus/impeccable",
+            "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+          }
+        },
+        {
+          "rank": 22,
+          "username": "justrach",
+          "name": "Rach",
+          "url": "https://github.com/justrach",
+          "featuredRepo": {
+            "name": "justrach/nanoattention",
+            "url": "https://github.com/justrach/nanoattention",
+            "description": "Native Zig and Metal inference for Flint with checked execution contracts"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "ShirosakiMio",
+          "name": "ShirosakiMio",
+          "url": "https://github.com/ShirosakiMio",
+          "featuredRepo": null
+        },
+        {
+          "rank": 24,
+          "username": "maleadt",
+          "name": "Tim Besard",
+          "url": "https://github.com/maleadt",
+          "featuredRepo": null
+        },
+        {
+          "rank": 25,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        }
+      ]
+    }
+  ],
+  "best": [
+    {
+      "kind": "developer",
+      "key": "elie222",
+      "url": "https://github.com/elie222",
+      "bestRank": 7,
+      "scrapedAt": "2026-12-07T08:27:14.462Z",
+      "starsToday": null,
+      "featuredRepo": "elie222/rakazo"
+    }
+  ]
+}

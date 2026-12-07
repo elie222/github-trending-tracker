@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "list": "repos",
+  "language": "all",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-07T08:27:14.462Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "anthropics/formal-math",
+          "url": "https://github.com/anthropics/formal-math",
+          "description": null,
+          "language": "Lean",
+          "stars": 2168,
+          "forks": 279,
+          "starsToday": 949,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "language": null,
+          "stars": 136197,
+          "forks": 14940,
+          "starsToday": 5939,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "p-e-w/heretic",
+          "url": "https://github.com/p-e-w/heretic",
+          "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+          "language": "Python",
+          "stars": 46144,
+          "forks": 9027,
+          "starsToday": 2057,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "language": "Python",
+          "stars": 81614,
+          "forks": 7572,
+          "starsToday": 4233,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "language": "Python",
+          "stars": 22825,
+          "forks": 3113,
+          "starsToday": 4162,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 161561,
+          "forks": 10391,
+          "starsToday": 15240,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 19773,
+          "forks": 1494,
+          "starsToday": 3232,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "language": "Python",
+          "stars": 36055,
+          "forks": 3542,
+          "starsToday": 7983,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "kunkundi/crossdesk",
+          "url": "https://github.com/kunkundi/crossdesk",
+          "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+          "language": "C++",
+          "stars": 12202,
+          "forks": 1353,
+          "starsToday": 2822,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "language": "HTML",
+          "stars": 80078,
+          "forks": 5599,
+          "starsToday": 4658,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars": 334111,
+          "forks": 29943,
+          "starsToday": 5642,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "yc-software/qm",
+          "url": "https://github.com/yc-software/qm",
+          "description": "Multiplayer agent harness for teams",
+          "language": "TypeScript",
+          "stars": 16458,
+          "forks": 2036,
+          "starsToday": 405,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 22190,
+          "forks": 2766,
+          "starsToday": 1798,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "language": "C++",
+          "stars": 91890,
+          "forks": 39774,
+          "starsToday": 724,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "language": "TypeScript",
+          "stars": 17054,
+          "forks": 1925,
+          "starsToday": 2853,
+          "starsLabel": "this week"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

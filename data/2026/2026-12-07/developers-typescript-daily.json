@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "list": "developers",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-07T08:27:14.462Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 3,
+          "username": "lfnovo",
+          "name": "Luis Novo",
+          "url": "https://github.com/lfnovo",
+          "featuredRepo": {
+            "name": "lfnovo/open-notebook",
+            "url": "https://github.com/lfnovo/open-notebook",
+            "description": "An Open Source implementation of Notebook LM with more flexibility and features"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "backnotprop",
+          "name": "Michael Ramos",
+          "url": "https://github.com/backnotprop",
+          "featuredRepo": {
+            "name": "backnotprop/plannotator",
+            "url": "https://github.com/backnotprop/plannotator",
+            "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedba…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "sam-goodwin",
+          "name": "sam",
+          "url": "https://github.com/sam-goodwin",
+          "featuredRepo": {
+            "name": "sam-goodwin/vocs",
+            "url": "https://github.com/sam-goodwin/vocs",
+            "description": "Minimal Docs for Agents & Humans."
+          }
+        },
+        {
+          "rank": 6,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        },
+        {
+          "rank": 7,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "crynta",
+          "name": "Crynta",
+          "url": "https://github.com/crynta",
+          "featuredRepo": {
+            "name": "crynta/terax-ai",
+            "url": "https://github.com/crynta/terax-ai",
+            "description": "Lightweight (7MB) terminal-first AI-native development environment"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "koala73",
+          "name": "Elie Habib",
+          "url": "https://github.com/koala73",
+          "featuredRepo": {
+            "name": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "TheVicky1",
+          "name": "Vicky Patel",
+          "url": "https://github.com/TheVicky1",
+          "featuredRepo": {
+            "name": "TheVicky1/Pact_OS",
+            "url": "https://github.com/TheVicky1/Pact_OS",
+            "description": "Personal Productivity & Accountability OS -Turn Intent Into Discipline with server-authoritative commitments, time-blocked planning, and …"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "777genius",
+          "name": "Илия",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "ajayyy",
+          "name": "Ajay Ramachandran",
+          "url": "https://github.com/ajayyy",
+          "featuredRepo": {
+            "name": "ajayyy/SponsorBlock",
+            "url": "https://github.com/ajayyy/SponsorBlock",
+            "description": "Skip YouTube video sponsors (browser extension)"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "lalalune",
+          "name": "Shaw",
+          "url": "https://github.com/lalalune",
+          "featuredRepo": {
+            "name": "SlopDotCash/vibestack",
+            "url": "https://github.com/SlopDotCash/vibestack",
+            "description": "Ship apps. Not slop."
+          }
+        },
+        {
+          "rank": 14,
+          "username": "redphx",
+          "name": "redphx",
+          "url": "https://github.com/redphx",
+          "featuredRepo": {
+            "name": "redphx/better-xcloud",
+            "url": "https://github.com/redphx/better-xcloud",
+            "description": "Userscript to improve Xbox Cloud Gaming (xCloud) and Remote Play experiences on web browsers"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "cryppadotta",
+          "name": "Dotta",
+          "url": "https://github.com/cryppadotta",
+          "featuredRepo": {
+            "name": "cryppadotta/anachronist-wiki",
+            "url": "https://github.com/cryppadotta/anachronist-wiki",
+            "description": null
+          }
+        },
+        {
+          "rank": 16,
+          "username": "Hao0321",
+          "name": "Hao0321",
+          "url": "https://github.com/Hao0321",
+          "featuredRepo": {
+            "name": "Hao0321/Editkin",
+            "url": "https://github.com/Hao0321/Editkin",
+            "description": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "narumiruna",
+          "name": "なるみ",
+          "url": "https://github.com/narumiruna",
+          "featuredRepo": {
+            "name": "narumiruna/pi-extensions",
+            "url": "https://github.com/narumiruna/pi-extensions",
+            "description": "A monorepo of Pi Coding Agent extensions (AI Slops)"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "bcherny",
+          "name": "Boris Cherny",
+          "url": "https://github.com/bcherny",
+          "featuredRepo": {
+            "name": "bcherny/json-schema-to-typescript",
+            "url": "https://github.com/bcherny/json-schema-to-typescript",
+            "description": "Compile JSON Schema to TypeScript type declarations"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "andreban",
+          "name": "André Cipriani Bandarra",
+          "url": "https://github.com/andreban",
+          "featuredRepo": {
+            "name": "andreban/elementary",
+            "url": "https://github.com/andreban/elementary",
+            "description": null
+          }
+        },
+        {
+          "rank": 20,
+          "username": "lidge-jun",
+          "name": "JUN",
+          "url": "https://github.com/lidge-jun",
+          "featuredRepo": {
+            "name": "lidge-jun/opencodex",
+            "url": "https://github.com/lidge-jun/opencodex",
+            "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK,…"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "RealKai42",
+          "name": "Kai",
+          "url": "https://github.com/RealKai42",
+          "featuredRepo": {
+            "name": "RealKai42/qwerty-learner",
+            "url": "https://github.com/RealKai42/qwerty-learner",
+            "description": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "hyrious",
+          "name": "hyrious",
+          "url": "https://github.com/hyrious",
+          "featuredRepo": {
+            "name": "hyrious/marshal",
+            "url": "https://github.com/hyrious/marshal",
+            "description": "Ruby marshal for the browser and Node.js"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "SawyerHood",
+          "name": "Sawyer Hood",
+          "url": "https://github.com/SawyerHood",
+          "featuredRepo": {
+            "name": "SawyerHood/dev-browser",
+            "url": "https://github.com/SawyerHood/dev-browser",
+            "description": "A Claude Skill to give your agent the ability to use a web browser"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "thomasdavis",
+          "name": "Thomas Davis",
+          "url": "https://github.com/thomasdavis",
+          "featuredRepo": {
+            "name": "thomasdavis/blah",
+            "url": "https://github.com/thomasdavis/blah",
+            "description": null
+          }
+        },
+        {
+          "rank": 25,
+          "username": "szTheory",
+          "name": "szTheory",
+          "url": "https://github.com/szTheory",
+          "featuredRepo": {
+            "name": "szTheory/exifcleaner",
+            "url": "https://github.com/szTheory/exifcleaner",
+            "description": "Cross-platform desktop GUI app to clean image metadata"
+          }
+        }
+      ]
+    }
+  ],
+  "best": [
+    {
+      "kind": "developer",
+      "key": "elie222",
+      "url": "https://github.com/elie222",
+      "bestRank": 2,
+      "scrapedAt": "2026-12-07T08:27:14.462Z",
+      "starsToday": null,
+      "featuredRepo": "elie222/rakazo"
+    }
+  ]
+}

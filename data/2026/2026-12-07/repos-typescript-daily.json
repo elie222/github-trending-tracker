@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "list": "repos",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-07T08:27:14.462Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars": 32763,
+          "forks": 2840,
+          "starsToday": 702,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description": "Chrome DevTools for coding agents",
+          "language": "TypeScript",
+          "stars": 61508,
+          "forks": 5144,
+          "starsToday": 405,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 19773,
+          "forks": 1494,
+          "starsToday": 1056,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars": 3725,
+          "forks": 7540,
+          "starsToday": 357,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "TauricResearch/TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "description": "TradingAgents: Towards Agentic Finance Research",
+          "language": "TypeScript",
+          "stars": 125668,
+          "forks": 24047,
+          "starsToday": 161,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "openclaw/openclaw",
+          "url": "https://github.com/openclaw/openclaw",
+          "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+          "language": "TypeScript",
+          "stars": 395754,
+          "forks": 83102,
+          "starsToday": 103,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "cheaper-inference/OmniRoute",
+          "url": "https://github.com/cheaper-inference/OmniRoute",
+          "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+          "language": "TypeScript",
+          "stars": 92682,
+          "forks": 14617,
+          "starsToday": 221,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "CodebuffAI/freebuff",
+          "url": "https://github.com/CodebuffAI/freebuff",
+          "description": "The free coding agent",
+          "language": "TypeScript",
+          "stars": 14521,
+          "forks": 1579,
+          "starsToday": 42,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "language": "TypeScript",
+          "stars": 5168,
+          "forks": 833,
+          "starsToday": 81,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "satnaing/shadcn-admin",
+          "url": "https://github.com/satnaing/shadcn-admin",
+          "description": "Admin Dashboard UI built with Shadcn and Vite.",
+          "language": "TypeScript",
+          "stars": 17163,
+          "forks": 2562,
+          "starsToday": 21,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "Hao0321/Editkin",
+          "url": "https://github.com/Hao0321/Editkin",
+          "description": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
+          "language": "TypeScript",
+          "stars": 1262,
+          "forks": 167,
+          "starsToday": 269,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "krillinai/OpenCreator",
+          "url": "https://github.com/krillinai/OpenCreator",
+          "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
+          "language": "TypeScript",
+          "stars": 14926,
+          "forks": 1715,
+          "starsToday": 97,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 22190,
+          "forks": 2766,
+          "starsToday": 238,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 14,
+          "name": "Priyanshu-byte-coder/devtrack",
+          "url": "https://github.com/Priyanshu-byte-coder/devtrack",
+          "description": "Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals.",
+          "language": "TypeScript",
+          "stars": 395,
+          "forks": 700,
+          "starsToday": 12,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 15,
+          "name": "every-app/open-seo",
+          "url": "https://github.com/every-app/open-seo",
+          "description": "Open source alternative to Semrush and Ahrefs",
+          "language": "TypeScript",
+          "stars": 29934,
+          "forks": 4308,
+          "starsToday": 161,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
