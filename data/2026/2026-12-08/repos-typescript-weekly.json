@@ -200,6 +200,201 @@
           "starsLabel": "this week"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-08T18:42:19.576Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 166111,
+          "forks": 10671,
+          "starsToday": 15894,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 22525,
+          "forks": 2662,
+          "starsToday": 1750,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars": 33338,
+          "forks": 2924,
+          "starsToday": 1977,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "WhiteTowerAI/ohmygame",
+          "url": "https://github.com/WhiteTowerAI/ohmygame",
+          "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
+          "language": "TypeScript",
+          "stars": 5886,
+          "forks": 681,
+          "starsToday": 1790,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "language": "TypeScript",
+          "stars": 17363,
+          "forks": 1805,
+          "starsToday": 2534,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars": 3911,
+          "forks": 7661,
+          "starsToday": 963,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 21376,
+          "forks": 1680,
+          "starsToday": 4419,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "croffasia/itsaplan",
+          "url": "https://github.com/croffasia/itsaplan",
+          "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
+          "language": "TypeScript",
+          "stars": 3261,
+          "forks": 423,
+          "starsToday": 446,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description": "Chrome DevTools for coding agents",
+          "language": "TypeScript",
+          "stars": 62141,
+          "forks": 5258,
+          "starsToday": 1989,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "WhiskeySockets/Baileys",
+          "url": "https://github.com/WhiskeySockets/Baileys",
+          "description": "Socket-based TS/JavaScript API for WhatsApp Web",
+          "language": "TypeScript",
+          "stars": 11907,
+          "forks": 3590,
+          "starsToday": 118,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+          "language": "TypeScript",
+          "stars": 82618,
+          "forks": 6112,
+          "starsToday": 1965,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "yc-software/qm",
+          "url": "https://github.com/yc-software/qm",
+          "description": "Multiplayer agent harness for teams",
+          "language": "TypeScript",
+          "stars": 16531,
+          "forks": 2046,
+          "starsToday": 398,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "fluxerapp/fluxer",
+          "url": "https://github.com/fluxerapp/fluxer",
+          "description": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
+          "language": "TypeScript",
+          "stars": 11445,
+          "forks": 917,
+          "starsToday": 231,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "iptv-org/iptv",
+          "url": "https://github.com/iptv-org/iptv",
+          "description": "Collection of publicly available IPTV channels from all over the world",
+          "language": "TypeScript",
+          "stars": 146154,
+          "forks": 8759,
+          "starsToday": 1168,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "BytePioneer-AI/codex-host",
+          "url": "https://github.com/BytePioneer-AI/codex-host",
+          "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+          "language": "TypeScript",
+          "stars": 3864,
+          "forks": 386,
+          "starsToday": 206,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "lucasmarkes/hairline",
+          "url": "https://github.com/lucasmarkes/hairline",
+          "description": "Isometric line figures that answer the pointer. For React and for anything with a DOM.",
+          "language": "TypeScript",
+          "stars": 4680,
+          "forks": 309,
+          "starsToday": 430,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 17,
+          "name": "m14r41/PentestingEverything",
+          "url": "https://github.com/m14r41/PentestingEverything",
+          "description": "Complete Solution for VAPT/AppSec and Pentesting Guide: Web | Mobile | API | Thick Client | Source Code Review | DevSecOps | Wireless | Network Pentesting | SAST | DAST etc...",
+          "language": "TypeScript",
+          "stars": 2477,
+          "forks": 562,
+          "starsToday": 107,
+          "starsLabel": "this week"
+        }
+      ]
     }
   ],
   "best": []

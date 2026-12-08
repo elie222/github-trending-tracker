@@ -167,6 +167,179 @@
           "starsLabel": "this week"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-08T18:42:19.576Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "language": null,
+          "stars": 137403,
+          "forks": 15011,
+          "starsToday": 6680,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "anthropics/formal-math",
+          "url": "https://github.com/anthropics/formal-math",
+          "description": null,
+          "language": "Lean",
+          "stars": 2302,
+          "forks": 287,
+          "starsToday": 1039,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "p-e-w/heretic",
+          "url": "https://github.com/p-e-w/heretic",
+          "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+          "language": "Python",
+          "stars": 46404,
+          "forks": 9225,
+          "starsToday": 2245,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "description": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "stars": 4509,
+          "forks": 901,
+          "starsToday": 1296,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 166111,
+          "forks": 10671,
+          "starsToday": 15894,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "description": null,
+          "language": "Python",
+          "stars": 22097,
+          "forks": 3285,
+          "starsToday": 2146,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "stars": 12846,
+          "forks": 1086,
+          "starsToday": 2079,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "language": "C++",
+          "stars": 92210,
+          "forks": 39864,
+          "starsToday": 1243,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "language": "Python",
+          "stars": 25134,
+          "forks": 2594,
+          "starsToday": 867,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "language": "Python",
+          "stars": 82306,
+          "forks": 7485,
+          "starsToday": 3959,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "kunkundi/crossdesk",
+          "url": "https://github.com/kunkundi/crossdesk",
+          "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+          "language": "C++",
+          "stars": 12722,
+          "forks": 1399,
+          "starsToday": 2738,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "language": "Python",
+          "stars": 23320,
+          "forks": 3028,
+          "starsToday": 3834,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 22525,
+          "forks": 2662,
+          "starsToday": 1750,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "language": "HTML",
+          "stars": 80742,
+          "forks": 5556,
+          "starsToday": 4403,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars": 33338,
+          "forks": 2924,
+          "starsToday": 1977,
+          "starsLabel": "this week"
+        }
+      ]
     }
   ],
   "best": []

@@ -12,8 +12,8 @@ UTC day **2026-12-08**.
 
 | List | Result |
 | --- | --- |
-| TypeScript developers (daily) | **#16** elie222 · elie222/rakazo |
-| all languages developers (daily) | not listed |
+| TypeScript developers (daily) | **#6** elie222 · elie222/rakazo |
+| all languages developers (daily) | **#24** elie222 · elie222/rakazo |
 | TypeScript repositories (daily) | not listed |
 | all languages repositories (daily) | not listed |
 
@@ -21,8 +21,8 @@ UTC day **2026-12-08**.
 
 | Name | List | Days listed | Days #1 | Days top 10 | Best | Current on-list streak | Longest on-list streak | Current #1 streak | Longest #1 streak |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
-| elie222 | TypeScript developers (daily) | 438 | 75 | 326 | #1 | 5 days (2026-12-04 – 2026-12-08) | 54 days (2026-09-27 – 2026-11-19) | 0 days | 8 days (2025-07-08 – 2025-07-15) |
-| elie222 | all languages developers (daily) | 198 | 25 | 121 | #1 | 0 days | 10 days (2026-11-09 – 2026-11-18) | 0 days | 3 days (2025-10-22 – 2025-10-24) |
+| elie222 | TypeScript developers (daily) | 438 | 75 | 327 | #1 | 5 days (2026-12-04 – 2026-12-08) | 54 days (2026-09-27 – 2026-11-19) | 0 days | 8 days (2025-07-08 – 2025-07-15) |
+| elie222 | all languages developers (daily) | 199 | 25 | 121 | #1 | 5 days (2026-12-04 – 2026-12-08) | 10 days (2026-11-09 – 2026-11-18) | 0 days | 3 days (2025-10-22 – 2025-10-24) |
 | elie222/inbox-zero | TypeScript repositories (daily) | 22 | 3 | 16 | #1 | 0 days | 4 days (2025-04-03 – 2025-04-06) | 0 days | 2 days (2025-04-04 – 2025-04-05) |
 | elie222/inbox-zero | all languages repositories (daily) | 6 | 0 | 5 | #2 | 0 days | 3 days (2025-04-03 – 2025-04-05) | 0 days | 0 days |
 | elie222/rakazo | TypeScript repositories (daily) | 13 | 0 | 9 | #5 | 0 days | 3 days (2026-10-17 – 2026-10-19) | 0 days | 0 days |
@@ -34,7 +34,7 @@ TypeScript daily and all-languages daily are the lists that matter. Rank is the 
 
 ### TypeScript developers (daily)
 
-438 days listed, 75 days at #1, 326 days in the top 10. Best rank: #1.
+438 days listed, 75 days at #1, 327 days in the top 10. Best rank: #1.
 Current on-list streak: 5 days (2026-12-04 – 2026-12-08), as of 2026-12-08.
 Longest on-list streak: 54 days (2026-09-27 – 2026-11-19).
 Current #1 streak: 0 days, as of 2026-12-08.
@@ -43,7 +43,7 @@ Days at #1: 2024-12-31, 2025-01-03, 2025-01-04, 2025-01-05, 2025-01-18, 2025-01-
 
 | Month | Days | #1 | Top 10 | Best |
 | --- | ---: | ---: | ---: | ---: |
-| 2026-12 | 6 | 0 | 4 | #2 |
+| 2026-12 | 6 | 0 | 5 | #2 |
 | 2026-11 | 22 | 0 | 18 | #3 |
 | 2026-10 | 31 | 2 | 28 | #1 |
 | 2026-09 | 28 | 1 | 20 | #1 |
@@ -72,7 +72,7 @@ Days at #1: 2024-12-31, 2025-01-03, 2025-01-04, 2025-01-05, 2025-01-18, 2025-01-
 
 | Date | Best rank | Featured repo | Source |
 | --- | ---: | --- | --- |
-| 2026-12-08 | #16 | [elie222/rakazo](https://github.com/elie222/rakazo) | live |
+| 2026-12-08 | #6 | [elie222/rakazo](https://github.com/elie222/rakazo) | live |
 | 2026-12-07 | #2 | [elie222/rakazo](https://github.com/elie222/rakazo) | live |
 | 2026-12-06 | #2 | [elie222/rakazo](https://github.com/elie222/rakazo) | live |
 | 2026-12-05 | #5 | [elie222/rakazo](https://github.com/elie222/rakazo) | live |
@@ -513,8 +513,8 @@ Days at #1: 2024-12-31, 2025-01-03, 2025-01-04, 2025-01-05, 2025-01-18, 2025-01-
 
 ### all languages developers (daily)
 
-198 days listed, 25 days at #1, 121 days in the top 10. Best rank: #1.
-Current on-list streak: 0 days, as of 2026-12-08.
+199 days listed, 25 days at #1, 121 days in the top 10. Best rank: #1.
+Current on-list streak: 5 days (2026-12-04 – 2026-12-08), as of 2026-12-08.
 Longest on-list streak: 10 days (2026-11-09 – 2026-11-18).
 Current #1 streak: 0 days, as of 2026-12-08.
 Longest #1 streak: 3 days (2025-10-22 – 2025-10-24).
@@ -522,7 +522,7 @@ Days at #1: 2025-01-18, 2025-02-20, 2025-02-21, 2025-04-04, 2025-04-22, 2025-06-
 
 | Month | Days | #1 | Top 10 | Best |
 | --- | ---: | ---: | ---: | ---: |
-| 2026-12 | 4 | 0 | 2 | #7 |
+| 2026-12 | 5 | 0 | 2 | #7 |
 | 2026-11 | 14 | 0 | 4 | #4 |
 | 2026-10 | 18 | 2 | 8 | #1 |
 | 2026-09 | 8 | 0 | 5 | #5 |
@@ -549,6 +549,7 @@ Days at #1: 2025-01-18, 2025-02-20, 2025-02-21, 2025-04-04, 2025-04-22, 2025-06-
 
 | Date | Best rank | Featured repo | Source |
 | --- | ---: | --- | --- |
+| 2026-12-08 | #24 | [elie222/rakazo](https://github.com/elie222/rakazo) | live |
 | 2026-12-07 | #7 | [elie222/rakazo](https://github.com/elie222/rakazo) | live |
 | 2026-12-06 | #7 | [elie222/rakazo](https://github.com/elie222/rakazo) | live |
 | 2026-12-05 | #20 | [elie222/rakazo](https://github.com/elie222/rakazo) | live |
