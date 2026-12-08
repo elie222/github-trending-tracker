@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "list": "developers",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-08T02:14:41.060Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "tt-a1i",
+          "name": "tt-a1i",
+          "url": "https://github.com/tt-a1i",
+          "featuredRepo": {
+            "name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video an…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "koala73",
+          "name": "Elie Habib",
+          "url": "https://github.com/koala73",
+          "featuredRepo": {
+            "name": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "kim-em",
+          "name": "Kim Morrison",
+          "url": "https://github.com/kim-em",
+          "featuredRepo": {
+            "name": "kim-em/lean-zip",
+            "url": "https://github.com/kim-em/lean-zip",
+            "description": null
+          }
+        },
+        {
+          "rank": 4,
+          "username": "derekross",
+          "name": "Derek Ross",
+          "url": "https://github.com/derekross",
+          "featuredRepo": {
+            "name": "derekross/omamobile",
+            "url": "https://github.com/derekross/omamobile",
+            "description": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "hoangsvit",
+          "name": "David Nguyen",
+          "url": "https://github.com/hoangsvit",
+          "featuredRepo": {
+            "name": "hoangsvit/google-ai",
+            "url": "https://github.com/hoangsvit/google-ai",
+            "description": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual …"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "hrydgard",
+          "name": "Henrik Rydgård",
+          "url": "https://github.com/hrydgard",
+          "featuredRepo": {
+            "name": "hrydgard/ppsspp",
+            "url": "https://github.com/hrydgard/ppsspp",
+            "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJ…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "Cassiiopeia",
+          "name": "SUH SAECHAN",
+          "url": "https://github.com/Cassiiopeia",
+          "featuredRepo": {
+            "name": "Cassiiopeia/pro-sejongpeia",
+            "url": "https://github.com/Cassiiopeia/pro-sejongpeia",
+            "description": "Pro Sejongpeia: 세종대 개발자들의 작은 유토피아 · A little utopia for Sejong developers · 세종대 로그인 API · 세종대학교 포털 인증 (Java/Spring Boot, Python, Node.js)"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "ccch1mneyyy",
+          "name": "Chimney",
+          "url": "https://github.com/ccch1mneyyy",
+          "featuredRepo": {
+            "name": "ccch1mneyyy/dsh-Go",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "rubenfiszel",
+          "name": "Ruben Fiszel",
+          "url": "https://github.com/rubenfiszel",
+          "featuredRepo": null
+        },
+        {
+          "rank": 11,
+          "username": "TimeToBuildBob",
+          "name": "Bob",
+          "url": "https://github.com/TimeToBuildBob",
+          "featuredRepo": null
+        },
+        {
+          "rank": 12,
+          "username": "WenyuChiou",
+          "name": "Wenyu Chiou",
+          "url": "https://github.com/WenyuChiou",
+          "featuredRepo": {
+            "name": "WenyuChiou/awesome-agentic-ai-zh",
+            "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+            "description": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and…"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        },
+        {
+          "rank": 14,
+          "username": "jay23606",
+          "name": "Jay",
+          "url": "https://github.com/jay23606",
+          "featuredRepo": null
+        },
+        {
+          "rank": 15,
+          "username": "ruvnet",
+          "name": "rUv",
+          "url": "https://github.com/ruvnet",
+          "featuredRepo": {
+            "name": "ruvnet/RuView",
+            "url": "https://github.com/ruvnet/RuView",
+            "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a …"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "SysAdminDoc",
+          "name": "Matthew Parker",
+          "url": "https://github.com/SysAdminDoc",
+          "featuredRepo": {
+            "name": "SysAdminDoc/HushGram",
+            "url": "https://github.com/SysAdminDoc/HushGram",
+            "description": "HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 patches for Instagram 457.0.0.55.73."
+          }
+        },
+        {
+          "rank": 17,
+          "username": "ShirosakiMio",
+          "name": "ShirosakiMio",
+          "url": "https://github.com/ShirosakiMio",
+          "featuredRepo": null
+        },
+        {
+          "rank": 18,
+          "username": "LNPANDY",
+          "name": "LNP",
+          "url": "https://github.com/LNPANDY",
+          "featuredRepo": {
+            "name": "LNPANDY/NX2Apple",
+            "url": "https://github.com/LNPANDY/NX2Apple",
+            "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game."
+          }
+        },
+        {
+          "rank": 19,
+          "username": "tenzen-y",
+          "name": "Yuki Iwai",
+          "url": "https://github.com/tenzen-y",
+          "featuredRepo": null
+        },
+        {
+          "rank": 20,
+          "username": "SamuelSchlesinger",
+          "name": "Samuel Schlesinger",
+          "url": "https://github.com/SamuelSchlesinger",
+          "featuredRepo": {
+            "name": "SamuelSchlesinger/HashMath",
+            "url": "https://github.com/SamuelSchlesinger/HashMath",
+            "description": "A proof of concept of a shared mathematical environment without need for version control or naming synchronization."
+          }
+        },
+        {
+          "rank": 21,
+          "username": "lalalune",
+          "name": "Shaw",
+          "url": "https://github.com/lalalune",
+          "featuredRepo": {
+            "name": "lalalune/hyperliquid-source",
+            "url": "https://github.com/lalalune/hyperliquid-source",
+            "description": "Independent Hyperliquid reconstruction research: verified binary evidence, pinned source references, and reproducible static analysis."
+          }
+        },
+        {
+          "rank": 22,
+          "username": "justrach",
+          "name": "Rach",
+          "url": "https://github.com/justrach",
+          "featuredRepo": {
+            "name": "justrach/nanoattention",
+            "url": "https://github.com/justrach/nanoattention",
+            "description": "Native Zig and Metal inference for Flint with checked execution contracts"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "pacocartones",
+          "name": "Paco Cartones",
+          "url": "https://github.com/pacocartones",
+          "featuredRepo": {
+            "name": "pacocartones/free-llm-api-hub",
+            "url": "https://github.com/pacocartones/free-llm-api-hub",
+            "description": "A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own doc…"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "poteto",
+          "name": "lauren",
+          "url": "https://github.com/poteto",
+          "featuredRepo": {
+            "name": "poteto/hiring-without-whiteboards",
+            "url": "https://github.com/poteto/hiring-without-whiteboards",
+            "description": "⭐️ Companies that don't have a broken hiring process"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "JustVugg",
+          "name": "Vincenzo Fornaro",
+          "url": "https://github.com/JustVugg",
+          "featuredRepo": {
+            "name": "JustVugg/colibri",
+            "url": "https://github.com/JustVugg/colibri",
+            "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from…"
+          }
+        }
+      ]
+    }
+  ],
+  "best": []
+}

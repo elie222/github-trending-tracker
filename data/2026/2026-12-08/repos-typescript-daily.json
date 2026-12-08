@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "list": "repos",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-08T02:14:41.060Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 20687,
+          "forks": 1606,
+          "starsToday": 1306,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars": 33107,
+          "forks": 2921,
+          "starsToday": 582,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description": "Chrome DevTools for coding agents",
+          "language": "TypeScript",
+          "stars": 61794,
+          "forks": 5201,
+          "starsToday": 432,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "yamadashy/repomix",
+          "url": "https://github.com/yamadashy/repomix",
+          "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
+          "language": "TypeScript",
+          "stars": 29720,
+          "forks": 1682,
+          "starsToday": 55,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "upscayl/upscayl",
+          "url": "https://github.com/upscayl/upscayl",
+          "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
+          "language": "TypeScript",
+          "stars": 53986,
+          "forks": 2883,
+          "starsToday": 145,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 91607,
+          "forks": 14278,
+          "starsToday": 50,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "TanStack/router",
+          "url": "https://github.com/TanStack/router",
+          "description": "🤖 A client-first, server-capable, fully type-safe router and full-stack framework for the web (React and more).",
+          "language": "TypeScript",
+          "stars": 15494,
+          "forks": 1970,
+          "starsToday": 25,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+          "language": "TypeScript",
+          "stars": 83121,
+          "forks": 9803,
+          "starsToday": 135,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "laurent22/joplin",
+          "url": "https://github.com/laurent22/joplin",
+          "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
+          "language": "TypeScript",
+          "stars": 57517,
+          "forks": 6508,
+          "starsToday": 22,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "cheaper-inference/OmniRoute",
+          "url": "https://github.com/cheaper-inference/OmniRoute",
+          "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+          "language": "TypeScript",
+          "stars": 92836,
+          "forks": 14660,
+          "starsToday": 232,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "simplifaisoul/osiris",
+          "url": "https://github.com/simplifaisoul/osiris",
+          "description": "Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative - 2nZNHm3Lr9umG3DVrzYwHgktwkuKuJRXqqRqs3ewpump",
+          "language": "TypeScript",
+          "stars": 12169,
+          "forks": 2544,
+          "starsToday": 53,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "CodebuffAI/freebuff",
+          "url": "https://github.com/CodebuffAI/freebuff",
+          "description": "The free coding agent",
+          "language": "TypeScript",
+          "stars": 14544,
+          "forks": 1583,
+          "starsToday": 27,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "raycast/extensions",
+          "url": "https://github.com/raycast/extensions",
+          "description": "Everything you need to extend Raycast.",
+          "language": "TypeScript",
+          "stars": 7876,
+          "forks": 7977,
+          "starsToday": 6,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 14,
+          "name": "google-labs-code/design.md",
+          "url": "https://github.com/google-labs-code/design.md",
+          "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
+          "language": "TypeScript",
+          "stars": 29716,
+          "forks": 2408,
+          "starsToday": 60,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 15,
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "language": "TypeScript",
+          "stars": 5194,
+          "forks": 836,
+          "starsToday": 144,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 16,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars": 3851,
+          "forks": 7619,
+          "starsToday": 376,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 17,
+          "name": "bookorbit/bookorbit",
+          "url": "https://github.com/bookorbit/bookorbit",
+          "description": "BookOrbit: Your Reading Space",
+          "language": "TypeScript",
+          "stars": 7073,
+          "forks": 543,
+          "starsToday": 41,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 18,
+          "name": "Stremio/stremio-web",
+          "url": "https://github.com/Stremio/stremio-web",
+          "description": "Stremio - Freedom to Stream",
+          "language": "TypeScript",
+          "stars": 15888,
+          "forks": 1897,
+          "starsToday": 32,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
