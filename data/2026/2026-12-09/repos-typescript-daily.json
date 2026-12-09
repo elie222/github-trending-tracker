@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "list": "repos",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-09T11:36:26.029Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description": "Chrome DevTools for coding agents",
+          "language": "TypeScript",
+          "stars": 62564,
+          "forks": 5273,
+          "starsToday": 577,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+          "language": "TypeScript",
+          "stars": 83618,
+          "forks": 9874,
+          "starsToday": 470,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "language": "TypeScript",
+          "stars": 5730,
+          "forks": 903,
+          "starsToday": 463,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 168260,
+          "forks": 10811,
+          "starsToday": 3082,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "ahmedkhaleel2004/gitdiagram",
+          "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+          "description": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.",
+          "language": "TypeScript",
+          "stars": 19474,
+          "forks": 1477,
+          "starsToday": 192,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 21897,
+          "forks": 1715,
+          "starsToday": 767,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 91725,
+          "forks": 14344,
+          "starsToday": 93,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "BytePioneer-AI/codex-host",
+          "url": "https://github.com/BytePioneer-AI/codex-host",
+          "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+          "language": "TypeScript",
+          "stars": 3897,
+          "forks": 393,
+          "starsToday": 53,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "THU-MAIC/OpenMAIC",
+          "url": "https://github.com/THU-MAIC/OpenMAIC",
+          "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+          "language": "TypeScript",
+          "stars": 46434,
+          "forks": 7116,
+          "starsToday": 319,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "makeplane/plane",
+          "url": "https://github.com/makeplane/plane",
+          "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
+          "language": "TypeScript",
+          "stars": 64003,
+          "forks": 6673,
+          "starsToday": 95,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "LibreChat-AI/LibreChat",
+          "url": "https://github.com/LibreChat-AI/LibreChat",
+          "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+          "language": "TypeScript",
+          "stars": 48018,
+          "forks": 9901,
+          "starsToday": 52,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "Fission-AI/OpenSpec",
+          "url": "https://github.com/Fission-AI/OpenSpec",
+          "description": "Spec-driven development (SDD) for AI coding assistants.",
+          "language": "TypeScript",
+          "stars": 76746,
+          "forks": 5269,
+          "starsToday": 89,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "monid-ai/monid",
+          "url": "https://github.com/monid-ai/monid",
+          "description": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
+          "language": "TypeScript",
+          "stars": 6809,
+          "forks": 885,
+          "starsToday": 437,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 14,
+          "name": "AienTech/dossier",
+          "url": "https://github.com/AienTech/dossier",
+          "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
+          "language": "TypeScript",
+          "stars": 5694,
+          "forks": 1178,
+          "starsToday": 47,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 15,
+          "name": "agentvivekkumar/dontbemichael",
+          "url": "https://github.com/agentvivekkumar/dontbemichael",
+          "description": "A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents",
+          "language": "TypeScript",
+          "stars": 1100,
+          "forks": 553,
+          "starsToday": 190,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 16,
+          "name": "monkeytypegame/monkeytype",
+          "url": "https://github.com/monkeytypegame/monkeytype",
+          "description": "The most customizable typing website with a minimalistic design and a ton of features. Test yourself in various modes, track your progress and improve your speed.",
+          "language": "TypeScript",
+          "stars": 21153,
+          "forks": 3471,
+          "starsToday": 6,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 17,
+          "name": "openai/codex-security",
+          "url": "https://github.com/openai/codex-security",
+          "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
+          "language": "TypeScript",
+          "stars": 14638,
+          "forks": 1173,
+          "starsToday": 23,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 18,
+          "name": "genspark-ai/genoffice",
+          "url": "https://github.com/genspark-ai/genoffice",
+          "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+          "language": "TypeScript",
+          "stars": 13704,
+          "forks": 1887,
+          "starsToday": 227,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

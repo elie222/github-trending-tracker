@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "list": "repos",
+  "language": "typescript",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending/typescript?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-09T11:36:26.029Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 21897,
+          "forks": 1715,
+          "starsToday": 5688,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 168260,
+          "forks": 10811,
+          "starsToday": 17137,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars": 33454,
+          "forks": 2917,
+          "starsToday": 2408,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 22664,
+          "forks": 2655,
+          "starsToday": 1782,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars": 3971,
+          "forks": 7687,
+          "starsToday": 1051,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "WhiteTowerAI/ohmygame",
+          "url": "https://github.com/WhiteTowerAI/ohmygame",
+          "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
+          "language": "TypeScript",
+          "stars": 5960,
+          "forks": 686,
+          "starsToday": 1874,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description": "Chrome DevTools for coding agents",
+          "language": "TypeScript",
+          "stars": 62564,
+          "forks": 5273,
+          "starsToday": 2125,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "google-labs-code/design.md",
+          "url": "https://github.com/google-labs-code/design.md",
+          "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
+          "language": "TypeScript",
+          "stars": 29822,
+          "forks": 2411,
+          "starsToday": 559,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "BytePioneer-AI/codex-host",
+          "url": "https://github.com/BytePioneer-AI/codex-host",
+          "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+          "language": "TypeScript",
+          "stars": 3897,
+          "forks": 393,
+          "starsToday": 228,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "croffasia/itsaplan",
+          "url": "https://github.com/croffasia/itsaplan",
+          "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
+          "language": "TypeScript",
+          "stars": 3285,
+          "forks": 425,
+          "starsToday": 460,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "iptv-org/iptv",
+          "url": "https://github.com/iptv-org/iptv",
+          "description": "Collection of publicly available IPTV channels from all over the world",
+          "language": "TypeScript",
+          "stars": 146262,
+          "forks": 8767,
+          "starsToday": 1200,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "tianma-if/edgeever",
+          "url": "https://github.com/tianma-if/edgeever",
+          "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
+          "language": "TypeScript",
+          "stars": 4186,
+          "forks": 2186,
+          "starsToday": 326,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "lucasmarkes/hairline",
+          "url": "https://github.com/lucasmarkes/hairline",
+          "description": "Isometric line figures that answer the pointer. For React and for anything with a DOM.",
+          "language": "TypeScript",
+          "stars": 4709,
+          "forks": 311,
+          "starsToday": 439,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "language": "TypeScript",
+          "stars": 5730,
+          "forks": 903,
+          "starsToday": 844,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "fluxerapp/fluxer",
+          "url": "https://github.com/fluxerapp/fluxer",
+          "description": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
+          "language": "TypeScript",
+          "stars": 11491,
+          "forks": 918,
+          "starsToday": 254,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "language": "TypeScript",
+          "stars": 17496,
+          "forks": 1808,
+          "starsToday": 2222,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 17,
+          "name": "krillinai/OpenCreator",
+          "url": "https://github.com/krillinai/OpenCreator",
+          "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
+          "language": "TypeScript",
+          "stars": 14984,
+          "forks": 1721,
+          "starsToday": 356,
+          "starsLabel": "this week"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

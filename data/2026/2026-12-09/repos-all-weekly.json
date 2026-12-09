@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "list": "repos",
+  "language": "all",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-09T11:36:26.029Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 21897,
+          "forks": 1715,
+          "starsToday": 5688,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "language": null,
+          "stars": 137886,
+          "forks": 15058,
+          "starsToday": 7273,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "stars": 13959,
+          "forks": 1173,
+          "starsToday": 3172,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "description": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "stars": 4859,
+          "forks": 949,
+          "starsToday": 1879,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "description": null,
+          "language": "Python",
+          "stars": 22395,
+          "forks": 3304,
+          "starsToday": 2300,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "language": "C++",
+          "stars": 58378,
+          "forks": 6760,
+          "starsToday": 8036,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 168260,
+          "forks": 10811,
+          "starsToday": 17137,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "language": "Python",
+          "stars": 25221,
+          "forks": 2606,
+          "starsToday": 1007,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "language": "C++",
+          "stars": 92246,
+          "forks": 39866,
+          "starsToday": 1486,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars": 33454,
+          "forks": 2917,
+          "starsToday": 2408,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "anthropics/formal-math",
+          "url": "https://github.com/anthropics/formal-math",
+          "description": null,
+          "language": "Lean",
+          "stars": 2350,
+          "forks": 291,
+          "starsToday": 804,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 22664,
+          "forks": 2655,
+          "starsToday": 1782,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars": 3971,
+          "forks": 7687,
+          "starsToday": 1051,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "tt-a1i/archify",
+          "url": "https://github.com/tt-a1i/archify",
+          "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+          "language": "JavaScript",
+          "stars": 106569,
+          "forks": 7386,
+          "starsToday": 4283,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "language": "Python",
+          "stars": 82615,
+          "forks": 7500,
+          "starsToday": 3692,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "figma/mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "description": "A guide on how to use the Figma MCP server",
+          "language": "Python",
+          "stars": 2508,
+          "forks": 296,
+          "starsToday": 256,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 17,
+          "name": "Asymptote-Labs/agent-beacon",
+          "url": "https://github.com/Asymptote-Labs/agent-beacon",
+          "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+          "language": "Go",
+          "stars": 4286,
+          "forks": 390,
+          "starsToday": 604,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 18,
+          "name": "kunkundi/crossdesk",
+          "url": "https://github.com/kunkundi/crossdesk",
+          "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+          "language": "C++",
+          "stars": 12968,
+          "forks": 1423,
+          "starsToday": 2514,
+          "starsLabel": "this week"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

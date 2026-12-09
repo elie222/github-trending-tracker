@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "list": "developers",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-09T11:36:26.029Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "tt-a1i",
+          "name": "tt-a1i",
+          "url": "https://github.com/tt-a1i",
+          "featuredRepo": {
+            "name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video an…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "hoangsvit",
+          "name": "David Nguyen",
+          "url": "https://github.com/hoangsvit",
+          "featuredRepo": {
+            "name": "hoangsvit/google-ai",
+            "url": "https://github.com/hoangsvit/google-ai",
+            "description": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual …"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "koala73",
+          "name": "Elie Habib",
+          "url": "https://github.com/koala73",
+          "featuredRepo": {
+            "name": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "jay23606",
+          "name": "Jay",
+          "url": "https://github.com/jay23606",
+          "featuredRepo": null
+        },
+        {
+          "rank": 5,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "derekross",
+          "name": "Derek Ross",
+          "url": "https://github.com/derekross",
+          "featuredRepo": {
+            "name": "derekross/omamobile",
+            "url": "https://github.com/derekross/omamobile",
+            "description": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "hrydgard",
+          "name": "Henrik Rydgård",
+          "url": "https://github.com/hrydgard",
+          "featuredRepo": {
+            "name": "hrydgard/ppsspp",
+            "url": "https://github.com/hrydgard/ppsspp",
+            "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJ…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "klarkxy",
+          "name": "Klarkxy",
+          "url": "https://github.com/klarkxy",
+          "featuredRepo": {
+            "name": "klarkxy/gemini-pstack",
+            "url": "https://github.com/klarkxy/gemini-pstack",
+            "description": "Gemini App adaptation of Poteto's pstack: rigorous engineering playbooks, 24 principles, and cloud-sandbox verification"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "amir20",
+          "name": "Amir Raminfar",
+          "url": "https://github.com/amir20",
+          "featuredRepo": {
+            "name": "amir20/dozzle",
+            "url": "https://github.com/amir20/dozzle",
+            "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
+          }
+        },
+        {
+          "rank": 10,
+          "username": "DeusData",
+          "name": "Martin Vogel",
+          "url": "https://github.com/DeusData",
+          "featuredRepo": {
+            "name": "DeusData/codebase-memory-mcp",
+            "url": "https://github.com/DeusData/codebase-memory-mcp",
+            "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP too…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "WenyuChiou",
+          "name": "Wenyu Chiou",
+          "url": "https://github.com/WenyuChiou",
+          "featuredRepo": {
+            "name": "WenyuChiou/awesome-agentic-ai-zh",
+            "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+            "description": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and…"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "ruvnet",
+          "name": "rUv",
+          "url": "https://github.com/ruvnet",
+          "featuredRepo": {
+            "name": "ruvnet/RuView",
+            "url": "https://github.com/ruvnet/RuView",
+            "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a …"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "kim-em",
+          "name": "Kim Morrison",
+          "url": "https://github.com/kim-em",
+          "featuredRepo": {
+            "name": "kim-em/exotic-s4",
+            "url": "https://github.com/kim-em/exotic-s4",
+            "description": "Racing to a Lean formalization of the claimed Khovanov-homology disproof of the smooth 4D Poincaré conjecture"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "LNPANDY",
+          "name": "LNP",
+          "url": "https://github.com/LNPANDY",
+          "featuredRepo": {
+            "name": "LNPANDY/NX2Apple",
+            "url": "https://github.com/LNPANDY/NX2Apple",
+            "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game."
+          }
+        },
+        {
+          "rank": 16,
+          "username": "n3wth",
+          "name": "Oliver Newth",
+          "url": "https://github.com/n3wth",
+          "featuredRepo": {
+            "name": "n3wth/r3",
+            "url": "https://github.com/n3wth/r3",
+            "description": "Persistent memory for AI apps over MCP"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "BBuf",
+          "name": "Xiaoyu Zhang",
+          "url": "https://github.com/BBuf",
+          "featuredRepo": {
+            "name": "BBuf/AI-Infra-Auto-Driven-SKILLS",
+            "url": "https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS",
+            "description": "Agent skills for benchmarking LLM serving, interpreting GPU traces, and validating support for new models."
+          }
+        },
+        {
+          "rank": 18,
+          "username": "mikepenz",
+          "name": "Mike Penz",
+          "url": "https://github.com/mikepenz",
+          "featuredRepo": {
+            "name": "mikepenz/AboutLibraries",
+            "url": "https://github.com/mikepenz/AboutLibraries",
+            "description": "AboutLibraries automatically collects all dependencies and licenses of any gradle project (Kotlin MultiPlatform), and provides easy to in…"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "OutThisLife",
+          "name": "brooklyn!",
+          "url": "https://github.com/OutThisLife",
+          "featuredRepo": {
+            "name": "OutThisLife/glassen",
+            "url": "https://github.com/OutThisLife/glassen",
+            "description": "Elastic glass lenses with Rust motion, WebGL 2 optics and React adapters."
+          }
+        },
+        {
+          "rank": 20,
+          "username": "teorth",
+          "name": "teorth",
+          "url": "https://github.com/teorth",
+          "featuredRepo": {
+            "name": "teorth/analysis",
+            "url": "https://github.com/teorth/analysis",
+            "description": "A Lean companion to Analysis I"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "RockChinQ",
+          "name": "🍪",
+          "url": "https://github.com/RockChinQ",
+          "featuredRepo": {
+            "name": "RockChinQ/free-one-api",
+            "url": "https://github.com/RockChinQ/free-one-api",
+            "description": "LLM 逆向工程接口管理 | 通过标准 OpenAI API 访问 ChatGPT / gpt4free / Bard / Claude / HuggingChat / 通义千问 等 AI 的破解版 || ChatGPT reverse engineering API ma…"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "mdrxy",
+          "name": "Mason Daugherty",
+          "url": "https://github.com/mdrxy",
+          "featuredRepo": null
+        },
+        {
+          "rank": 23,
+          "username": "Alan-TheGentleman",
+          "name": "Alan Buscaglia",
+          "url": "https://github.com/Alan-TheGentleman",
+          "featuredRepo": {
+            "name": "Alan-TheGentleman/angular21-zoneless",
+            "url": "https://github.com/Alan-TheGentleman/angular21-zoneless",
+            "description": "Angular 21 Zoneless Demo - Signal Inputs, Resource API, Linked Signals"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 25,
+          "username": "mitchellh",
+          "name": "Mitchell Hashimoto",
+          "url": "https://github.com/mitchellh",
+          "featuredRepo": {
+            "name": "mitchellh/vouch",
+            "url": "https://github.com/mitchellh/vouch",
+            "description": "A community trust management system based on explicit vouches to participate."
+          }
+        }
+      ]
+    }
+  ],
+  "best": [
+    {
+      "kind": "developer",
+      "key": "elie222",
+      "url": "https://github.com/elie222",
+      "bestRank": 24,
+      "scrapedAt": "2026-12-09T11:36:26.029Z",
+      "starsToday": null,
+      "featuredRepo": "elie222/rakazo"
+    }
+  ]
+}
