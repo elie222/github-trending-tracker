@@ -276,6 +276,277 @@
           "featuredRepo": null
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-10T22:58:34.493Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "lidge-jun",
+          "name": "JUN",
+          "url": "https://github.com/lidge-jun",
+          "featuredRepo": {
+            "name": "lidge-jun/opencodex",
+            "url": "https://github.com/lidge-jun/opencodex",
+            "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK,…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "MervinPraison",
+          "name": "Mervin Praison",
+          "url": "https://github.com/MervinPraison",
+          "featuredRepo": {
+            "name": "MervinPraison/PraisonAI",
+            "url": "https://github.com/MervinPraison/PraisonAI",
+            "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that …"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 4,
+          "username": "Alan-TheGentleman",
+          "name": "Alan Buscaglia",
+          "url": "https://github.com/Alan-TheGentleman",
+          "featuredRepo": {
+            "name": "Alan-TheGentleman/gentleman-book-mcp",
+            "url": "https://github.com/Alan-TheGentleman/gentleman-book-mcp",
+            "description": "MCP Server for Gentleman Programming Book - Give AI assistants direct access to 18 chapters of software architecture knowledge"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        },
+        {
+          "rank": 6,
+          "username": "koala73",
+          "name": "Elie Habib",
+          "url": "https://github.com/koala73",
+          "featuredRepo": {
+            "name": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "jamiepine",
+          "name": "Jamie Pine",
+          "url": "https://github.com/jamiepine",
+          "featuredRepo": {
+            "name": "jamiepine/voicebox",
+            "url": "https://github.com/jamiepine/voicebox",
+            "description": "The open-source AI voice studio. Clone, dictate, create."
+          }
+        },
+        {
+          "rank": 8,
+          "username": "hiyouga",
+          "name": "Yaowei Zheng",
+          "url": "https://github.com/hiyouga",
+          "featuredRepo": {
+            "name": "hiyouga/LlamaFactory",
+            "url": "https://github.com/hiyouga/LlamaFactory",
+            "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "Wei-Shaw",
+          "name": "Wesley Liddick",
+          "url": "https://github.com/Wei-Shaw",
+          "featuredRepo": {
+            "name": "Wei-Shaw/sub2api",
+            "url": "https://github.com/Wei-Shaw/sub2api",
+            "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "danielhanchen",
+          "name": "Daniel Han",
+          "url": "https://github.com/danielhanchen",
+          "featuredRepo": {
+            "name": "danielhanchen/llama.cpp",
+            "url": "https://github.com/danielhanchen/llama.cpp",
+            "description": "LLM inference in C/C++"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "mdrxy",
+          "name": "Mason Daugherty",
+          "url": "https://github.com/mdrxy",
+          "featuredRepo": null
+        },
+        {
+          "rank": 12,
+          "username": "Shubhamsaboo",
+          "name": "Shubham Saboo",
+          "url": "https://github.com/Shubhamsaboo",
+          "featuredRepo": {
+            "name": "Shubhamsaboo/awesome-llm-apps",
+            "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+            "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
+          }
+        },
+        {
+          "rank": 13,
+          "username": "JustVugg",
+          "name": "Vincenzo Fornaro",
+          "url": "https://github.com/JustVugg",
+          "featuredRepo": {
+            "name": "JustVugg/colibri",
+            "url": "https://github.com/JustVugg/colibri",
+            "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from…"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "hrydgard",
+          "name": "Henrik Rydgård",
+          "url": "https://github.com/hrydgard",
+          "featuredRepo": {
+            "name": "hrydgard/ppsspp",
+            "url": "https://github.com/hrydgard/ppsspp",
+            "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJ…"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "Gaurav-Gosain",
+          "name": "Gaurav Gosain",
+          "url": "https://github.com/Gaurav-Gosain",
+          "featuredRepo": {
+            "name": "Gaurav-Gosain/tuios",
+            "url": "https://github.com/Gaurav-Gosain/tuios",
+            "description": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox …"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "kylesayrs",
+          "name": "Kyle Sayers",
+          "url": "https://github.com/kylesayrs",
+          "featuredRepo": {
+            "name": "kylesayrs/ATAK_push_cots",
+            "url": "https://github.com/kylesayrs/ATAK_push_cots",
+            "description": "Push Cursor on Target messages to TAK clients with attachments and other information"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "earlephilhower",
+          "name": "Earle F. Philhower, III",
+          "url": "https://github.com/earlephilhower",
+          "featuredRepo": {
+            "name": "earlephilhower/arduino-pico",
+            "url": "https://github.com/earlephilhower/arduino-pico",
+            "description": "Raspberry Pi Pico Arduino core, for all RP2040 and RP2350 boards"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "777genius",
+          "name": "Илия",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "timothycarambat",
+          "name": "Timothy Carambat",
+          "url": "https://github.com/timothycarambat",
+          "featuredRepo": null
+        },
+        {
+          "rank": 20,
+          "username": "aeyakovenko",
+          "name": "anatoly yakovenko",
+          "url": "https://github.com/aeyakovenko",
+          "featuredRepo": {
+            "name": "aeyakovenko/lean-svm",
+            "url": "https://github.com/aeyakovenko/lean-svm",
+            "description": "Native Lean 4 to Solana sBPF optimizing compiler toolchain"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "justrach",
+          "name": "Rach",
+          "url": "https://github.com/justrach",
+          "featuredRepo": {
+            "name": "justrach/nanoattention",
+            "url": "https://github.com/justrach/nanoattention",
+            "description": "Native Zig and Metal inference for Flint with checked execution contracts"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "jtydhr88",
+          "name": "Terry Jia",
+          "url": "https://github.com/jtydhr88",
+          "featuredRepo": {
+            "name": "jtydhr88/screenwriting-skills",
+            "url": "https://github.com/jtydhr88/screenwriting-skills",
+            "description": "Professional agent skills for screenwriting, television writing and dramaturgy"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "kevaundray",
+          "name": "kevaundray",
+          "url": "https://github.com/kevaundray",
+          "featuredRepo": null
+        },
+        {
+          "rank": 24,
+          "username": "KyleAMathews",
+          "name": "Kyle Mathews",
+          "url": "https://github.com/KyleAMathews",
+          "featuredRepo": {
+            "name": "KyleAMathews/claude-code-ui",
+            "url": "https://github.com/KyleAMathews/claude-code-ui",
+            "description": "Claude Code session tracker UI with real-time updates via Durable Streams"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "RealKai42",
+          "name": "Kai",
+          "url": "https://github.com/RealKai42",
+          "featuredRepo": {
+            "name": "RealKai42/qwerty-learner",
+            "url": "https://github.com/RealKai42/qwerty-learner",
+            "description": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers"
+          }
+        }
+      ]
     }
   ],
   "best": [
@@ -283,8 +554,8 @@
       "kind": "developer",
       "key": "elie222",
       "url": "https://github.com/elie222",
-      "bestRank": 8,
-      "scrapedAt": "2026-12-10T03:15:08.882Z",
+      "bestRank": 3,
+      "scrapedAt": "2026-12-10T22:58:34.493Z",
       "starsToday": null,
       "featuredRepo": "elie222/rakazo"
     }
