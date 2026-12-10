@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "list": "repos",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-10T03:15:08.882Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "stars": 15017,
+          "forks": 1262,
+          "starsToday": 1598,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 10057,
+          "forks": 1897,
+          "starsToday": 601,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "language": "Python",
+          "stars": 82930,
+          "forks": 7977,
+          "starsToday": 344,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "description": "Hindsight: Agent Memory That Learns",
+          "language": "Python",
+          "stars": 68499,
+          "forks": 8229,
+          "starsToday": 1573,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+          "language": "TypeScript",
+          "stars": 83851,
+          "forks": 9889,
+          "starsToday": 465,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars": 35454,
+          "forks": 2445,
+          "starsToday": 114,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "language": "TypeScript",
+          "stars": 6455,
+          "forks": 958,
+          "starsToday": 504,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "language": "Python",
+          "stars": 20727,
+          "forks": 1948,
+          "starsToday": 265,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "ethanplusai/sellbird",
+          "url": "https://github.com/ethanplusai/sellbird",
+          "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+          "language": "Python",
+          "stars": 9882,
+          "forks": 2016,
+          "starsToday": 264,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "rancher/rancher",
+          "url": "https://github.com/rancher/rancher",
+          "description": "Complete container management platform",
+          "language": "Go",
+          "stars": 26389,
+          "forks": 3279,
+          "starsToday": 169,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "XiaomingX/ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+          "language": "CSS",
+          "stars": 9910,
+          "forks": 923,
+          "starsToday": 232,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "elastic/elasticsearch",
+          "url": "https://github.com/elastic/elasticsearch",
+          "description": "Free and Open Source, Distributed, RESTful Search Engine",
+          "language": "Java",
+          "stars": 79250,
+          "forks": 26188,
+          "starsToday": 202,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
