@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "list": "developers",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-12T09:42:25.697Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "lidge-jun",
+          "name": "JUN",
+          "url": "https://github.com/lidge-jun",
+          "featuredRepo": {
+            "name": "lidge-jun/opencodex",
+            "url": "https://github.com/lidge-jun/opencodex",
+            "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK,…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "777genius",
+          "name": "Илия",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "koala73",
+          "name": "Elie Habib",
+          "url": "https://github.com/koala73",
+          "featuredRepo": {
+            "name": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "nwparker",
+          "name": "Neil",
+          "url": "https://github.com/nwparker",
+          "featuredRepo": {
+            "name": "nwparker/orca-mirror",
+            "url": "https://github.com/nwparker/orca-mirror",
+            "description": "Mirror of stablyai/orca"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 7,
+          "username": "PaulKinlan",
+          "name": "Paul Kinlan",
+          "url": "https://github.com/PaulKinlan",
+          "featuredRepo": {
+            "name": "PaulKinlan/ring-world",
+            "url": "https://github.com/PaulKinlan/ring-world",
+            "description": null
+          }
+        },
+        {
+          "rank": 8,
+          "username": "RealKai42",
+          "name": "Kai",
+          "url": "https://github.com/RealKai42",
+          "featuredRepo": {
+            "name": "RealKai42/qwerty-learner",
+            "url": "https://github.com/RealKai42/qwerty-learner",
+            "description": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        },
+        {
+          "rank": 10,
+          "username": "arvinxx",
+          "name": "Arvin Xu",
+          "url": "https://github.com/arvinxx",
+          "featuredRepo": {
+            "name": "arvinxx/dumi-theme-antd-style",
+            "url": "https://github.com/arvinxx/dumi-theme-antd-style",
+            "description": "dumi-theme for antd-style site"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "KyleAMathews",
+          "name": "Kyle Mathews",
+          "url": "https://github.com/KyleAMathews",
+          "featuredRepo": {
+            "name": "KyleAMathews/claude-code-ui",
+            "url": "https://github.com/KyleAMathews/claude-code-ui",
+            "description": "Claude Code session tracker UI with real-time updates via Durable Streams"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "wenshao",
+          "name": "Shaojin Wen",
+          "url": "https://github.com/wenshao",
+          "featuredRepo": {
+            "name": "wenshao/qwen-code",
+            "url": "https://github.com/wenshao/qwen-code",
+            "description": "An open-source AI agent that lives in your terminal."
+          }
+        },
+        {
+          "rank": 13,
+          "username": "KanishJebaMathewM",
+          "name": "Kanish Jeba Mathew M",
+          "url": "https://github.com/KanishJebaMathewM",
+          "featuredRepo": {
+            "name": "KanishJebaMathewM/DSA_Studio",
+            "url": "https://github.com/KanishJebaMathewM/DSA_Studio",
+            "description": "DSA Studio is a roadmap-driven practice tracker designed to help you upskill in Data Structures and Algorithms from scratch"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "forrestchang",
+          "name": "Jiayuan Zhang",
+          "url": "https://github.com/forrestchang",
+          "featuredRepo": {
+            "name": "forrestchang/glue",
+            "url": "https://github.com/forrestchang/glue",
+            "description": null
+          }
+        },
+        {
+          "rank": 15,
+          "username": "backnotprop",
+          "name": "Michael Ramos",
+          "url": "https://github.com/backnotprop",
+          "featuredRepo": {
+            "name": "backnotprop/plannotator",
+            "url": "https://github.com/backnotprop/plannotator",
+            "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedba…"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "ruvnet",
+          "name": "rUv",
+          "url": "https://github.com/ruvnet",
+          "featuredRepo": {
+            "name": "ruvnet/ruflo",
+            "url": "https://github.com/ruvnet/ruflo",
+            "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI system…"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "n3wth",
+          "name": "Oliver Newth",
+          "url": "https://github.com/n3wth",
+          "featuredRepo": {
+            "name": "n3wth/r3",
+            "url": "https://github.com/n3wth/r3",
+            "description": "Persistent memory for AI apps over MCP"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "morluto",
+          "name": "morluto",
+          "url": "https://github.com/morluto",
+          "featuredRepo": {
+            "name": "morluto/rea",
+            "url": "https://github.com/morluto/rea",
+            "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "colbymchenry",
+          "name": "Colby Mchenry",
+          "url": "https://github.com/colbymchenry",
+          "featuredRepo": {
+            "name": "colbymchenry/codegraph",
+            "url": "https://github.com/colbymchenry/codegraph",
+            "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilo…"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "dzianisv",
+          "name": "Den",
+          "url": "https://github.com/dzianisv",
+          "featuredRepo": {
+            "name": "dzianisv/opencode-mobile",
+            "url": "https://github.com/dzianisv/opencode-mobile",
+            "description": "OpenCode Mobile — open-source Android client for the OpenCode AI coding agent. Run AI coding sessions from your phone against your self-h…"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "jkomyno",
+          "name": "Alberto Schiabel",
+          "url": "https://github.com/jkomyno",
+          "featuredRepo": {
+            "name": "jkomyno/ritaglio",
+            "url": "https://github.com/jkomyno/ritaglio",
+            "description": "Extract X posts, articles, and threads as Markdown with direct media links."
+          }
+        },
+        {
+          "rank": 22,
+          "username": "seandavi",
+          "name": "Sean Davis",
+          "url": "https://github.com/seandavi",
+          "featuredRepo": {
+            "name": "seandavi/pi-freehand",
+            "url": "https://github.com/seandavi/pi-freehand",
+            "description": "Freehand mode for pi: one bash tool, a minimal prompt, and a meter that rolls up usage from nested pi runs"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "zsviczian",
+          "name": "zsviczian",
+          "url": "https://github.com/zsviczian",
+          "featuredRepo": {
+            "name": "zsviczian/obsidian-excalidraw-plugin",
+            "url": "https://github.com/zsviczian/obsidian-excalidraw-plugin",
+            "description": "A plugin to edit and view Excalidraw drawings in Obsidian"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "alexechoi",
+          "name": "Alex Choi",
+          "url": "https://github.com/alexechoi",
+          "featuredRepo": {
+            "name": "alexechoi/agent-after-hours",
+            "url": "https://github.com/alexechoi/agent-after-hours",
+            "description": "Let your agents relax after a hard day of work in London"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "fengmk2",
+          "name": "MK (fengmk2)",
+          "url": "https://github.com/fengmk2",
+          "featuredRepo": {
+            "name": "fengmk2/myflare",
+            "url": "https://github.com/fengmk2/myflare",
+            "description": "Self-host Workers and SQLite-backed Durable Objects with workerd, a local CLI and Cloudflare Tunnel."
+          }
+        }
+      ]
+    }
+  ],
+  "best": [
+    {
+      "kind": "developer",
+      "key": "elie222",
+      "url": "https://github.com/elie222",
+      "bestRank": 6,
+      "scrapedAt": "2026-12-12T09:42:25.697Z",
+      "starsToday": null,
+      "featuredRepo": "elie222/rakazo"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "list": "repos",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-12T09:42:25.697Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 93163,
+          "forks": 14633,
+          "starsToday": 675,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "language": "TypeScript",
+          "stars": 3434,
+          "forks": 527,
+          "starsToday": 413,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "garrytan/gstack",
+          "url": "https://github.com/garrytan/gstack",
+          "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+          "language": "TypeScript",
+          "stars": 143693,
+          "forks": 21343,
+          "starsToday": 265,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "genspark-ai/genoffice",
+          "url": "https://github.com/genspark-ai/genoffice",
+          "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+          "language": "TypeScript",
+          "stars": 14532,
+          "forks": 1955,
+          "starsToday": 445,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "ahmedkhaleel2004/gitdiagram",
+          "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+          "description": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.",
+          "language": "TypeScript",
+          "stars": 19860,
+          "forks": 1505,
+          "starsToday": 111,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "anthropics/claude-code",
+          "url": "https://github.com/anthropics/claude-code",
+          "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+          "language": "TypeScript",
+          "stars": 159033,
+          "forks": 25128,
+          "starsToday": 202,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars": 4430,
+          "forks": 7922,
+          "starsToday": 128,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "arduino/arduino-ide",
+          "url": "https://github.com/arduino/arduino-ide",
+          "description": "Arduino IDE 2.x",
+          "language": "TypeScript",
+          "stars": 3512,
+          "forks": 679,
+          "starsToday": 15,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "vercel-labs/json-render",
+          "url": "https://github.com/vercel-labs/json-render",
+          "description": "The Generative UI framework",
+          "language": "TypeScript",
+          "stars": 20096,
+          "forks": 1081,
+          "starsToday": 49,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "AienTech/dossier",
+          "url": "https://github.com/AienTech/dossier",
+          "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
+          "language": "TypeScript",
+          "stars": 5897,
+          "forks": 1191,
+          "starsToday": 56,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "can1357/oh-my-pi",
+          "url": "https://github.com/can1357/oh-my-pi",
+          "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+          "language": "TypeScript",
+          "stars": 41026,
+          "forks": 4847,
+          "starsToday": 86,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "THU-MAIC/OpenMAIC",
+          "url": "https://github.com/THU-MAIC/OpenMAIC",
+          "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+          "language": "TypeScript",
+          "stars": 46960,
+          "forks": 7178,
+          "starsToday": 169,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "tradingview/lightweight-charts",
+          "url": "https://github.com/tradingview/lightweight-charts",
+          "description": "Performant financial charts built with HTML5 canvas",
+          "language": "TypeScript",
+          "stars": 18265,
+          "forks": 2796,
+          "starsToday": 27,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 14,
+          "name": "netease-youdao/LobsterAI",
+          "url": "https://github.com/netease-youdao/LobsterAI",
+          "description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
+          "language": "TypeScript",
+          "stars": 6595,
+          "forks": 1048,
+          "starsToday": 112,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 15,
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "language": "TypeScript",
+          "stars": 8042,
+          "forks": 1129,
+          "starsToday": 990,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 16,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 176618,
+          "forks": 11366,
+          "starsToday": 3266,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 17,
+          "name": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "language": "TypeScript",
+          "stars": 97470,
+          "forks": 16559,
+          "starsToday": 1222,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

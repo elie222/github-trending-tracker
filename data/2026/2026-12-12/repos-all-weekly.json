@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "list": "repos",
+  "language": "all",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-12T09:42:25.697Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "stars": 17872,
+          "forks": 1539,
+          "starsToday": 7587,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "description": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "stars": 6240,
+          "forks": 1141,
+          "starsToday": 3232,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 22904,
+          "forks": 1774,
+          "starsToday": 5928,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "language": "C++",
+          "stars": 60994,
+          "forks": 7040,
+          "starsToday": 9831,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "description": null,
+          "language": "Python",
+          "stars": 23253,
+          "forks": 3442,
+          "starsToday": 2919,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "language": null,
+          "stars": 139364,
+          "forks": 15175,
+          "starsToday": 6685,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 11127,
+          "forks": 2034,
+          "starsToday": 3748,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "language": "Python",
+          "stars": 25528,
+          "forks": 2644,
+          "starsToday": 1236,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars": 33812,
+          "forks": 2941,
+          "starsToday": 2684,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "language": "Python",
+          "stars": 23426,
+          "forks": 2266,
+          "starsToday": 3346,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars": 4430,
+          "forks": 7922,
+          "starsToday": 1497,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 176618,
+          "forks": 11366,
+          "starsToday": 19578,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "language": "C++",
+          "stars": 92369,
+          "forks": 39867,
+          "starsToday": 1547,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "jackwener/OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI",
+          "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "language": "JavaScript",
+          "stars": 33211,
+          "forks": 3331,
+          "starsToday": 1558,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "language": "Python",
+          "stars": 83524,
+          "forks": 8037,
+          "starsToday": 2539,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "ethanplusai/sellbird",
+          "url": "https://github.com/ethanplusai/sellbird",
+          "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+          "language": "Python",
+          "stars": 10700,
+          "forks": 2130,
+          "starsToday": 2247,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 17,
+          "name": "dmtrKovalenko/fframes",
+          "url": "https://github.com/dmtrKovalenko/fframes",
+          "description": "programmatic video rendering framework that is actually fast",
+          "language": "Rust",
+          "stars": 6858,
+          "forks": 229,
+          "starsToday": 1748,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 18,
+          "name": "figma/mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "description": "A guide on how to use the Figma MCP server",
+          "language": "Python",
+          "stars": 2620,
+          "forks": 300,
+          "starsToday": 336,
+          "starsLabel": "this week"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
