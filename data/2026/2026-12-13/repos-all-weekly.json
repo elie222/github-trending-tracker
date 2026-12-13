@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "list": "repos",
+  "language": "all",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-13T04:36:10.953Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "stars": 18496,
+          "forks": 1576,
+          "starsToday": 8325,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "description": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "stars": 6500,
+          "forks": 1144,
+          "starsToday": 3362,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 11315,
+          "forks": 2018,
+          "starsToday": 3784,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "language": "Python",
+          "stars": 24028,
+          "forks": 2562,
+          "starsToday": 4248,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 23177,
+          "forks": 1705,
+          "starsToday": 5302,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "language": "C++",
+          "stars": 61727,
+          "forks": 7036,
+          "starsToday": 9798,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "description": null,
+          "language": "Python",
+          "stars": 23355,
+          "forks": 3417,
+          "starsToday": 2656,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars": 33910,
+          "forks": 2875,
+          "starsToday": 2254,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 178067,
+          "forks": 11484,
+          "starsToday": 19818,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars": 38039,
+          "forks": 2766,
+          "starsToday": 2655,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "language": "Python",
+          "stars": 25594,
+          "forks": 2581,
+          "starsToday": 1245,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "language": null,
+          "stars": 139754,
+          "forks": 15190,
+          "starsToday": 5515,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "language": "TypeScript",
+          "stars": 8233,
+          "forks": 1144,
+          "starsToday": 3177,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "language": "Python",
+          "stars": 83704,
+          "forks": 7995,
+          "starsToday": 2659,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "language": "C++",
+          "stars": 92401,
+          "forks": 39805,
+          "starsToday": 1291,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 93629,
+          "forks": 14899,
+          "starsToday": 1817,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 17,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars": 4601,
+          "forks": 7935,
+          "starsToday": 1389,
+          "starsLabel": "this week"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
