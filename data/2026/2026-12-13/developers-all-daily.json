@@ -276,6 +276,281 @@
           }
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-13T21:50:59.361Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "hrydgard",
+          "name": "Henrik Rydgård",
+          "url": "https://github.com/hrydgard",
+          "featuredRepo": {
+            "name": "hrydgard/ppsspp",
+            "url": "https://github.com/hrydgard/ppsspp",
+            "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJ…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "JustVugg",
+          "name": "Vincenzo Fornaro",
+          "url": "https://github.com/JustVugg",
+          "featuredRepo": {
+            "name": "JustVugg/colibri",
+            "url": "https://github.com/JustVugg/colibri",
+            "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from…"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "MervinPraison",
+          "name": "Mervin Praison",
+          "url": "https://github.com/MervinPraison",
+          "featuredRepo": {
+            "name": "MervinPraison/PraisonAI",
+            "url": "https://github.com/MervinPraison/PraisonAI",
+            "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that …"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "flaviomartil",
+          "name": "Flávio Martil",
+          "url": "https://github.com/flaviomartil",
+          "featuredRepo": {
+            "name": "flaviomartil/herdr-jev",
+            "url": "https://github.com/flaviomartil/herdr-jev",
+            "description": "Jev-driven multi-model triage and Triad orchestration plugin for Herdr and AI-Harness"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "lidge-jun",
+          "name": "JUN",
+          "url": "https://github.com/lidge-jun",
+          "featuredRepo": {
+            "name": "lidge-jun/opencodex",
+            "url": "https://github.com/lidge-jun/opencodex",
+            "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK,…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "mxsm",
+          "name": "mxsm",
+          "url": "https://github.com/mxsm",
+          "featuredRepo": {
+            "name": "mxsm/rocketmq-rust",
+            "url": "https://github.com/mxsm/rocketmq-rust",
+            "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "kevaundray",
+          "name": "kevaundray",
+          "url": "https://github.com/kevaundray",
+          "featuredRepo": null
+        },
+        {
+          "rank": 8,
+          "username": "vshulcz",
+          "name": "Vlad Shulcz",
+          "url": "https://github.com/vshulcz",
+          "featuredRepo": {
+            "name": "vshulcz/deja-vu",
+            "url": "https://github.com/vshulcz/deja-vu",
+            "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search."
+          }
+        },
+        {
+          "rank": 9,
+          "username": "pacocartones",
+          "name": "Paco Cartones",
+          "url": "https://github.com/pacocartones",
+          "featuredRepo": {
+            "name": "pacocartones/free-llm-api-hub",
+            "url": "https://github.com/pacocartones/free-llm-api-hub",
+            "description": "A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own doc…"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "pengx17",
+          "name": "Peng Xiao",
+          "url": "https://github.com/pengx17",
+          "featuredRepo": {
+            "name": "pengx17/live2d-forge",
+            "url": "https://github.com/pengx17/live2d-forge",
+            "description": "Single-image to Live2D pipeline, pure-WebGPU interactive stage, and 27-gate automated QA."
+          }
+        },
+        {
+          "rank": 11,
+          "username": "ccch1mneyyy",
+          "name": "Chimney",
+          "url": "https://github.com/ccch1mneyyy",
+          "featuredRepo": {
+            "name": "ccch1mneyyy/dsh-Go",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "lalalune",
+          "name": "Shaw",
+          "url": "https://github.com/lalalune",
+          "featuredRepo": {
+            "name": "lalalune/hyperliquid-source",
+            "url": "https://github.com/lalalune/hyperliquid-source",
+            "description": "Independent Hyperliquid reconstruction research: verified binary evidence, pinned source references, and reproducible static analysis."
+          }
+        },
+        {
+          "rank": 13,
+          "username": "777genius",
+          "name": "iliya",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "tt-a1i",
+          "name": "tt-a1i",
+          "url": "https://github.com/tt-a1i",
+          "featuredRepo": {
+            "name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video an…"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "Wei-Shaw",
+          "name": "Wesley Liddick",
+          "url": "https://github.com/Wei-Shaw",
+          "featuredRepo": {
+            "name": "Wei-Shaw/sub2api",
+            "url": "https://github.com/Wei-Shaw/sub2api",
+            "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "amElnagdy",
+          "name": "Ahmed Nagdy",
+          "url": "https://github.com/amElnagdy",
+          "featuredRepo": {
+            "name": "amElnagdy/delegate-skills",
+            "url": "https://github.com/amElnagdy/delegate-skills",
+            "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer."
+          }
+        },
+        {
+          "rank": 17,
+          "username": "kunchenguid",
+          "name": "Kun Chen",
+          "url": "https://github.com/kunchenguid",
+          "featuredRepo": {
+            "name": "kunchenguid/firstmate",
+            "url": "https://github.com/kunchenguid/firstmate",
+            "description": "Talk to one agent. Ship with a crew."
+          }
+        },
+        {
+          "rank": 18,
+          "username": "hiyouga",
+          "name": "Yaowei Zheng",
+          "url": "https://github.com/hiyouga",
+          "featuredRepo": {
+            "name": "hiyouga/LlamaFactory",
+            "url": "https://github.com/hiyouga/LlamaFactory",
+            "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "igorlukanin",
+          "name": "Igor Lukanin",
+          "url": "https://github.com/igorlukanin",
+          "featuredRepo": null
+        },
+        {
+          "rank": 20,
+          "username": "mantrakp04",
+          "name": "Mantra",
+          "url": "https://github.com/mantrakp04",
+          "featuredRepo": {
+            "name": "mantrakp04/g-spot",
+            "url": "https://github.com/mantrakp04/g-spot",
+            "description": null
+          }
+        },
+        {
+          "rank": 21,
+          "username": "dannote",
+          "name": "Danila Poyarkov",
+          "url": "https://github.com/dannote",
+          "featuredRepo": {
+            "name": "dannote/figma-use",
+            "url": "https://github.com/dannote/figma-use",
+            "description": "Control Figma from the command line. Full read/write access for AI agents — create shapes, text, components, set styles, export images. 1…"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "wenshao",
+          "name": "Shaojin Wen",
+          "url": "https://github.com/wenshao",
+          "featuredRepo": {
+            "name": "wenshao/qwen-code",
+            "url": "https://github.com/wenshao/qwen-code",
+            "description": "An open-source AI agent that lives in your terminal."
+          }
+        },
+        {
+          "rank": 23,
+          "username": "sattyamjjain",
+          "name": "Sattyam Jain",
+          "url": "https://github.com/sattyamjjain",
+          "featuredRepo": {
+            "name": "sattyamjjain/agent-airlock",
+            "url": "https://github.com/sattyamjjain/agent-airlock",
+            "description": "A type-checker and contract layer for AI agent tool calls: in-process, Pydantic-only. Strict argument validation, ghost-argument strippin…"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "BBuf",
+          "name": "Xiaoyu Zhang",
+          "url": "https://github.com/BBuf",
+          "featuredRepo": {
+            "name": "BBuf/AI-Infra-Auto-Driven-SKILLS",
+            "url": "https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS",
+            "description": "Agent skills for benchmarking LLM serving, interpreting GPU traces, and validating support for new models."
+          }
+        },
+        {
+          "rank": 25,
+          "username": "joakimeriksson",
+          "name": "Joakim Eriksson",
+          "url": "https://github.com/joakimeriksson",
+          "featuredRepo": {
+            "name": "joakimeriksson/fm1-emu",
+            "url": "https://github.com/joakimeriksson/fm1-emu",
+            "description": "Emulator for the M-VAVE FM-1 pocket synth: runs its firmwares unchanged in the browser and natively"
+          }
+        }
+      ]
     }
   ],
   "best": []

@@ -200,6 +200,223 @@
           "starsLabel": "this week"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-13T21:50:59.361Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "stars": 18963,
+          "forks": 1595,
+          "starsToday": 8325,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+          "language": "Python",
+          "stars": 11957,
+          "forks": 1021,
+          "starsToday": 6557,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "language": "Python",
+          "stars": 24395,
+          "forks": 2546,
+          "starsToday": 4248,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars": 38942,
+          "forks": 2775,
+          "starsToday": 2655,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "description": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "stars": 6754,
+          "forks": 1141,
+          "starsToday": 3362,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 11647,
+          "forks": 2033,
+          "starsToday": 3784,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 23374,
+          "forks": 1644,
+          "starsToday": 5302,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "language": "C++",
+          "stars": 62478,
+          "forks": 7040,
+          "starsToday": 9798,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 94092,
+          "forks": 14910,
+          "starsToday": 1817,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 179490,
+          "forks": 11582,
+          "starsToday": 19818,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "description": null,
+          "language": "Python",
+          "stars": 23459,
+          "forks": 3384,
+          "starsToday": 2656,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "language": "TypeScript",
+          "stars": 8502,
+          "forks": 1161,
+          "starsToday": 3177,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars": 34006,
+          "forks": 2818,
+          "starsToday": 2254,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "language": "Python",
+          "stars": 83839,
+          "forks": 7930,
+          "starsToday": 2659,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "jackwener/OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI",
+          "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "language": "JavaScript",
+          "stars": 33313,
+          "forks": 3269,
+          "starsToday": 1509,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "language": null,
+          "stars": 140098,
+          "forks": 15206,
+          "starsToday": 5515,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 17,
+          "name": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "description": "Hindsight: Agent Memory That Learns",
+          "language": "Python",
+          "stars": 72537,
+          "forks": 9094,
+          "starsToday": 7402,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 18,
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "language": "Python",
+          "stars": 25659,
+          "forks": 2516,
+          "starsToday": 1245,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 19,
+          "name": "tt-a1i/archify",
+          "url": "https://github.com/tt-a1i/archify",
+          "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+          "language": "JavaScript",
+          "stars": 109594,
+          "forks": 7568,
+          "starsToday": 5224,
+          "starsLabel": "this week"
+        }
+      ]
     }
   ],
   "best": []
