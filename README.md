@@ -28,20 +28,20 @@ Who counts as a hit is configured in [`config/tracking.json`](config/tracking.js
 <!-- history-summary:start -->
 Updated from the snapshots in [`data/`](data/). Full tables, #1 dates, on-list streaks, and #1 streaks are in [HISTORY.md](HISTORY.md).
 
-UTC day **2026-12-13**.
+UTC day **2026-12-14**.
 
 | List | Result |
 | --- | --- |
-| TypeScript developers (daily) | **#7** elie222 · latest scrape #11 · elie222/rakazo |
+| TypeScript developers (daily) | **#14** elie222 · elie222/rakazo |
 | all languages developers (daily) | not listed |
-| TypeScript repositories (daily) | **#7** elie222/inbox-zero |
+| TypeScript repositories (daily) | not listed |
 | all languages repositories (daily) | not listed |
 
 | Name | List | Days listed | Days #1 | Days top 10 | Best | Current on-list streak | Longest on-list streak | Current #1 streak | Longest #1 streak |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
-| elie222 | TypeScript developers (daily) | 443 | 75 | 332 | #1 | 10 days (2026-12-04 – 2026-12-13) | 54 days (2026-09-27 – 2026-11-19) | 0 days | 8 days (2025-07-08 – 2025-07-15) |
+| elie222 | TypeScript developers (daily) | 444 | 75 | 332 | #1 | 11 days (2026-12-04 – 2026-12-14) | 54 days (2026-09-27 – 2026-11-19) | 0 days | 8 days (2025-07-08 – 2025-07-15) |
 | elie222 | all languages developers (daily) | 203 | 25 | 122 | #1 | 0 days | 10 days (2026-11-09 – 2026-11-18) | 0 days | 3 days (2025-10-22 – 2025-10-24) |
-| elie222/inbox-zero | TypeScript repositories (daily) | 24 | 3 | 17 | #1 | 1 day (2026-12-13) | 4 days (2025-04-03 – 2025-04-06) | 0 days | 2 days (2025-04-04 – 2025-04-05) |
+| elie222/inbox-zero | TypeScript repositories (daily) | 24 | 3 | 17 | #1 | 0 days | 4 days (2025-04-03 – 2025-04-06) | 0 days | 2 days (2025-04-04 – 2025-04-05) |
 | elie222/inbox-zero | all languages repositories (daily) | 6 | 0 | 5 | #2 | 0 days | 3 days (2025-04-03 – 2025-04-05) | 0 days | 0 days |
 | elie222/rakazo | TypeScript repositories (daily) | 13 | 0 | 9 | #5 | 0 days | 3 days (2026-10-17 – 2026-10-19) | 0 days | 0 days |
 | elie222/rakazo | all languages repositories (daily) | 0 | 0 | 0 | — | 0 days | 0 days | 0 days | 0 days |

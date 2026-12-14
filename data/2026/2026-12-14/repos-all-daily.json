@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "list": "repos",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-14T14:23:18.362Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 102973,
+          "forks": 9769,
+          "starsToday": 2731,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars": 39968,
+          "forks": 2828,
+          "starsToday": 1524,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk",
+          "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+          "language": "Go",
+          "stars": 4689,
+          "forks": 624,
+          "starsToday": 773,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "horizon-rust/horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "description": "Minecraft 26.3 rewritten in Rust.",
+          "language": "Rust",
+          "stars": 12374,
+          "forks": 2437,
+          "starsToday": 131,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "openai/skills",
+          "url": "https://github.com/openai/skills",
+          "description": "Skills Catalog for Codex",
+          "language": "Python",
+          "stars": 29688,
+          "forks": 2154,
+          "starsToday": 99,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "Alishahryar1/free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "language": "Python",
+          "stars": 79698,
+          "forks": 12380,
+          "starsToday": 500,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars": 14349,
+          "forks": 1843,
+          "starsToday": 3388,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+          "language": "Rust",
+          "stars": 40576,
+          "forks": 2856,
+          "starsToday": 553,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "language": "TypeScript",
+          "stars": 53826,
+          "forks": 6556,
+          "starsToday": 672,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description": "The agent that grows with you",
+          "language": "Python",
+          "stars": 272048,
+          "forks": 62554,
+          "starsToday": 676,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "qbittorrent/qBittorrent",
+          "url": "https://github.com/qbittorrent/qBittorrent",
+          "description": "qBittorrent BitTorrent client",
+          "language": "C++",
+          "stars": 42500,
+          "forks": 5105,
+          "starsToday": 40,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "openai/openai-cookbook",
+          "url": "https://github.com/openai/openai-cookbook",
+          "description": "Examples and guides for using the OpenAI API",
+          "language": "Jupyter Notebook",
+          "stars": 77966,
+          "forks": 13175,
+          "starsToday": 70,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "Genymobile/scrcpy",
+          "url": "https://github.com/Genymobile/scrcpy",
+          "description": "Display and control your Android device",
+          "language": "C",
+          "stars": 157531,
+          "forks": 14442,
+          "starsToday": 165,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

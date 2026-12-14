@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "list": "repos",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-14T14:23:18.362Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 102972,
+          "forks": 9769,
+          "starsToday": 2731,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars": 14348,
+          "forks": 1844,
+          "starsToday": 3388,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "language": "TypeScript",
+          "stars": 53826,
+          "forks": 6556,
+          "starsToday": 672,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "description": "The open-source app everyone uses to manage agents at work",
+          "language": "TypeScript",
+          "stars": 121809,
+          "forks": 20352,
+          "starsToday": 352,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 94664,
+          "forks": 15017,
+          "starsToday": 852,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "bookorbit/bookorbit",
+          "url": "https://github.com/bookorbit/bookorbit",
+          "description": "BookOrbit: Your Reading Space",
+          "language": "TypeScript",
+          "stars": 7980,
+          "forks": 594,
+          "starsToday": 256,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "CopilotKit/OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot",
+          "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+          "language": "TypeScript",
+          "stars": 15756,
+          "forks": 2237,
+          "starsToday": 283,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "arjun988/blender-skills",
+          "url": "https://github.com/arjun988/blender-skills",
+          "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+          "language": "TypeScript",
+          "stars": 7686,
+          "forks": 660,
+          "starsToday": 317,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "nexmoe/VidBee",
+          "url": "https://github.com/nexmoe/VidBee",
+          "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
+          "language": "TypeScript",
+          "stars": 11327,
+          "forks": 881,
+          "starsToday": 28,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "Marker-Inc-Korea/AutoRAG",
+          "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+          "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
+          "language": "TypeScript",
+          "stars": 6984,
+          "forks": 604,
+          "starsToday": 177,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "spin311/epic-free-games-claim",
+          "url": "https://github.com/spin311/epic-free-games-claim",
+          "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
+          "language": "TypeScript",
+          "stars": 1712,
+          "forks": 85,
+          "starsToday": 374,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "callstack/agent-device",
+          "url": "https://github.com/callstack/agent-device",
+          "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
+          "language": "TypeScript",
+          "stars": 5726,
+          "forks": 458,
+          "starsToday": 13,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "chthollyphile/folia-major",
+          "url": "https://github.com/chthollyphile/folia-major",
+          "description": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics.",
+          "language": "TypeScript",
+          "stars": 14556,
+          "forks": 1542,
+          "starsToday": 59,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 14,
+          "name": "lobehub/lobehub",
+          "url": "https://github.com/lobehub/lobehub",
+          "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+          "language": "TypeScript",
+          "stars": 86668,
+          "forks": 16421,
+          "starsToday": 45,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 15,
+          "name": "koush/scrypted",
+          "url": "https://github.com/koush/scrypted",
+          "description": "Scrypted is a high performance video integration and automation platform",
+          "language": "TypeScript",
+          "stars": 6213,
+          "forks": 457,
+          "starsToday": 111,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 16,
+          "name": "tashfeenahmed/freellmapi",
+          "url": "https://github.com/tashfeenahmed/freellmapi",
+          "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+          "language": "TypeScript",
+          "stars": 65432,
+          "forks": 9808,
+          "starsToday": 366,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 17,
+          "name": "millida/launcher",
+          "url": "https://github.com/millida/launcher",
+          "description": "Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic Java, skins, friends. Open source, Tauri 2 + React.",
+          "language": "TypeScript",
+          "stars": 1151,
+          "forks": 39,
+          "starsToday": 16,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 18,
+          "name": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "description": "High performance self-hosted photo and video management solution.",
+          "language": "TypeScript",
+          "stars": 121406,
+          "forks": 7866,
+          "starsToday": 84,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 19,
+          "name": "franciscoBSalgueiro/en-croissant",
+          "url": "https://github.com/franciscoBSalgueiro/en-croissant",
+          "description": "The Ultimate Chess Toolkit",
+          "language": "TypeScript",
+          "stars": 2128,
+          "forks": 401,
+          "starsToday": 7,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
