@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "list": "repos",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-15T14:03:49.608Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 14929,
+          "forks": 2696,
+          "starsToday": 1689,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 105967,
+          "forks": 10031,
+          "starsToday": 3188,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description": "The agent that grows with you",
+          "language": "Python",
+          "stars": 272694,
+          "forks": 62508,
+          "starsToday": 671,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "horizon-rust/horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "description": "Minecraft 26.3 rewritten in Rust.",
+          "language": "Rust",
+          "stars": 13561,
+          "forks": 2534,
+          "starsToday": 1215,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars": 16811,
+          "forks": 1966,
+          "starsToday": 2655,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars": 338213,
+          "forks": 30196,
+          "starsToday": 589,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars": 40865,
+          "forks": 2701,
+          "starsToday": 970,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "shiyu-coder/Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+          "language": "Python",
+          "stars": 49324,
+          "forks": 8267,
+          "starsToday": 321,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars": 347821,
+          "forks": 29550,
+          "starsToday": 904,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "danieldaeschle/rusty-teams",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "description": "A fast, native Microsoft Teams chat client.",
+          "language": "Rust",
+          "stars": 1517,
+          "forks": 186,
+          "starsToday": 616,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "description": "OpenAI Plugins",
+          "language": "JavaScript",
+          "stars": 8929,
+          "forks": 1175,
+          "starsToday": 62,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
