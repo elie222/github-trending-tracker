@@ -200,6 +200,212 @@
           "starsLabel": "this week"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-16T21:11:07.874Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars": 41722,
+          "forks": 2770,
+          "starsToday": 5826,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 17724,
+          "forks": 3117,
+          "starsToday": 5745,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars": 18547,
+          "forks": 2167,
+          "starsToday": 11968,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "language": "Python",
+          "stars": 25281,
+          "forks": 2375,
+          "starsToday": 5036,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "language": "TypeScript",
+          "stars": 3678,
+          "forks": 443,
+          "starsToday": 1218,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "stars": 21110,
+          "forks": 1750,
+          "starsToday": 7804,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 95195,
+          "forks": 14791,
+          "starsToday": 3337,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "language": "TypeScript",
+          "stars": 9600,
+          "forks": 1228,
+          "starsToday": 3996,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "description": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "stars": 7684,
+          "forks": 1265,
+          "starsToday": 2937,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "KKKKhazix/khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills",
+          "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+          "language": "Python",
+          "stars": 23956,
+          "forks": 2493,
+          "starsToday": 1038,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "forcedotcom/sf-skills",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+          "language": "Python",
+          "stars": 1716,
+          "forks": 477,
+          "starsToday": 446,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description": "The agent that grows with you",
+          "language": "Python",
+          "stars": 273512,
+          "forks": 62694,
+          "starsToday": 3788,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 188602,
+          "forks": 12173,
+          "starsToday": 19879,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "description": "Hindsight: Agent Memory That Learns",
+          "language": "Python",
+          "stars": 74011,
+          "forks": 9165,
+          "starsToday": 8856,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+          "language": "Python",
+          "stars": 12986,
+          "forks": 1094,
+          "starsToday": 3050,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "language": "JavaScript",
+          "stars": 214643,
+          "forks": 12758,
+          "starsToday": 6805,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 17,
+          "name": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "description": "OpenAI Plugins",
+          "language": "JavaScript",
+          "stars": 9967,
+          "forks": 1255,
+          "starsToday": 876,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 18,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars": 4914,
+          "forks": 8071,
+          "starsToday": 923,
+          "starsLabel": "this week"
+        }
+      ]
     }
   ],
   "best": []
