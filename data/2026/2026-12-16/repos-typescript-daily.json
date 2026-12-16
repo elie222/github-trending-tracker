@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "list": "repos",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-16T08:39:57.816Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 107506,
+          "forks": 10138,
+          "starsToday": 3193,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars": 18015,
+          "forks": 2104,
+          "starsToday": 2654,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "description": "The open-source app everyone uses to manage agents at work",
+          "language": "TypeScript",
+          "stars": 122270,
+          "forks": 20430,
+          "starsToday": 265,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "language": "TypeScript",
+          "stars": 54514,
+          "forks": 6668,
+          "starsToday": 489,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 25446,
+          "forks": 2951,
+          "starsToday": 594,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "pmndrs/react-three-fiber",
+          "url": "https://github.com/pmndrs/react-three-fiber",
+          "description": "🇨🇭 A React renderer for Three.js",
+          "language": "TypeScript",
+          "stars": 34431,
+          "forks": 2200,
+          "starsToday": 38,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "motiondivision/motion",
+          "url": "https://github.com/motiondivision/motion",
+          "description": "A modern animation library for React and JavaScript",
+          "language": "TypeScript",
+          "stars": 36712,
+          "forks": 1744,
+          "starsToday": 128,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "konvajs/konva",
+          "url": "https://github.com/konvajs/konva",
+          "description": "Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.",
+          "language": "TypeScript",
+          "stars": 15271,
+          "forks": 1120,
+          "starsToday": 43,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "motion-canvas/motion-canvas",
+          "url": "https://github.com/motion-canvas/motion-canvas",
+          "description": "Visualize Your Ideas With Code",
+          "language": "TypeScript",
+          "stars": 21170,
+          "forks": 1067,
+          "starsToday": 77,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "koush/scrypted",
+          "url": "https://github.com/koush/scrypted",
+          "description": "Scrypted is a high performance video integration and automation platform",
+          "language": "TypeScript",
+          "stars": 6294,
+          "forks": 469,
+          "starsToday": 50,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "google/brotli",
+          "url": "https://github.com/google/brotli",
+          "description": "Brotli compression format",
+          "language": "TypeScript",
+          "stars": 15246,
+          "forks": 1435,
+          "starsToday": 5,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "ocsjs/ocsjs",
+          "url": "https://github.com/ocsjs/ocsjs",
+          "description": "OCS 网课助手，刷课脚本，网课脚本，帮助大学生解决网课难题，支持【超星学习通】【知道智慧树】【职教云】【智慧职教】【中国大学MOOC】等网课 ， 可以在 脚本猫 以及 油猴 等开源脚本管理器下运行。",
+          "language": "TypeScript",
+          "stars": 6094,
+          "forks": 412,
+          "starsToday": 89,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "AgnesAI-Labs/agnes-harness",
+          "url": "https://github.com/AgnesAI-Labs/agnes-harness",
+          "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
+          "language": "TypeScript",
+          "stars": 4620,
+          "forks": 575,
+          "starsToday": 172,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 14,
+          "name": "openclaw/openclaw",
+          "url": "https://github.com/openclaw/openclaw",
+          "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+          "language": "TypeScript",
+          "stars": 396284,
+          "forks": 83216,
+          "starsToday": 143,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
