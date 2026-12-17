@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "list": "developers",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-17T06:01:25.926Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "backnotprop",
+          "name": "Michael Ramos",
+          "url": "https://github.com/backnotprop",
+          "featuredRepo": {
+            "name": "backnotprop/pstack",
+            "url": "https://github.com/backnotprop/pstack",
+            "description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "ranxianglei",
+          "name": "ranxianglei",
+          "url": "https://github.com/ranxianglei",
+          "featuredRepo": {
+            "name": "ranxianglei/billion-context",
+            "url": "https://github.com/ranxianglei/billion-context",
+            "description": "A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K context is enough), bi…"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "timoncool",
+          "name": "Ilya (Nerual Dreming) Timonin",
+          "url": "https://github.com/timoncool",
+          "featuredRepo": {
+            "name": "timoncool/YuE2-Studio",
+            "url": "https://github.com/timoncool/YuE2-Studio",
+            "description": "Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Wind…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "liguobao",
+          "name": "李国宝",
+          "url": "https://github.com/liguobao",
+          "featuredRepo": {
+            "name": "liguobao/ds-harness-remote",
+            "url": "https://github.com/liguobao/ds-harness-remote",
+            "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek H…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "chthollyphile",
+          "name": "冬霧",
+          "url": "https://github.com/chthollyphile",
+          "featuredRepo": {
+            "name": "chthollyphile/folia-major",
+            "url": "https://github.com/chthollyphile/folia-major",
+            "description": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featur…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "gaearon",
+          "name": "dan",
+          "url": "https://github.com/gaearon",
+          "featuredRepo": {
+            "name": "gaearon/overreacted.io",
+            "url": "https://github.com/gaearon/overreacted.io",
+            "description": "Personal blog by Dan Abramov."
+          }
+        },
+        {
+          "rank": 8,
+          "username": "777genius",
+          "name": "iliya",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "PerryLink",
+          "name": "PerryLink",
+          "url": "https://github.com/PerryLink",
+          "featuredRepo": {
+            "name": "PerryLink/dsh-auto-review",
+            "url": "https://github.com/PerryLink/dsh-auto-review",
+            "description": "Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent returns structured allow/deny verdicts …"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "rudycelekli",
+          "name": "Rudy Mizrahi Celekli",
+          "url": "https://github.com/rudycelekli",
+          "featuredRepo": {
+            "name": "rudycelekli/shannon",
+            "url": "https://github.com/rudycelekli/shannon",
+            "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real expl…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "vastsa",
+          "name": "Lan",
+          "url": "https://github.com/vastsa",
+          "featuredRepo": {
+            "name": "vastsa/PI-Desktop",
+            "url": "https://github.com/vastsa/PI-Desktop",
+            "description": "Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "kan",
+          "name": "Kan Fushihara",
+          "url": "https://github.com/kan",
+          "featuredRepo": {
+            "name": "kan/ratatoskr",
+            "url": "https://github.com/kan/ratatoskr",
+            "description": "livedoor Reader の操作感を再現する、Cloudflare Workers + D1 上のセルフホスト型 RSS リーダー"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "Tarquinen",
+          "name": "Dan Smolsky",
+          "url": "https://github.com/Tarquinen",
+          "featuredRepo": {
+            "name": "Tarquinen/opencode-dynamic-context-pruning",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+            "description": "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "NotAFlightRisk",
+          "name": "Peng",
+          "url": "https://github.com/NotAFlightRisk",
+          "featuredRepo": {
+            "name": "NotAFlightRisk/fineprint",
+            "url": "https://github.com/NotAFlightRisk/fineprint",
+            "description": "🔍 The unsponsored VPN comparison. Logging, jurisdiction, audits and payment, side by side, with a source for every claim"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "can1357",
+          "name": "Can Bölük",
+          "url": "https://github.com/can1357",
+          "featuredRepo": {
+            "name": "can1357/oh-my-pi",
+            "url": "https://github.com/can1357/oh-my-pi",
+            "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs."
+          }
+        },
+        {
+          "rank": 16,
+          "username": "Mearman",
+          "name": "Joseph Mearman",
+          "url": "https://github.com/Mearman",
+          "featuredRepo": {
+            "name": "Mearman/mcp-wayback-machine",
+            "url": "https://github.com/Mearman/mcp-wayback-machine",
+            "description": "MCP server and CLI tool for interacting with the Internet Archive's Wayback Machine"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "ruvnet",
+          "name": "rUv",
+          "url": "https://github.com/ruvnet",
+          "featuredRepo": {
+            "name": "ruvnet/ruflo",
+            "url": "https://github.com/ruvnet/ruflo",
+            "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI system…"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "Herklos",
+          "name": "Herklos",
+          "url": "https://github.com/Herklos",
+          "featuredRepo": {
+            "name": "Herklos/OpenBoard",
+            "url": "https://github.com/Herklos/OpenBoard",
+            "description": "Your agents tasks board inside opencode"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "petekp",
+          "name": "Pete Petrash",
+          "url": "https://github.com/petekp",
+          "featuredRepo": {
+            "name": "petekp/inbox",
+            "url": "https://github.com/petekp/inbox",
+            "description": "A plugin for Claude, Codex, Herdr, and omp that intelligently manages outstanding questions, tasks, issues, and opportunities into one ni…"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "Ajaxy",
+          "name": "Alexander Zinchuk",
+          "url": "https://github.com/Ajaxy",
+          "featuredRepo": {
+            "name": "Ajaxy/telegram-tt",
+            "url": "https://github.com/Ajaxy/telegram-tt",
+            "description": "Telegram Web A, GPL v3"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "dreamhunter2333",
+          "name": "Dream Hunter",
+          "url": "https://github.com/dreamhunter2333",
+          "featuredRepo": {
+            "name": "dreamhunter2333/cloudflare_temp_email",
+            "url": "https://github.com/dreamhunter2333/cloudflare_temp_email",
+            "description": "Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Teleg…"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "JedWatson",
+          "name": "Jed Watson",
+          "url": "https://github.com/JedWatson",
+          "featuredRepo": {
+            "name": "JedWatson/react-select",
+            "url": "https://github.com/JedWatson/react-select",
+            "description": "The Select Component for React.js"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "perminder-klair",
+          "name": "Parminder Klair",
+          "url": "https://github.com/perminder-klair",
+          "featuredRepo": {
+            "name": "perminder-klair/subwave",
+            "url": "https://github.com/perminder-klair/subwave",
+            "description": "Personal internet radio: Agentic AI DJ"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "colbymchenry",
+          "name": "Colby Mchenry",
+          "url": "https://github.com/colbymchenry",
+          "featuredRepo": {
+            "name": "colbymchenry/codegraph",
+            "url": "https://github.com/colbymchenry/codegraph",
+            "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilo…"
+          }
+        }
+      ]
+    }
+  ],
+  "best": []
+}
