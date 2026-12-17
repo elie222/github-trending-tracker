@@ -233,6 +233,223 @@
           "starsLabel": "this week"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-17T13:20:15.727Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars": 19078,
+          "forks": 1954,
+          "starsToday": 12710,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 95339,
+          "forks": 14612,
+          "starsToday": 3507,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "language": "TypeScript",
+          "stars": 3738,
+          "forks": 440,
+          "starsToday": 1071,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "language": "TypeScript",
+          "stars": 9734,
+          "forks": 1244,
+          "starsToday": 3813,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 190969,
+          "forks": 12315,
+          "starsToday": 19863,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars": 4951,
+          "forks": 8075,
+          "starsToday": 906,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "monid-ai/monid",
+          "url": "https://github.com/monid-ai/monid",
+          "description": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
+          "language": "TypeScript",
+          "stars": 6152,
+          "forks": 834,
+          "starsToday": 623,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 2652,
+          "forks": 190,
+          "starsToday": 829,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "bookorbit/bookorbit",
+          "url": "https://github.com/bookorbit/bookorbit",
+          "description": "BookOrbit: Your Reading Space",
+          "language": "TypeScript",
+          "stars": 8232,
+          "forks": 617,
+          "starsToday": 821,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "language": "TypeScript",
+          "stars": 54695,
+          "forks": 6434,
+          "starsToday": 1798,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "genspark-ai/genoffice",
+          "url": "https://github.com/genspark-ai/genoffice",
+          "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+          "language": "TypeScript",
+          "stars": 15246,
+          "forks": 2030,
+          "starsToday": 1361,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "garrytan/gstack",
+          "url": "https://github.com/garrytan/gstack",
+          "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+          "language": "TypeScript",
+          "stars": 144552,
+          "forks": 21448,
+          "starsToday": 1437,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "Marker-Inc-Korea/AutoRAG",
+          "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+          "description": "Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & MCP server for local semantic file search across PDFs, Office docs, email, chats, and coding sessions. Powers Dazzi (Mac & Windows)",
+          "language": "TypeScript",
+          "stars": 6328,
+          "forks": 576,
+          "starsToday": 536,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "ahmedkhaleel2004/gitdiagram",
+          "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+          "description": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.",
+          "language": "TypeScript",
+          "stars": 20223,
+          "forks": 1529,
+          "starsToday": 679,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 109411,
+          "forks": 10190,
+          "starsToday": 10291,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "netease-youdao/LobsterAI",
+          "url": "https://github.com/netease-youdao/LobsterAI",
+          "description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
+          "language": "TypeScript",
+          "stars": 6769,
+          "forks": 1071,
+          "starsToday": 504,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 17,
+          "name": "THU-MAIC/OpenMAIC",
+          "url": "https://github.com/THU-MAIC/OpenMAIC",
+          "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+          "language": "TypeScript",
+          "stars": 47709,
+          "forks": 7319,
+          "starsToday": 1165,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 18,
+          "name": "arjun988/blender-skills",
+          "url": "https://github.com/arjun988/blender-skills",
+          "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+          "language": "TypeScript",
+          "stars": 8376,
+          "forks": 703,
+          "starsToday": 1808,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 19,
+          "name": "openclaw/openclaw",
+          "url": "https://github.com/openclaw/openclaw",
+          "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+          "language": "TypeScript",
+          "stars": 396346,
+          "forks": 83236,
+          "starsToday": 798,
+          "starsLabel": "this week"
+        }
+      ]
     }
   ],
   "best": []
