@@ -178,6 +178,190 @@
           "starsLabel": "this week"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-18T12:56:18.977Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 19672,
+          "forks": 3306,
+          "starsToday": 8324,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars": 19720,
+          "forks": 2010,
+          "starsToday": 13305,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars": 42374,
+          "forks": 2791,
+          "starsToday": 6461,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "description": "OpenAI Plugins",
+          "language": "JavaScript",
+          "stars": 11801,
+          "forks": 1390,
+          "starsToday": 2209,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "language": "Python",
+          "stars": 25750,
+          "forks": 2393,
+          "starsToday": 4378,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "Ray-lea/Argus",
+          "url": "https://github.com/Ray-lea/Argus",
+          "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+          "language": "Rust",
+          "stars": 25481,
+          "forks": 863,
+          "starsToday": 11560,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "zed-industries/gpui",
+          "url": "https://github.com/zed-industries/gpui",
+          "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+          "language": "Rust",
+          "stars": 7675,
+          "forks": 336,
+          "starsToday": 3244,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "language": "HTML",
+          "stars": 73100,
+          "forks": 7123,
+          "starsToday": 2256,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "description": null,
+          "language": "Lua",
+          "stars": 2324,
+          "forks": 646,
+          "starsToday": 307,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "stars": 22071,
+          "forks": 1824,
+          "starsToday": 5835,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 95529,
+          "forks": 14629,
+          "starsToday": 3418,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description": "The agent that grows with you",
+          "language": "Python",
+          "stars": 274113,
+          "forks": 62601,
+          "starsToday": 4257,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 3370,
+          "forks": 238,
+          "starsToday": 1093,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "shiyu-coder/Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+          "language": "Python",
+          "stars": 50089,
+          "forks": 8225,
+          "starsToday": 1358,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "description": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "stars": 8193,
+          "forks": 1311,
+          "starsToday": 2461,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 193679,
+          "forks": 12515,
+          "starsToday": 19640,
+          "starsLabel": "this week"
+        }
+      ]
     }
   ],
   "best": []
