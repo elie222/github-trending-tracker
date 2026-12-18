@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "list": "repos",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-18T05:32:18.890Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "clash-verge-rev/clash-verge-rev",
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+          "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+          "language": "TypeScript",
+          "stars": 165523,
+          "forks": 11848,
+          "starsToday": 322,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "mermaid-js/mermaid",
+          "url": "https://github.com/mermaid-js/mermaid",
+          "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
+          "language": "TypeScript",
+          "stars": 91566,
+          "forks": 9633,
+          "starsToday": 43,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "yikart/AiToEarn",
+          "url": "https://github.com/yikart/AiToEarn",
+          "description": "Let's use AI to Earn!",
+          "language": "TypeScript",
+          "stars": 30036,
+          "forks": 5112,
+          "starsToday": 321,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+          "language": "TypeScript",
+          "stars": 503145,
+          "forks": 120429,
+          "starsToday": 1215,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 3102,
+          "forks": 219,
+          "starsToday": 812,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 109743,
+          "forks": 10219,
+          "starsToday": 1463,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "Expensify/App",
+          "url": "https://github.com/Expensify/App",
+          "description": "Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code.",
+          "language": "TypeScript",
+          "stars": 5143,
+          "forks": 4192,
+          "starsToday": 5,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "CodeWithCJ/SparkyFitness",
+          "url": "https://github.com/CodeWithCJ/SparkyFitness",
+          "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.",
+          "language": "TypeScript",
+          "stars": 7432,
+          "forks": 545,
+          "starsToday": 151,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "sun168567/cc-desk-tunnel",
+          "url": "https://github.com/sun168567/cc-desk-tunnel",
+          "description": "在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal",
+          "language": "TypeScript",
+          "stars": 1794,
+          "forks": 302,
+          "starsToday": 28,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "mastra-ai/mastra",
+          "url": "https://github.com/mastra-ai/mastra",
+          "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+          "language": "TypeScript",
+          "stars": 30259,
+          "forks": 3231,
+          "starsToday": 24,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "emilkowalski/sonner",
+          "url": "https://github.com/emilkowalski/sonner",
+          "description": "An opinionated toast component for React.",
+          "language": "TypeScript",
+          "stars": 13538,
+          "forks": 516,
+          "starsToday": 24,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "elder-plinius/T3MP3ST",
+          "url": "https://github.com/elder-plinius/T3MP3ST",
+          "description": "autonomous red teaming platform; multi-agent offensive-security meta-harness",
+          "language": "TypeScript",
+          "stars": 7396,
+          "forks": 1571,
+          "starsToday": 92,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "ui-layouts/uilayouts",
+          "url": "https://github.com/ui-layouts/uilayouts",
+          "description": "UI Layouts isn’t just a library. It’s your complete front-end universe with components, effects, design tools, and ready-to-use blocks, everything you need to build modern interfaces, faster.",
+          "language": "TypeScript",
+          "stars": 3958,
+          "forks": 250,
+          "starsToday": 12,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 14,
+          "name": "cloudflare/cloudflare-os",
+          "url": "https://github.com/cloudflare/cloudflare-os",
+          "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
+          "language": "TypeScript",
+          "stars": 12091,
+          "forks": 1520,
+          "starsToday": 68,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 15,
+          "name": "truefoundry/trueforge",
+          "url": "https://github.com/truefoundry/trueforge",
+          "description": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+          "language": "TypeScript",
+          "stars": 7239,
+          "forks": 623,
+          "starsToday": 279,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
