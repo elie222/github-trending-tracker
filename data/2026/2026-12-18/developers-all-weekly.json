@@ -563,6 +563,289 @@
           }
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-18T22:07:22.504Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "igorlukanin",
+          "name": "Igor Lukanin",
+          "url": "https://github.com/igorlukanin",
+          "featuredRepo": {
+            "name": "igorlukanin/atrisk",
+            "url": "https://github.com/igorlukanin/atrisk",
+            "description": "A student project to create a POC of ISO 2700x-compliant ISRMS"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "BaaRai",
+          "name": "BaaRai",
+          "url": "https://github.com/BaaRai",
+          "featuredRepo": {
+            "name": "BaaRai/ARTEX",
+            "url": "https://github.com/BaaRai/ARTEX",
+            "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-…"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "mxsm",
+          "name": "mxsm",
+          "url": "https://github.com/mxsm",
+          "featuredRepo": {
+            "name": "mxsm/rocketmq-rust",
+            "url": "https://github.com/mxsm/rocketmq-rust",
+            "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI…"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "danielmeppiel",
+          "name": "Daniel Meppiel",
+          "url": "https://github.com/danielmeppiel",
+          "featuredRepo": {
+            "name": "danielmeppiel/agentic-sdlc-handbook",
+            "url": "https://github.com/danielmeppiel/agentic-sdlc-handbook",
+            "description": "The Agentic SDLC Handbook — dual-audience guide for C-suite and practitioners"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "shiaho777",
+          "name": "shiaho",
+          "url": "https://github.com/shiaho777",
+          "featuredRepo": {
+            "name": "shiaho777/web-to-app",
+            "url": "https://github.com/shiaho777/web-to-app",
+            "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "flaviomartil",
+          "name": "Flávio Martil",
+          "url": "https://github.com/flaviomartil",
+          "featuredRepo": {
+            "name": "flaviomartil/herdr-jev",
+            "url": "https://github.com/flaviomartil/herdr-jev",
+            "description": "Jev-driven multi-model triage and Triad orchestration plugin for Herdr and AI-Harness"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "henrikklee",
+          "name": "Henrik Klee",
+          "url": "https://github.com/henrikklee",
+          "featuredRepo": {
+            "name": "henrikklee/glu",
+            "url": "https://github.com/henrikklee/glu",
+            "description": "Ultra-fast package manager for macOS"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "MervinPraison",
+          "name": "Mervin Praison",
+          "url": "https://github.com/MervinPraison",
+          "featuredRepo": {
+            "name": "MervinPraison/PraisonAI",
+            "url": "https://github.com/MervinPraison/PraisonAI",
+            "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or full…"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "samcorcos",
+          "name": "Sam Corcos",
+          "url": "https://github.com/samcorcos",
+          "featuredRepo": {
+            "name": "samcorcos/legatum",
+            "url": "https://github.com/samcorcos/legatum",
+            "description": null
+          }
+        },
+        {
+          "rank": 10,
+          "username": "hrydgard",
+          "name": "Henrik Rydgård",
+          "url": "https://github.com/hrydgard",
+          "featuredRepo": {
+            "name": "hrydgard/ppsspp",
+            "url": "https://github.com/hrydgard/ppsspp",
+            "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJ…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "magnus919",
+          "name": "Magnus Hedemark",
+          "url": "https://github.com/magnus919",
+          "featuredRepo": {
+            "name": "magnus919/agent-skills",
+            "url": "https://github.com/magnus919/agent-skills",
+            "description": "Curated collection of AI agent skills for Hermes and other agent frameworks"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "Ni-zav",
+          "name": "nigel",
+          "url": "https://github.com/Ni-zav",
+          "featuredRepo": {
+            "name": "Ni-zav/nedo-blender",
+            "url": "https://github.com/Ni-zav/nedo-blender",
+            "description": "Fast, penetration-free neural cloth & soft-body simulator for Blender 4.2-5.2+ LTS powered by NeDO (Neural Deformable Optimizer)"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "pengx17",
+          "name": "Peng Xiao",
+          "url": "https://github.com/pengx17",
+          "featuredRepo": {
+            "name": "pengx17/live2d-forge",
+            "url": "https://github.com/pengx17/live2d-forge",
+            "description": "Single-image to Live2D pipeline: SKILL.md + six Pion CLI commands, 7-check verifier, and a WebGPU interactive stage."
+          }
+        },
+        {
+          "rank": 14,
+          "username": "AmethystLiang",
+          "name": "Jinjing",
+          "url": "https://github.com/AmethystLiang",
+          "featuredRepo": {
+            "name": "AmethystLiang/orca",
+            "url": "https://github.com/AmethystLiang/orca",
+            "description": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Avail…"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "pacocartones",
+          "name": "Paco Cartones",
+          "url": "https://github.com/pacocartones",
+          "featuredRepo": {
+            "name": "pacocartones/free-llm-api-hub",
+            "url": "https://github.com/pacocartones/free-llm-api-hub",
+            "description": "A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own doc…"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "cmungall",
+          "name": "Chris Mungall",
+          "url": "https://github.com/cmungall",
+          "featuredRepo": {
+            "name": "cmungall/venomx",
+            "url": "https://github.com/cmungall/venomx",
+            "description": "Vector Embedding Named Object Model indeX"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "backnotprop",
+          "name": "Michael Ramos",
+          "url": "https://github.com/backnotprop",
+          "featuredRepo": {
+            "name": "backnotprop/plannotator",
+            "url": "https://github.com/backnotprop/plannotator",
+            "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedba…"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "vshulcz",
+          "name": "Vlad Shulcz",
+          "url": "https://github.com/vshulcz",
+          "featuredRepo": {
+            "name": "vshulcz/deja-vu",
+            "url": "https://github.com/vshulcz/deja-vu",
+            "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, …"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "kim-em",
+          "name": "Kim Morrison",
+          "url": "https://github.com/kim-em",
+          "featuredRepo": {
+            "name": "kim-em/lean-zip",
+            "url": "https://github.com/kim-em/lean-zip",
+            "description": null
+          }
+        },
+        {
+          "rank": 20,
+          "username": "Wei-Shaw",
+          "name": "Wesley Liddick",
+          "url": "https://github.com/Wei-Shaw",
+          "featuredRepo": {
+            "name": "Wei-Shaw/sub2api",
+            "url": "https://github.com/Wei-Shaw/sub2api",
+            "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "ccch1mneyyy",
+          "name": "Chimney",
+          "url": "https://github.com/ccch1mneyyy",
+          "featuredRepo": {
+            "name": "ccch1mneyyy/dsh-Go",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "t8y2",
+          "name": "t8y2",
+          "url": "https://github.com/t8y2",
+          "featuredRepo": {
+            "name": "t8y2/motty",
+            "url": "https://github.com/t8y2/motty",
+            "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview."
+          }
+        },
+        {
+          "rank": 23,
+          "username": "amElnagdy",
+          "name": "Ahmed Nagdy",
+          "url": "https://github.com/amElnagdy",
+          "featuredRepo": {
+            "name": "amElnagdy/delegate-skills",
+            "url": "https://github.com/amElnagdy/delegate-skills",
+            "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer."
+          }
+        },
+        {
+          "rank": 24,
+          "username": "nicoburns",
+          "name": "Nico Burns",
+          "url": "https://github.com/nicoburns",
+          "featuredRepo": {
+            "name": "nicoburns/blessed-rs",
+            "url": "https://github.com/nicoburns/blessed-rs",
+            "description": "A community guide to the Rust ecosystem"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "100yenadmin",
+          "name": "EVA",
+          "url": "https://github.com/100yenadmin",
+          "featuredRepo": {
+            "name": "100yenadmin/hermes-plan-mode",
+            "url": "https://github.com/100yenadmin/hermes-plan-mode",
+            "description": "Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you approve."
+          }
+        }
+      ]
     }
   ],
   "best": []
