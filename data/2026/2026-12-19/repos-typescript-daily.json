@@ -178,6 +178,157 @@
           "starsLabel": "today"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-19T12:25:44.069Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 4625,
+          "forks": 305,
+          "starsToday": 1319,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "description": "High performance self-hosted photo and video management solution.",
+          "language": "TypeScript",
+          "stars": 121964,
+          "forks": 7935,
+          "starsToday": 108,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "pascalorg/editor",
+          "url": "https://github.com/pascalorg/editor",
+          "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+          "language": "TypeScript",
+          "stars": 26376,
+          "forks": 3306,
+          "starsToday": 58,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "CodebuffAI/freebuff",
+          "url": "https://github.com/CodebuffAI/freebuff",
+          "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+          "language": "TypeScript",
+          "stars": 14900,
+          "forks": 1637,
+          "starsToday": 57,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "yikart/AiToEarn",
+          "url": "https://github.com/yikart/AiToEarn",
+          "description": "Let's use AI to Earn!",
+          "language": "TypeScript",
+          "stars": 30433,
+          "forks": 5182,
+          "starsToday": 481,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "ag-ui-protocol/ag-ui",
+          "url": "https://github.com/ag-ui-protocol/ag-ui",
+          "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+          "language": "TypeScript",
+          "stars": 23098,
+          "forks": 2049,
+          "starsToday": 105,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "westpoint-io/mimik",
+          "url": "https://github.com/westpoint-io/mimik",
+          "description": "🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖",
+          "language": "TypeScript",
+          "stars": 2652,
+          "forks": 283,
+          "starsToday": 261,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "hoppscotch/hoppscotch",
+          "url": "https://github.com/hoppscotch/hoppscotch",
+          "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
+          "language": "TypeScript",
+          "stars": 81149,
+          "forks": 6321,
+          "starsToday": 9,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "tobi/qmd",
+          "url": "https://github.com/tobi/qmd",
+          "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local",
+          "language": "TypeScript",
+          "stars": 32137,
+          "forks": 2034,
+          "starsToday": 22,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "AienTech/dossier",
+          "url": "https://github.com/AienTech/dossier",
+          "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
+          "language": "TypeScript",
+          "stars": 6140,
+          "forks": 1218,
+          "starsToday": 125,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "RocketChat/Rocket.Chat",
+          "url": "https://github.com/RocketChat/Rocket.Chat",
+          "description": "Open-source, secure collaboration for defense and government.",
+          "language": "TypeScript",
+          "stars": 46667,
+          "forks": 14290,
+          "starsToday": 32,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "CherryHQ/cherry-studio",
+          "url": "https://github.com/CherryHQ/cherry-studio",
+          "description": "Your AI workspace for models, agents, and productivity.",
+          "language": "TypeScript",
+          "stars": 54558,
+          "forks": 5416,
+          "starsToday": 39,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "cynicalight/NeoRead",
+          "url": "https://github.com/cynicalight/NeoRead",
+          "description": "Local-first EPUB & PDF reader for books and papers — layout-aware translation, local OCR, annotations, paper library, and source-grounded AI reading.",
+          "language": "TypeScript",
+          "stars": 1013,
+          "forks": 81,
+          "starsToday": 12,
+          "starsLabel": "today"
+        }
+      ]
     }
   ],
   "best": []

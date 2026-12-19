@@ -288,6 +288,289 @@
           }
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-19T12:25:44.069Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers/typescript?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "flaviomartil",
+          "name": "Flávio Martil",
+          "url": "https://github.com/flaviomartil",
+          "featuredRepo": {
+            "name": "flaviomartil/herdr-jev",
+            "url": "https://github.com/flaviomartil/herdr-jev",
+            "description": "Jev-driven multi-model triage and Triad orchestration plugin for Herdr and AI-Harness"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "samcorcos",
+          "name": "Sam Corcos",
+          "url": "https://github.com/samcorcos",
+          "featuredRepo": {
+            "name": "samcorcos/legatum",
+            "url": "https://github.com/samcorcos/legatum",
+            "description": null
+          }
+        },
+        {
+          "rank": 3,
+          "username": "AmethystLiang",
+          "name": "Jinjing",
+          "url": "https://github.com/AmethystLiang",
+          "featuredRepo": {
+            "name": "AmethystLiang/orca",
+            "url": "https://github.com/AmethystLiang/orca",
+            "description": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Avail…"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "backnotprop",
+          "name": "Michael Ramos",
+          "url": "https://github.com/backnotprop",
+          "featuredRepo": {
+            "name": "backnotprop/plannotator",
+            "url": "https://github.com/backnotprop/plannotator",
+            "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedba…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        },
+        {
+          "rank": 6,
+          "username": "lidge-jun",
+          "name": "JUN",
+          "url": "https://github.com/lidge-jun",
+          "featuredRepo": {
+            "name": "lidge-jun/opencodex",
+            "url": "https://github.com/lidge-jun/opencodex",
+            "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK,…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "artokun",
+          "name": "Arthur R Longbottom",
+          "url": "https://github.com/artokun",
+          "featuredRepo": {
+            "name": "artokun/comfyui-mcp",
+            "url": "https://github.com/artokun/comfyui-mcp",
+            "description": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs w…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "nwparker",
+          "name": "Neil",
+          "url": "https://github.com/nwparker",
+          "featuredRepo": {
+            "name": "nwparker/orca-mirror",
+            "url": "https://github.com/nwparker/orca-mirror",
+            "description": "Mirror of stablyai/orca"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 10,
+          "username": "mantrakp04",
+          "name": "Mantra",
+          "url": "https://github.com/mantrakp04",
+          "featuredRepo": {
+            "name": "mantrakp04/g-spot",
+            "url": "https://github.com/mantrakp04/g-spot",
+            "description": null
+          }
+        },
+        {
+          "rank": 11,
+          "username": "QAInsights",
+          "name": "NaveenKumar Namachivayam ⚡",
+          "url": "https://github.com/QAInsights",
+          "featuredRepo": {
+            "name": "QAInsights/awesome-ai-tools",
+            "url": "https://github.com/QAInsights/awesome-ai-tools",
+            "description": "A curated, categorized reference of AI-powered coding tools. Covers full IDEs, editor extensions, terminal agents, autonomous agents, bro…"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "KanishJebaMathewM",
+          "name": "Kanish Jeba Mathew M",
+          "url": "https://github.com/KanishJebaMathewM",
+          "featuredRepo": {
+            "name": "KanishJebaMathewM/DSA_Studio",
+            "url": "https://github.com/KanishJebaMathewM/DSA_Studio",
+            "description": "DSA Studio is a roadmap-driven practice tracker designed to help you upskill in Data Structures and Algorithms from scratch"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "RealKai42",
+          "name": "Kai",
+          "url": "https://github.com/RealKai42",
+          "featuredRepo": {
+            "name": "RealKai42/qwerty-learner",
+            "url": "https://github.com/RealKai42/qwerty-learner",
+            "description": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "wenshao",
+          "name": "Shaojin Wen",
+          "url": "https://github.com/wenshao",
+          "featuredRepo": {
+            "name": "wenshao/qwen-code",
+            "url": "https://github.com/wenshao/qwen-code",
+            "description": "An open-source AI agent that lives in your terminal."
+          }
+        },
+        {
+          "rank": 16,
+          "username": "koala73",
+          "name": "Elie Habib",
+          "url": "https://github.com/koala73",
+          "featuredRepo": {
+            "name": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "kommander",
+          "name": "Sebastian",
+          "url": "https://github.com/kommander",
+          "featuredRepo": {
+            "name": "kommander/bun-webgpu",
+            "url": "https://github.com/kommander/bun-webgpu",
+            "description": "WebGPU (Dawn) FFI bindings for bun."
+          }
+        },
+        {
+          "rank": 18,
+          "username": "crazywoola",
+          "name": "Crazywoola",
+          "url": "https://github.com/crazywoola",
+          "featuredRepo": {
+            "name": "crazywoola/dsh-balance",
+            "url": "https://github.com/crazywoola/dsh-balance",
+            "description": "DeepSeek Harness balance plugin for the Settings page"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "lfnovo",
+          "name": "Luis Novo",
+          "url": "https://github.com/lfnovo",
+          "featuredRepo": {
+            "name": "lfnovo/open-notebook",
+            "url": "https://github.com/lfnovo/open-notebook",
+            "description": "An Open Source implementation of Notebook LM with more flexibility and features"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "777genius",
+          "name": "iliya",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "timoncool",
+          "name": "Ilya (Nerual Dreming) Timonin",
+          "url": "https://github.com/timoncool",
+          "featuredRepo": {
+            "name": "timoncool/YuE2-Studio",
+            "url": "https://github.com/timoncool/YuE2-Studio",
+            "description": "Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Wind…"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "jlongster",
+          "name": "James Long",
+          "url": "https://github.com/jlongster",
+          "featuredRepo": {
+            "name": "jlongster/opencode-boxes",
+            "url": "https://github.com/jlongster/opencode-boxes",
+            "description": "OpenCode plugin: lease a fleet of worker boxes to agents (pick/claim/release, load, worktree GC, checkouts) with a Rune desktop panel"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "haelyra",
+          "name": "haelyra",
+          "url": "https://github.com/haelyra",
+          "featuredRepo": {
+            "name": "haelyra/Kairos-IDE",
+            "url": "https://github.com/haelyra/Kairos-IDE",
+            "description": "A context engine for coding agents. Kairos saves the decisions, rules and preferences you give one agent, then briefs the next with what …"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "JayDev-27",
+          "name": "Jatin Pandey",
+          "url": "https://github.com/JayDev-27",
+          "featuredRepo": {
+            "name": "JayDev-27/claude-desktop-ditto",
+            "url": "https://github.com/JayDev-27/claude-desktop-ditto",
+            "description": "Open-source macOS AI workspace. Run OpenCode, Claude Code, Codex, DeepSeek Harness or Ditto Code with free, local or your own models, plu…"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "btspoony",
+          "name": "BT.Wood(Tang Bo Hao)",
+          "url": "https://github.com/btspoony",
+          "featuredRepo": {
+            "name": "btspoony/mstar-harness",
+            "url": "https://github.com/btspoony/mstar-harness",
+            "description": "An omni-plugin for harness engineering workflows with multi-agents, programmatic gates and skills."
+          }
+        }
+      ]
     }
   ],
   "best": [
