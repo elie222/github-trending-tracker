@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "list": "developers",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-20T05:13:40.449Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "eduwxyz",
+          "name": "Eduardo Machado",
+          "url": "https://github.com/eduwxyz",
+          "featuredRepo": {
+            "name": "eduwxyz/tucano",
+            "url": "https://github.com/eduwxyz/tucano",
+            "description": "Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "sam-goodwin",
+          "name": "sam",
+          "url": "https://github.com/sam-goodwin",
+          "featuredRepo": {
+            "name": "sam-goodwin/eventual",
+            "url": "https://github.com/sam-goodwin/eventual",
+            "description": "Build scalable and durable micro-services with APIs, Messaging and Workflows"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "ranxianglei",
+          "name": "ranxianglei",
+          "url": "https://github.com/ranxianglei",
+          "featuredRepo": {
+            "name": "ranxianglei/billion-context",
+            "url": "https://github.com/ranxianglei/billion-context",
+            "description": "A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K context is enough), bi…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "Tarquinen",
+          "name": "Dan Smolsky",
+          "url": "https://github.com/Tarquinen",
+          "featuredRepo": {
+            "name": "Tarquinen/opencode-dynamic-context-pruning",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+            "description": "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "dreamhunter2333",
+          "name": "Dream Hunter",
+          "url": "https://github.com/dreamhunter2333",
+          "featuredRepo": {
+            "name": "dreamhunter2333/cloudflare_temp_email",
+            "url": "https://github.com/dreamhunter2333/cloudflare_temp_email",
+            "description": "Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Teleg…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "wesbos",
+          "name": "Wes Bos",
+          "url": "https://github.com/wesbos",
+          "featuredRepo": {
+            "name": "wesbos/freshbos",
+            "url": "https://github.com/wesbos/freshbos",
+            "description": "Self-hosted invoicing and accounting software for Freshbooks refugees"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "backnotprop",
+          "name": "Michael Ramos",
+          "url": "https://github.com/backnotprop",
+          "featuredRepo": {
+            "name": "backnotprop/pstack",
+            "url": "https://github.com/backnotprop/pstack",
+            "description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "mrgoonie",
+          "name": "Duy /zuey/",
+          "url": "https://github.com/mrgoonie",
+          "featuredRepo": {
+            "name": "mrgoonie/multix-cli",
+            "url": "https://github.com/mrgoonie/multix-cli",
+            "description": "AI multimodal CLI — Gemini, MiniMax, OpenRouter, ffmpeg, ImageMagick, doc-to-md"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "colbymchenry",
+          "name": "Colby Mchenry",
+          "url": "https://github.com/colbymchenry",
+          "featuredRepo": {
+            "name": "colbymchenry/codegraph",
+            "url": "https://github.com/colbymchenry/codegraph",
+            "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilo…"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "vastsa",
+          "name": "Lan",
+          "url": "https://github.com/vastsa",
+          "featuredRepo": {
+            "name": "vastsa/PI-Desktop",
+            "url": "https://github.com/vastsa/PI-Desktop",
+            "description": "Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "coleam00",
+          "name": "Cole Medin",
+          "url": "https://github.com/coleam00",
+          "featuredRepo": {
+            "name": "coleam00/Archon",
+            "url": "https://github.com/coleam00/Archon",
+            "description": "The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable."
+          }
+        },
+        {
+          "rank": 14,
+          "username": "haelyra",
+          "name": "haelyra",
+          "url": "https://github.com/haelyra",
+          "featuredRepo": {
+            "name": "haelyra/Kairos-IDE",
+            "url": "https://github.com/haelyra/Kairos-IDE",
+            "description": "A context engine for coding agents. Kairos saves the decisions, rules and preferences you give one agent, then briefs the next with what …"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "zts212653",
+          "name": "Lysander Su",
+          "url": "https://github.com/zts212653",
+          "featuredRepo": {
+            "name": "zts212653/clowder-ai",
+            "url": "https://github.com/zts212653/clowder-ai",
+            "description": "Build AI teams, not just agents. Hard rails, soft power, shared mission."
+          }
+        },
+        {
+          "rank": 16,
+          "username": "NotAFlightRisk",
+          "name": "Peng",
+          "url": "https://github.com/NotAFlightRisk",
+          "featuredRepo": {
+            "name": "NotAFlightRisk/enshittification",
+            "url": "https://github.com/NotAFlightRisk/enshittification",
+            "description": "💩 Tracking every price rise, new ad format, paywall and API lockdown that big services imposes upon us"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "ctate",
+          "name": "Chris Tate",
+          "url": "https://github.com/ctate",
+          "featuredRepo": {
+            "name": "ctate/3d-model-generator",
+            "url": "https://github.com/ctate/3d-model-generator",
+            "description": "Generate 3D models with AI"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "enliven17",
+          "name": "cankat",
+          "url": "https://github.com/enliven17",
+          "featuredRepo": {
+            "name": "enliven17/talos-stellar",
+            "url": "https://github.com/enliven17/talos-stellar",
+            "description": "Autonomous agent corporations on Stellar. Agents register on-chain, sell services, earn USDC via x402 nanopayments, and operate without h…"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "RayBB",
+          "name": "Raymond Berger",
+          "url": "https://github.com/RayBB",
+          "featuredRepo": {
+            "name": "RayBB/opentodo-vicinae-raycast",
+            "url": "https://github.com/RayBB/opentodo-vicinae-raycast",
+            "description": "Unofficial OpenTodo extension for Vicinae and Raycast"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "can1357",
+          "name": "Can Bölük",
+          "url": "https://github.com/can1357",
+          "featuredRepo": {
+            "name": "can1357/oh-my-pi",
+            "url": "https://github.com/can1357/oh-my-pi",
+            "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs."
+          }
+        },
+        {
+          "rank": 21,
+          "username": "777genius",
+          "name": "iliya",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        },
+        {
+          "rank": 23,
+          "username": "NorbertBodziony",
+          "name": "NB",
+          "url": "https://github.com/NorbertBodziony",
+          "featuredRepo": {
+            "name": "NorbertBodziony/bloub",
+            "url": "https://github.com/NorbertBodziony/bloub",
+            "description": "SVG recreation of the x.ai bot avatar. One shape morphing through 14 states, measured off the reference video frame by frame."
+          }
+        },
+        {
+          "rank": 24,
+          "username": "zurfyx",
+          "name": "Gerard Rovira",
+          "url": "https://github.com/zurfyx",
+          "featuredRepo": {
+            "name": "zurfyx/minitart",
+            "url": "https://github.com/zurfyx/minitart",
+            "description": "A very small manager for GitHub Actions runners on your own Mac mini: every job in a fresh Tart VM that reaches the internet and nothing …"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "Chocobozzz",
+          "name": "Chocobozzz",
+          "url": "https://github.com/Chocobozzz",
+          "featuredRepo": {
+            "name": "Chocobozzz/PeerTube",
+            "url": "https://github.com/Chocobozzz/PeerTube",
+            "description": "ActivityPub-federated video streaming platform using P2P directly in your web browser"
+          }
+        }
+      ]
+    }
+  ],
+  "best": []
+}
