@@ -284,6 +284,285 @@
           }
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-20T12:31:30.096Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "ccheever",
+          "name": "Charlie Cheever",
+          "url": "https://github.com/ccheever",
+          "featuredRepo": {
+            "name": "ccheever/llp",
+            "url": "https://github.com/ccheever/llp",
+            "description": "Linked Literate Programming"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "eduwxyz",
+          "name": "Eduardo Machado",
+          "url": "https://github.com/eduwxyz",
+          "featuredRepo": {
+            "name": "eduwxyz/tucano",
+            "url": "https://github.com/eduwxyz/tucano",
+            "description": "Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on…"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "sam-goodwin",
+          "name": "sam",
+          "url": "https://github.com/sam-goodwin",
+          "featuredRepo": {
+            "name": "sam-goodwin/eventual",
+            "url": "https://github.com/sam-goodwin/eventual",
+            "description": "Build scalable and durable micro-services with APIs, Messaging and Workflows"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "hoangsvit",
+          "name": "David Nguyen",
+          "url": "https://github.com/hoangsvit",
+          "featuredRepo": {
+            "name": "hoangsvit/google-ai",
+            "url": "https://github.com/hoangsvit/google-ai",
+            "description": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual …"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "ranxianglei",
+          "name": "ranxianglei",
+          "url": "https://github.com/ranxianglei",
+          "featuredRepo": {
+            "name": "ranxianglei/billion-context",
+            "url": "https://github.com/ranxianglei/billion-context",
+            "description": "A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K context is enough), bi…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "eugenioenko",
+          "name": "Eugene Yakhnenko",
+          "url": "https://github.com/eugenioenko",
+          "featuredRepo": {
+            "name": "eugenioenko/ttt",
+            "url": "https://github.com/eugenioenko/ttt",
+            "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. S…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "t8y2",
+          "name": "t8y2",
+          "url": "https://github.com/t8y2",
+          "featuredRepo": {
+            "name": "t8y2/dbx",
+            "url": "https://github.com/t8y2/dbx",
+            "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, a…"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "zhukunpenglinyutong",
+          "name": "朱昆鹏",
+          "url": "https://github.com/zhukunpenglinyutong",
+          "featuredRepo": {
+            "name": "zhukunpenglinyutong/jetbrains-cc-gui",
+            "url": "https://github.com/zhukunpenglinyutong/jetbrains-cc-gui",
+            "description": "Jetbrains Claude Code and Codex GUI Plugin"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "mxsm",
+          "name": "mxsm",
+          "url": "https://github.com/mxsm",
+          "featuredRepo": {
+            "name": "mxsm/rocketmq-rust",
+            "url": "https://github.com/mxsm/rocketmq-rust",
+            "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "abue-ammar",
+          "name": "Abue Ammar",
+          "url": "https://github.com/abue-ammar",
+          "featuredRepo": {
+            "name": "abue-ammar/tinycast",
+            "url": "https://github.com/abue-ammar/tinycast",
+            "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source."
+          }
+        },
+        {
+          "rank": 12,
+          "username": "DeusData",
+          "name": "Martin Vogel",
+          "url": "https://github.com/DeusData",
+          "featuredRepo": {
+            "name": "DeusData/codebase-memory-mcp",
+            "url": "https://github.com/DeusData/codebase-memory-mcp",
+            "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP too…"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "robertnisipeanu",
+          "name": "Robert Nisipeanu",
+          "url": "https://github.com/robertnisipeanu",
+          "featuredRepo": {
+            "name": "robertnisipeanu/mgu-store",
+            "url": "https://github.com/robertnisipeanu/mgu-store",
+            "description": "App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "emilk",
+          "name": "Emil Ernerfeldt",
+          "url": "https://github.com/emilk",
+          "featuredRepo": {
+            "name": "emilk/egui",
+            "url": "https://github.com/emilk/egui",
+            "description": "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "lollipopkit",
+          "name": "lollipopkit🏳️‍⚧️",
+          "url": "https://github.com/lollipopkit",
+          "featuredRepo": {
+            "name": "lollipopkit/ServerBox",
+            "url": "https://github.com/lollipopkit/ServerBox",
+            "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self…"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "SXP-Simon",
+          "name": "Helian Nuits",
+          "url": "https://github.com/SXP-Simon",
+          "featuredRepo": {
+            "name": "SXP-Simon/Panache",
+            "url": "https://github.com/SXP-Simon/Panache",
+            "description": "「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants.…"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "Aaqibhafeezkhan",
+          "name": "Aaqibhafeez Khan",
+          "url": "https://github.com/Aaqibhafeezkhan",
+          "featuredRepo": {
+            "name": "Aaqibhafeezkhan/DeHTML",
+            "url": "https://github.com/Aaqibhafeezkhan/DeHTML",
+            "description": "Modern React and Vite toolkit for stripping HTML, encoding and decoding entities, formatting HTML, and comparing code with a built-in dif…"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "Tarquinen",
+          "name": "Dan Smolsky",
+          "url": "https://github.com/Tarquinen",
+          "featuredRepo": {
+            "name": "Tarquinen/opencode-dynamic-context-pruning",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+            "description": "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "mvanhorn",
+          "name": "Matt Van Horn",
+          "url": "https://github.com/mvanhorn",
+          "featuredRepo": {
+            "name": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "justrach",
+          "name": "Rach",
+          "url": "https://github.com/justrach",
+          "featuredRepo": {
+            "name": "justrach/firelang",
+            "url": "https://github.com/justrach/firelang",
+            "description": "A programming language for AI agents, built to evolve. Fire checks contracts, compiles to native code and WebAssembly, and lets agents bu…"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "ritankarsaha",
+          "name": "RITANKAR SAHA",
+          "url": "https://github.com/ritankarsaha",
+          "featuredRepo": {
+            "name": "ritankarsaha/AgentReplay",
+            "url": "https://github.com/ritankarsaha/AgentReplay",
+            "description": "Deterministic replay of all tool calls of the AI Agents"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "jamiepine",
+          "name": "Jamie Pine",
+          "url": "https://github.com/jamiepine",
+          "featuredRepo": {
+            "name": "jamiepine/voicebox",
+            "url": "https://github.com/jamiepine/voicebox",
+            "description": "The open-source AI voice studio. Clone, dictate, create."
+          }
+        },
+        {
+          "rank": 23,
+          "username": "maccman",
+          "name": "Alex MacClaw",
+          "url": "https://github.com/maccman",
+          "featuredRepo": {
+            "name": "maccman/awesome-health-stack",
+            "url": "https://github.com/maccman/awesome-health-stack",
+            "description": "Places I've found to get health data without going through a doctor first."
+          }
+        },
+        {
+          "rank": 24,
+          "username": "justin808",
+          "name": "Justin Gordon",
+          "url": "https://github.com/justin808",
+          "featuredRepo": null
+        },
+        {
+          "rank": 25,
+          "username": "chernistry",
+          "name": "Alex Chernysh",
+          "url": "https://github.com/chernistry",
+          "featuredRepo": {
+            "name": "chernistry/coactivity",
+            "url": "https://github.com/chernistry/coactivity",
+            "description": "Pairwise statistics for activity time series: a Python library for measuring whether activity time series move together."
+          }
+        }
+      ]
     }
   ],
   "best": []
