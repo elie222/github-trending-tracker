@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "list": "developers",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-21T05:50:04.643Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "mvanhorn",
+          "name": "Matt Van Horn",
+          "url": "https://github.com/mvanhorn",
+          "featuredRepo": {
+            "name": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "lalalune",
+          "name": "Shaw",
+          "url": "https://github.com/lalalune",
+          "featuredRepo": {
+            "name": "lalalune/hyperliquid-source",
+            "url": "https://github.com/lalalune/hyperliquid-source",
+            "description": "Independent Hyperliquid reconstruction research: verified binary evidence, pinned source references, and reproducible static analysis."
+          }
+        },
+        {
+          "rank": 3,
+          "username": "lollipopkit",
+          "name": "lollipopkit🏳️‍⚧️",
+          "url": "https://github.com/lollipopkit",
+          "featuredRepo": {
+            "name": "lollipopkit/ServerBox",
+            "url": "https://github.com/lollipopkit/ServerBox",
+            "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self…"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "sam-goodwin",
+          "name": "sam",
+          "url": "https://github.com/sam-goodwin",
+          "featuredRepo": {
+            "name": "sam-goodwin/zod-class",
+            "url": "https://github.com/sam-goodwin/zod-class",
+            "description": "Create a Class from a ZodObject schema in one line"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 6,
+          "username": "Mahmud0808",
+          "name": "DrDisagree",
+          "url": "https://github.com/Mahmud0808",
+          "featuredRepo": {
+            "name": "Mahmud0808/TeleDrive",
+            "url": "https://github.com/Mahmud0808/TeleDrive",
+            "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, …"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "colbymchenry",
+          "name": "Colby Mchenry",
+          "url": "https://github.com/colbymchenry",
+          "featuredRepo": {
+            "name": "colbymchenry/codegraph",
+            "url": "https://github.com/colbymchenry/codegraph",
+            "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilo…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "Boulea7",
+          "name": "Langning Zhang",
+          "url": "https://github.com/Boulea7",
+          "featuredRepo": {
+            "name": "Boulea7/pico-space-pro-kit",
+            "url": "https://github.com/Boulea7/pico-space-pro-kit",
+            "description": "Geek toolkit for PICO Space Pro (B3110): rootless Go SSHD, WireGuard P2P tailcat, Tailscale bootstrap, and spatial capture utilities"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "pbakaus",
+          "name": "Paul Bakaus",
+          "url": "https://github.com/pbakaus",
+          "featuredRepo": {
+            "name": "pbakaus/impeccable",
+            "url": "https://github.com/pbakaus/impeccable",
+            "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+          }
+        },
+        {
+          "rank": 10,
+          "username": "iqui27",
+          "name": "Henrique Rocha",
+          "url": "https://github.com/iqui27",
+          "featuredRepo": {
+            "name": "iqui27/nuvio-native-legacy",
+            "url": "https://github.com/iqui27/nuvio-native-legacy",
+            "description": "Unofficial native Nuvio client for LG webOS 3+, Samsung Tizen 4+, GoogleTV 7+. C/SDL2/GLES2 on LG and on Samsung (native .tpk, Tizen 4.0-…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "chrox",
+          "name": "Huang Xin",
+          "url": "https://github.com/chrox",
+          "featuredRepo": null
+        },
+        {
+          "rank": 12,
+          "username": "avenoxai",
+          "name": "Avenox",
+          "url": "https://github.com/avenoxai",
+          "featuredRepo": {
+            "name": "avenoxai/avenoxbeyin",
+            "url": "https://github.com/avenoxai/avenoxbeyin",
+            "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "robertnisipeanu",
+          "name": "Robert Nisipeanu",
+          "url": "https://github.com/robertnisipeanu",
+          "featuredRepo": {
+            "name": "robertnisipeanu/mgu-store",
+            "url": "https://github.com/robertnisipeanu/mgu-store",
+            "description": "App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "Tarquinen",
+          "name": "Dan Smolsky",
+          "url": "https://github.com/Tarquinen",
+          "featuredRepo": {
+            "name": "Tarquinen/opencode-dynamic-context-pruning",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+            "description": "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "runkids",
+          "name": "Willie",
+          "url": "https://github.com/runkids",
+          "featuredRepo": {
+            "name": "runkids/skillshare",
+            "url": "https://github.com/runkids/skillshare",
+            "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
+          }
+        },
+        {
+          "rank": 16,
+          "username": "maziyarpanahi",
+          "name": "Maziyar Panahi",
+          "url": "https://github.com/maziyarpanahi",
+          "featuredRepo": {
+            "name": "maziyarpanahi/openmed",
+            "url": "https://github.com/maziyarpanahi/openmed",
+            "description": "Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed P…"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "xXJSONDeruloXx",
+          "name": "Kurt Himebauch",
+          "url": "https://github.com/xXJSONDeruloXx",
+          "featuredRepo": {
+            "name": "xXJSONDeruloXx/fliwheel",
+            "url": "https://github.com/xXJSONDeruloXx/fliwheel",
+            "description": "HLE iPod clickwheel games emulator"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "amir20",
+          "name": "Amir Raminfar",
+          "url": "https://github.com/amir20",
+          "featuredRepo": {
+            "name": "amir20/dozzle",
+            "url": "https://github.com/amir20/dozzle",
+            "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
+          }
+        },
+        {
+          "rank": 19,
+          "username": "turian",
+          "name": "Joseph Turian",
+          "url": "https://github.com/turian",
+          "featuredRepo": null
+        },
+        {
+          "rank": 20,
+          "username": "SamuelSchlesinger",
+          "name": "Samuel Schlesinger",
+          "url": "https://github.com/SamuelSchlesinger",
+          "featuredRepo": {
+            "name": "SamuelSchlesinger/leanlings",
+            "url": "https://github.com/SamuelSchlesinger/leanlings",
+            "description": "Learn Lean 4 by fixing 70 small exercises, one at a time"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "t8y2",
+          "name": "t8y2",
+          "url": "https://github.com/t8y2",
+          "featuredRepo": {
+            "name": "t8y2/dbx",
+            "url": "https://github.com/t8y2/dbx",
+            "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, a…"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "ccheever",
+          "name": "Charlie Cheever",
+          "url": "https://github.com/ccheever",
+          "featuredRepo": {
+            "name": "ccheever/llp",
+            "url": "https://github.com/ccheever/llp",
+            "description": "Linked Literate Programming"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "mantrakp04",
+          "name": "Mantra",
+          "url": "https://github.com/mantrakp04",
+          "featuredRepo": {
+            "name": "mantrakp04/kin",
+            "url": "https://github.com/mantrakp04/kin",
+            "description": "Kin: the Contacts app, rebuilt. Stop being a shitty friend."
+          }
+        },
+        {
+          "rank": 25,
+          "username": "wuisabel-gif",
+          "name": "Isabel Wu",
+          "url": "https://github.com/wuisabel-gif",
+          "featuredRepo": {
+            "name": "wuisabel-gif/MemWhale",
+            "url": "https://github.com/wuisabel-gif/MemWhale",
+            "description": "Persistent, local memory for developers and their coding agents. Records commands, output, errors, and the fixes that worked into SQLite …"
+          }
+        }
+      ]
+    }
+  ],
+  "best": [
+    {
+      "kind": "developer",
+      "key": "elie222",
+      "url": "https://github.com/elie222",
+      "bestRank": 5,
+      "scrapedAt": "2026-12-21T05:50:04.643Z",
+      "starsToday": null,
+      "featuredRepo": "elie222/rakazo"
+    }
+  ]
+}
