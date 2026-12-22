@@ -12,9 +12,9 @@ UTC day **2026-12-22**.
 
 | List | Result |
 | --- | --- |
-| TypeScript developers (daily) | **#1** elie222 · elie222/rakazo |
-| all languages developers (daily) | **#1** elie222 · elie222/rakazo |
-| TypeScript repositories (daily) | not listed |
+| TypeScript developers (daily) | **#1** elie222 · latest scrape #2 · elie222/rakazo |
+| all languages developers (daily) | **#1** elie222 · latest scrape #4 · elie222/rakazo |
+| TypeScript repositories (daily) | **#8** elie222/rakazo |
 | all languages repositories (daily) | not listed |
 
 ## Totals
@@ -25,7 +25,7 @@ UTC day **2026-12-22**.
 | elie222 | all languages developers (daily) | 206 | 27 | 125 | #1 | 3 days (2026-12-20 – 2026-12-22) | 10 days (2026-11-09 – 2026-11-18) | 2 days (2026-12-21 – 2026-12-22) | 3 days (2025-10-22 – 2025-10-24) |
 | elie222/inbox-zero | TypeScript repositories (daily) | 24 | 3 | 17 | #1 | 0 days | 4 days (2025-04-03 – 2025-04-06) | 0 days | 2 days (2025-04-04 – 2025-04-05) |
 | elie222/inbox-zero | all languages repositories (daily) | 6 | 0 | 5 | #2 | 0 days | 3 days (2025-04-03 – 2025-04-05) | 0 days | 0 days |
-| elie222/rakazo | TypeScript repositories (daily) | 13 | 0 | 9 | #5 | 0 days | 3 days (2026-10-17 – 2026-10-19) | 0 days | 0 days |
+| elie222/rakazo | TypeScript repositories (daily) | 14 | 0 | 10 | #5 | 1 day (2026-12-22) | 3 days (2026-10-17 – 2026-10-19) | 0 days | 0 days |
 | elie222/rakazo | all languages repositories (daily) | 0 | 0 | 0 | — | 0 days | 0 days | 0 days | 0 days |
 
 ## elie222 — developers
@@ -849,19 +849,21 @@ Longest #1 streak: 0 days.
 
 ### TypeScript repositories (daily)
 
-13 days listed, 0 days at #1, 9 days in the top 10. Best rank: #5.
-Current on-list streak: 0 days, as of 2026-12-22.
+14 days listed, 0 days at #1, 10 days in the top 10. Best rank: #5.
+Current on-list streak: 1 day (2026-12-22), as of 2026-12-22.
 Longest on-list streak: 3 days (2026-10-17 – 2026-10-19).
 Current #1 streak: 0 days, as of 2026-12-22.
 Longest #1 streak: 0 days.
 
 | Month | Days | #1 | Top 10 | Best |
 | --- | ---: | ---: | ---: | ---: |
+| 2026-12 | 1 | 0 | 1 | #8 |
 | 2026-11 | 9 | 0 | 7 | #6 |
 | 2026-10 | 4 | 0 | 2 | #5 |
 
 | Date | Best rank | Stars today | Source |
 | --- | ---: | ---: | --- |
+| 2026-12-22 | #8 | 102 | live |
 | 2026-11-18 | #14 | 188 | live |
 | 2026-11-17 | #9 | 266 | live |
 | 2026-11-16 | #9 | 271 | live |

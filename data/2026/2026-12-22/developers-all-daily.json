@@ -280,6 +280,273 @@
           "featuredRepo": null
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-22T14:15:41.956Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "evereq",
+          "name": "Ruslan Konviser",
+          "url": "https://github.com/evereq",
+          "featuredRepo": {
+            "name": "evereq/gauzy",
+            "url": "https://github.com/evereq/gauzy",
+            "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "lollipopkit",
+          "name": "lollipopkit🏳️‍⚧️",
+          "url": "https://github.com/lollipopkit",
+          "featuredRepo": {
+            "name": "lollipopkit/ServerBox",
+            "url": "https://github.com/lollipopkit/ServerBox",
+            "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self…"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "robertnisipeanu",
+          "name": "Robert Nisipeanu",
+          "url": "https://github.com/robertnisipeanu",
+          "featuredRepo": {
+            "name": "robertnisipeanu/mgu-store",
+            "url": "https://github.com/robertnisipeanu/mgu-store",
+            "description": "App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 5,
+          "username": "dipankar",
+          "name": "Dipankar Sarkar",
+          "url": "https://github.com/dipankar",
+          "featuredRepo": null
+        },
+        {
+          "rank": 6,
+          "username": "morluto",
+          "name": "morluto",
+          "url": "https://github.com/morluto",
+          "featuredRepo": {
+            "name": "morluto/rea",
+            "url": "https://github.com/morluto/rea",
+            "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "kalil0321",
+          "name": "kalil0321",
+          "url": "https://github.com/kalil0321",
+          "featuredRepo": {
+            "name": "kalil0321/reverse-api-engineer",
+            "url": "https://github.com/kalil0321/reverse-api-engineer",
+            "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+          }
+        },
+        {
+          "rank": 8,
+          "username": "mvanhorn",
+          "name": "Matt Van Horn",
+          "url": "https://github.com/mvanhorn",
+          "featuredRepo": {
+            "name": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "ShuaixinHuang",
+          "name": "ShuaixinHuang",
+          "url": "https://github.com/ShuaixinHuang",
+          "featuredRepo": {
+            "name": "ShuaixinHuang/sculta-rattle",
+            "url": "https://github.com/ShuaixinHuang/sculta-rattle",
+            "description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check m…"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "benbrandt",
+          "name": "Ben Brandt",
+          "url": "https://github.com/benbrandt",
+          "featuredRepo": null
+        },
+        {
+          "rank": 11,
+          "username": "Boulea7",
+          "name": "Langning Zhang",
+          "url": "https://github.com/Boulea7",
+          "featuredRepo": {
+            "name": "Boulea7/pico-space-pro-kit",
+            "url": "https://github.com/Boulea7/pico-space-pro-kit",
+            "description": "Geek toolkit for PICO Space Pro (B3110): rootless Go SSHD, WireGuard P2P tailcat, Tailscale bootstrap, and spatial capture utilities"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "weblate",
+          "name": "Weblate (bot)",
+          "url": "https://github.com/weblate",
+          "featuredRepo": {
+            "name": "weblate/opensudoku",
+            "url": "https://github.com/weblate/opensudoku",
+            "description": "Open Sudoku: Community edition - open-source Sudoku for Android and iOS"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "bdraco",
+          "name": "J. Nick Koston",
+          "url": "https://github.com/bdraco",
+          "featuredRepo": null
+        },
+        {
+          "rank": 14,
+          "username": "gtsteffaniak",
+          "name": "Graham Steffaniak",
+          "url": "https://github.com/gtsteffaniak",
+          "featuredRepo": {
+            "name": "gtsteffaniak/filebrowser",
+            "url": "https://github.com/gtsteffaniak/filebrowser",
+            "description": "📂 Web File Browser"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "pbakaus",
+          "name": "Paul Bakaus",
+          "url": "https://github.com/pbakaus",
+          "featuredRepo": {
+            "name": "pbakaus/impeccable",
+            "url": "https://github.com/pbakaus/impeccable",
+            "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+          }
+        },
+        {
+          "rank": 16,
+          "username": "ImChong",
+          "name": "Chong Liu",
+          "url": "https://github.com/ImChong",
+          "featuredRepo": {
+            "name": "ImChong/Robotics_Notebooks",
+            "url": "https://github.com/ImChong/Robotics_Notebooks",
+            "description": "机器人技术栈知识库，配有学习路线和交互式知识图谱。 / A robotics engineering wiki with learning paths and an interactive knowledge graph."
+          }
+        },
+        {
+          "rank": 17,
+          "username": "avenoxai",
+          "name": "Avenox",
+          "url": "https://github.com/avenoxai",
+          "featuredRepo": {
+            "name": "avenoxai/avenoxbeyin",
+            "url": "https://github.com/avenoxai/avenoxbeyin",
+            "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "BaaRai",
+          "name": "BaaRai",
+          "url": "https://github.com/BaaRai",
+          "featuredRepo": {
+            "name": "BaaRai/ARTEX",
+            "url": "https://github.com/BaaRai/ARTEX",
+            "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-…"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "kim-em",
+          "name": "Kim Morrison",
+          "url": "https://github.com/kim-em",
+          "featuredRepo": {
+            "name": "kim-em/asm_extern",
+            "url": "https://github.com/kim-em/asm_extern",
+            "description": "Verified assembly behind Lean's @[extern], checked with Kraken"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "DouweM",
+          "name": "Douwe Maan",
+          "url": "https://github.com/DouweM",
+          "featuredRepo": {
+            "name": "DouweM/ai-harness-course",
+            "url": "https://github.com/DouweM/ai-harness-course",
+            "description": "Harness engineering with Pydantic AI: an interactive course"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "haelyra",
+          "name": "haelyra",
+          "url": "https://github.com/haelyra",
+          "featuredRepo": {
+            "name": "haelyra/Kairos-IDE",
+            "url": "https://github.com/haelyra/Kairos-IDE",
+            "description": "A context engine for coding agents. Kairos saves the decisions, rules and preferences you give one agent, then briefs the next with what …"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "jexp",
+          "name": "Michael Hunger",
+          "url": "https://github.com/jexp",
+          "featuredRepo": {
+            "name": "jexp/neo4jev",
+            "url": "https://github.com/jexp/neo4jev",
+            "description": "Typesafe.ai System One Model Jev navigating a Neo4j graph by using a classifier over neighbouring relationships"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "1a1a11a",
+          "name": "Juncheng Yang",
+          "url": "https://github.com/1a1a11a",
+          "featuredRepo": null
+        },
+        {
+          "rank": 24,
+          "username": "runkids",
+          "name": "Willie",
+          "url": "https://github.com/runkids",
+          "featuredRepo": {
+            "name": "runkids/skillshare",
+            "url": "https://github.com/runkids/skillshare",
+            "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
+          }
+        },
+        {
+          "rank": 25,
+          "username": "can1357",
+          "name": "Can Bölük",
+          "url": "https://github.com/can1357",
+          "featuredRepo": {
+            "name": "can1357/oh-my-pi",
+            "url": "https://github.com/can1357/oh-my-pi",
+            "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs."
+          }
+        }
+      ]
     }
   ],
   "best": [
