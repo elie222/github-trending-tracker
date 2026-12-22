@@ -28,7 +28,7 @@ Who counts as a hit is configured in [`config/tracking.json`](config/tracking.js
 <!-- history-summary:start -->
 Updated from the snapshots in [`data/`](data/). Full tables, #1 dates, on-list streaks, and #1 streaks are in [HISTORY.md](HISTORY.md).
 
-UTC day **2026-12-21**.
+UTC day **2026-12-22**.
 
 | List | Result |
 | --- | --- |
@@ -39,8 +39,8 @@ UTC day **2026-12-21**.
 
 | Name | List | Days listed | Days #1 | Days top 10 | Best | Current on-list streak | Longest on-list streak | Current #1 streak | Longest #1 streak |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
-| elie222 | TypeScript developers (daily) | 448 | 76 | 334 | #1 | 4 days (2026-12-18 – 2026-12-21) | 54 days (2026-09-27 – 2026-11-19) | 1 day (2026-12-21) | 8 days (2025-07-08 – 2025-07-15) |
-| elie222 | all languages developers (daily) | 205 | 26 | 124 | #1 | 2 days (2026-12-20 – 2026-12-21) | 10 days (2026-11-09 – 2026-11-18) | 1 day (2026-12-21) | 3 days (2025-10-22 – 2025-10-24) |
+| elie222 | TypeScript developers (daily) | 449 | 77 | 335 | #1 | 5 days (2026-12-18 – 2026-12-22) | 54 days (2026-09-27 – 2026-11-19) | 2 days (2026-12-21 – 2026-12-22) | 8 days (2025-07-08 – 2025-07-15) |
+| elie222 | all languages developers (daily) | 206 | 27 | 125 | #1 | 3 days (2026-12-20 – 2026-12-22) | 10 days (2026-11-09 – 2026-11-18) | 2 days (2026-12-21 – 2026-12-22) | 3 days (2025-10-22 – 2025-10-24) |
 | elie222/inbox-zero | TypeScript repositories (daily) | 24 | 3 | 17 | #1 | 0 days | 4 days (2025-04-03 – 2025-04-06) | 0 days | 2 days (2025-04-04 – 2025-04-05) |
 | elie222/inbox-zero | all languages repositories (daily) | 6 | 0 | 5 | #2 | 0 days | 3 days (2025-04-03 – 2025-04-05) | 0 days | 0 days |
 | elie222/rakazo | TypeScript repositories (daily) | 13 | 0 | 9 | #5 | 0 days | 3 days (2026-10-17 – 2026-10-19) | 0 days | 0 days |

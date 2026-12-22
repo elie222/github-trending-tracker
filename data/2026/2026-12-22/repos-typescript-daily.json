@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "list": "repos",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-22T00:44:44.709Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 8834,
+          "forks": 570,
+          "starsToday": 1926,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "openhackai/OpenHack",
+          "url": "https://github.com/openhackai/OpenHack",
+          "description": "The #1 Open Source Pentest Harness",
+          "language": "TypeScript",
+          "stars": 4081,
+          "forks": 666,
+          "starsToday": 1134,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "pascalorg/editor",
+          "url": "https://github.com/pascalorg/editor",
+          "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+          "language": "TypeScript",
+          "stars": 26629,
+          "forks": 3332,
+          "starsToday": 181,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "bookorbit/bookorbit",
+          "url": "https://github.com/bookorbit/bookorbit",
+          "description": "BookOrbit: Your Reading Space",
+          "language": "TypeScript",
+          "stars": 8748,
+          "forks": 668,
+          "starsToday": 102,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "description": "High performance self-hosted photo and video management solution.",
+          "language": "TypeScript",
+          "stars": 123437,
+          "forks": 8013,
+          "starsToday": 758,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "tashfeenahmed/freellmapi",
+          "url": "https://github.com/tashfeenahmed/freellmapi",
+          "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+          "language": "TypeScript",
+          "stars": 67884,
+          "forks": 10334,
+          "starsToday": 363,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "ag-ui-protocol/ag-ui",
+          "url": "https://github.com/ag-ui-protocol/ag-ui",
+          "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+          "language": "TypeScript",
+          "stars": 23687,
+          "forks": 2004,
+          "starsToday": 450,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "TauricResearch/TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "description": "TradingAgents: Towards Agentic Finance Research",
+          "language": "TypeScript",
+          "stars": 126987,
+          "forks": 24222,
+          "starsToday": 109,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "CodebuffAI/freebuff",
+          "url": "https://github.com/CodebuffAI/freebuff",
+          "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+          "language": "TypeScript",
+          "stars": 15019,
+          "forks": 1649,
+          "starsToday": 63,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "invoke-ai/InvokeAI",
+          "url": "https://github.com/invoke-ai/InvokeAI",
+          "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
+          "language": "TypeScript",
+          "stars": 29435,
+          "forks": 3188,
+          "starsToday": 16,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "anthropics/claude-code",
+          "url": "https://github.com/anthropics/claude-code",
+          "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+          "language": "TypeScript",
+          "stars": 160032,
+          "forks": 24825,
+          "starsToday": 175,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "qixing-jk/all-api-hub",
+          "url": "https://github.com/qixing-jk/all-api-hub",
+          "description": "All-in-one New-API/Sub2API account hub: balance/usage dashboard, auto check-in, one-click keys, price comparison, health checks, plus advanced channel management | 一站式 New-API/Sub2API 等中转站账号管理：余额/用量看板、自动签到、密钥一键使用、价格对比、可用性测试，另提供高级渠道管理",
+          "language": "TypeScript",
+          "stars": 5356,
+          "forks": 374,
+          "starsToday": 90,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "thedotmack/claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+          "language": "TypeScript",
+          "stars": 123735,
+          "forks": 10906,
+          "starsToday": 160,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 14,
+          "name": "4gray/iptvnator",
+          "url": "https://github.com/4gray/iptvnator",
+          "description": "📺 Cross-platform IPTV player application with multiple features, such as support of m3u and m3u8 playlists, favorites, TV guide, TV archive/catchup and more.",
+          "language": "TypeScript",
+          "stars": 8150,
+          "forks": 1133,
+          "starsToday": 11,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 15,
+          "name": "JimLiu/baoyu-skills",
+          "url": "https://github.com/JimLiu/baoyu-skills",
+          "description": null,
+          "language": "TypeScript",
+          "stars": 28606,
+          "forks": 3092,
+          "starsToday": 43,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 16,
+          "name": "Bennettxai/FounderOS",
+          "url": "https://github.com/Bennettxai/FounderOS",
+          "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+          "language": "TypeScript",
+          "stars": 2089,
+          "forks": 526,
+          "starsToday": 43,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 17,
+          "name": "Pouzor/homelable",
+          "url": "https://github.com/Pouzor/homelable",
+          "description": "Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring",
+          "language": "TypeScript",
+          "stars": 6007,
+          "forks": 281,
+          "starsToday": 27,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 18,
+          "name": "can1357/oh-my-pi",
+          "url": "https://github.com/can1357/oh-my-pi",
+          "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+          "language": "TypeScript",
+          "stars": 41699,
+          "forks": 4992,
+          "starsToday": 123,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 19,
+          "name": "jo-duchan/tapflow",
+          "url": "https://github.com/jo-duchan/tapflow",
+          "description": "Self-hosted iOS & Android simulator streaming for the whole team",
+          "language": "TypeScript",
+          "stars": 2588,
+          "forks": 280,
+          "starsToday": 12,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

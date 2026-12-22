@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "list": "developers",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-22T00:44:44.709Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 2,
+          "username": "SamuelSchlesinger",
+          "name": "Samuel Schlesinger",
+          "url": "https://github.com/SamuelSchlesinger",
+          "featuredRepo": {
+            "name": "SamuelSchlesinger/leanlings",
+            "url": "https://github.com/SamuelSchlesinger/leanlings",
+            "description": "Learn Lean 4 by fixing 70 small exercises, one at a time"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "chrox",
+          "name": "Huang Xin",
+          "url": "https://github.com/chrox",
+          "featuredRepo": {
+            "name": "chrox/open-source-mac-os-apps",
+            "url": "https://github.com/chrox/open-source-mac-os-apps",
+            "description": "🚀 Awesome list of open source applications for macOS. https://t.me/s/opensourcemacosapps"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "lollipopkit",
+          "name": "lollipopkit🏳️‍⚧️",
+          "url": "https://github.com/lollipopkit",
+          "featuredRepo": {
+            "name": "lollipopkit/ServerBox",
+            "url": "https://github.com/lollipopkit/ServerBox",
+            "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "ShuaixinHuang",
+          "name": "ShuaixinHuang",
+          "url": "https://github.com/ShuaixinHuang",
+          "featuredRepo": {
+            "name": "ShuaixinHuang/sculta-rattle",
+            "url": "https://github.com/ShuaixinHuang/sculta-rattle",
+            "description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check m…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "morluto",
+          "name": "morluto",
+          "url": "https://github.com/morluto",
+          "featuredRepo": {
+            "name": "morluto/rea",
+            "url": "https://github.com/morluto/rea",
+            "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "mvanhorn",
+          "name": "Matt Van Horn",
+          "url": "https://github.com/mvanhorn",
+          "featuredRepo": {
+            "name": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "evereq",
+          "name": "Ruslan Konviser",
+          "url": "https://github.com/evereq",
+          "featuredRepo": {
+            "name": "evereq/gauzy",
+            "url": "https://github.com/evereq/gauzy",
+            "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "xXJSONDeruloXx",
+          "name": "Kurt Himebauch",
+          "url": "https://github.com/xXJSONDeruloXx",
+          "featuredRepo": {
+            "name": "xXJSONDeruloXx/fliwheel",
+            "url": "https://github.com/xXJSONDeruloXx/fliwheel",
+            "description": "HLE iPod clickwheel games emulator"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "kalil0321",
+          "name": "kalil0321",
+          "url": "https://github.com/kalil0321",
+          "featuredRepo": {
+            "name": "kalil0321/reverse-api-engineer",
+            "url": "https://github.com/kalil0321/reverse-api-engineer",
+            "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+          }
+        },
+        {
+          "rank": 12,
+          "username": "Boulea7",
+          "name": "Langning Zhang",
+          "url": "https://github.com/Boulea7",
+          "featuredRepo": {
+            "name": "Boulea7/pico-space-pro-kit",
+            "url": "https://github.com/Boulea7/pico-space-pro-kit",
+            "description": "Geek toolkit for PICO Space Pro (B3110): rootless Go SSHD, WireGuard P2P tailcat, Tailscale bootstrap, and spatial capture utilities"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "robertnisipeanu",
+          "name": "Robert Nisipeanu",
+          "url": "https://github.com/robertnisipeanu",
+          "featuredRepo": {
+            "name": "robertnisipeanu/mgu-store",
+            "url": "https://github.com/robertnisipeanu/mgu-store",
+            "description": "App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "amir20",
+          "name": "Amir Raminfar",
+          "url": "https://github.com/amir20",
+          "featuredRepo": {
+            "name": "amir20/dozzle",
+            "url": "https://github.com/amir20/dozzle",
+            "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
+          }
+        },
+        {
+          "rank": 15,
+          "username": "jamiepine",
+          "name": "Jamie Pine",
+          "url": "https://github.com/jamiepine",
+          "featuredRepo": {
+            "name": "jamiepine/voicebox",
+            "url": "https://github.com/jamiepine/voicebox",
+            "description": "The open-source AI voice studio. Clone, dictate, create."
+          }
+        },
+        {
+          "rank": 16,
+          "username": "turian",
+          "name": "Joseph Turian",
+          "url": "https://github.com/turian",
+          "featuredRepo": null
+        },
+        {
+          "rank": 17,
+          "username": "eduwxyz",
+          "name": "Eduardo Machado",
+          "url": "https://github.com/eduwxyz",
+          "featuredRepo": {
+            "name": "eduwxyz/tucano",
+            "url": "https://github.com/eduwxyz/tucano",
+            "description": "Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on…"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "Mahmud0808",
+          "name": "DrDisagree",
+          "url": "https://github.com/Mahmud0808",
+          "featuredRepo": {
+            "name": "Mahmud0808/TeleDrive",
+            "url": "https://github.com/Mahmud0808/TeleDrive",
+            "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, …"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "agronholm",
+          "name": "Alex Grönholm",
+          "url": "https://github.com/agronholm",
+          "featuredRepo": {
+            "name": "agronholm/apscheduler",
+            "url": "https://github.com/agronholm/apscheduler",
+            "description": "Task scheduling library for Python"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "sattyamjjain",
+          "name": "Sattyam Jain",
+          "url": "https://github.com/sattyamjjain",
+          "featuredRepo": {
+            "name": "sattyamjjain/agent-airlock",
+            "url": "https://github.com/sattyamjjain/agent-airlock",
+            "description": "Checks every AI agent tool call before it runs: strict argument validation, policy, and path, URL and shell checks, with a fix hint the m…"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "Soulter",
+          "name": "Soulter",
+          "url": "https://github.com/Soulter",
+          "featuredRepo": {
+            "name": "Soulter/astrbot_plugin_bilibili",
+            "url": "https://github.com/Soulter/astrbot_plugin_bilibili",
+            "description": null
+          }
+        },
+        {
+          "rank": 22,
+          "username": "andreknieriem",
+          "name": "Andre Rinas",
+          "url": "https://github.com/andreknieriem",
+          "featuredRepo": {
+            "name": "andreknieriem/open-headunit",
+            "url": "https://github.com/andreknieriem/open-headunit",
+            "description": "Headunit App for displaying Android Auto and Apple CarPlay"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "koala73",
+          "name": "Elie Habib",
+          "url": "https://github.com/koala73",
+          "featuredRepo": {
+            "name": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "can1357",
+          "name": "Can Bölük",
+          "url": "https://github.com/can1357",
+          "featuredRepo": {
+            "name": "can1357/oh-my-pi",
+            "url": "https://github.com/can1357/oh-my-pi",
+            "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs."
+          }
+        },
+        {
+          "rank": 25,
+          "username": "Fei2411",
+          "name": "Fei2411",
+          "url": "https://github.com/Fei2411",
+          "featuredRepo": null
+        }
+      ]
+    }
+  ],
+  "best": [
+    {
+      "kind": "developer",
+      "key": "elie222",
+      "url": "https://github.com/elie222",
+      "bestRank": 1,
+      "scrapedAt": "2026-12-22T00:44:44.709Z",
+      "starsToday": null,
+      "featuredRepo": "elie222/rakazo"
+    }
+  ]
+}
