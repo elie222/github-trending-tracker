@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "list": "repos",
+  "language": "typescript",
+  "period": "monthly",
+  "pageUrl": "https://github.com/trending/typescript?since=monthly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-23T06:11:04.902Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=monthly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 205787,
+          "forks": 13357,
+          "starsToday": 72467,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 2,
+          "name": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "language": "TypeScript",
+          "stars": 109064,
+          "forks": 18105,
+          "starsToday": 38900,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 3,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 27222,
+          "forks": 2971,
+          "starsToday": 8970,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 4,
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "language": "TypeScript",
+          "stars": 18776,
+          "forks": 1662,
+          "starsToday": 7174,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 5,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 112381,
+          "forks": 10565,
+          "starsToday": 24312,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 6,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 24907,
+          "forks": 1638,
+          "starsToday": 9512,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 7,
+          "name": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+          "language": "TypeScript",
+          "stars": 83226,
+          "forks": 6031,
+          "starsToday": 6883,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 8,
+          "name": "arjun988/blender-skills",
+          "url": "https://github.com/arjun988/blender-skills",
+          "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+          "language": "TypeScript",
+          "stars": 9129,
+          "forks": 759,
+          "starsToday": 4467,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 9,
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "language": "TypeScript",
+          "stars": 223203,
+          "forks": 11634,
+          "starsToday": 17097,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 10,
+          "name": "THU-MAIC/OpenMAIC",
+          "url": "https://github.com/THU-MAIC/OpenMAIC",
+          "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+          "language": "TypeScript",
+          "stars": 48809,
+          "forks": 7468,
+          "starsToday": 4724,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 11,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 96054,
+          "forks": 14700,
+          "starsToday": 5240,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 12,
+          "name": "microsoft/playwright",
+          "url": "https://github.com/microsoft/playwright",
+          "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
+          "language": "TypeScript",
+          "stars": 103198,
+          "forks": 7284,
+          "starsToday": 2561,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 13,
+          "name": "getpaseo/paseo",
+          "url": "https://github.com/getpaseo/paseo",
+          "description": "Orchestrate multiple coding agents from desktop and mobile",
+          "language": "TypeScript",
+          "stars": 28682,
+          "forks": 3598,
+          "starsToday": 4174,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 14,
+          "name": "vercel-labs/skills",
+          "url": "https://github.com/vercel-labs/skills",
+          "description": "The open agent skills tool - npx skills",
+          "language": "TypeScript",
+          "stars": 44739,
+          "forks": 4054,
+          "starsToday": 4372,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 15,
+          "name": "motiondivision/motion",
+          "url": "https://github.com/motiondivision/motion",
+          "description": "A modern animation library for React and JavaScript",
+          "language": "TypeScript",
+          "stars": 37223,
+          "forks": 1804,
+          "starsToday": 1812,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 16,
+          "name": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "language": "TypeScript",
+          "stars": 55125,
+          "forks": 6489,
+          "starsToday": 3079,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 17,
+          "name": "l0ng-ai/openidea",
+          "url": "https://github.com/l0ng-ai/openidea",
+          "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+          "language": "TypeScript",
+          "stars": 16466,
+          "forks": 1638,
+          "starsToday": 6660,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 18,
+          "name": "honojs/hono",
+          "url": "https://github.com/honojs/hono",
+          "description": "Web framework built on Web Standards",
+          "language": "TypeScript",
+          "stars": 33582,
+          "forks": 1650,
+          "starsToday": 850,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 19,
+          "name": "yc-software/qm",
+          "url": "https://github.com/yc-software/qm",
+          "description": "Multiplayer agent harness for teams",
+          "language": "TypeScript",
+          "stars": 16698,
+          "forks": 2072,
+          "starsToday": 981,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 20,
+          "name": "alexgreensh/anidoodle",
+          "url": "https://github.com/alexgreensh/anidoodle",
+          "description": "Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.",
+          "language": "TypeScript",
+          "stars": 3349,
+          "forks": 308,
+          "starsToday": 1402,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 21,
+          "name": "upstash/context7",
+          "url": "https://github.com/upstash/context7",
+          "description": "Context7 Platform -- Up-to-date docs for AI agents",
+          "language": "TypeScript",
+          "stars": 66844,
+          "forks": 3427,
+          "starsToday": 1697,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 22,
+          "name": "CherryHQ/cherry-studio",
+          "url": "https://github.com/CherryHQ/cherry-studio",
+          "description": "Your AI workspace for models, agents, and productivity.",
+          "language": "TypeScript",
+          "stars": 54724,
+          "forks": 5434,
+          "starsToday": 1190,
+          "starsLabel": "this month"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

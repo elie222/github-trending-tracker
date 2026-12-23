@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "list": "repos",
+  "language": "all",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-23T06:11:04.902Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 10751,
+          "forks": 665,
+          "starsToday": 8028,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "description": "OpenAI Plugins",
+          "language": "JavaScript",
+          "stars": 12835,
+          "forks": 1500,
+          "starsToday": 3920,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "language": "HTML",
+          "stars": 75244,
+          "forks": 7287,
+          "starsToday": 5211,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 22769,
+          "forks": 3862,
+          "starsToday": 7614,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "language": "C++",
+          "stars": 12262,
+          "forks": 1296,
+          "starsToday": 1383,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "danieldaeschle/rusty-teams",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "description": "A fast, native Microsoft Teams chat client.",
+          "language": "Rust",
+          "stars": 3793,
+          "forks": 410,
+          "starsToday": 2253,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "Ray-lea/Argus",
+          "url": "https://github.com/Ray-lea/Argus",
+          "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+          "language": "Rust",
+          "stars": 33316,
+          "forks": 1098,
+          "starsToday": 11708,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "description": "Skills for the Gemini API, SDK and model/agent interactions",
+          "language": "Python",
+          "stars": 7803,
+          "forks": 774,
+          "starsToday": 2379,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars": 24545,
+          "forks": 2388,
+          "starsToday": 7768,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "language": "Rust",
+          "stars": 13397,
+          "forks": 1013,
+          "starsToday": 2823,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars": 355639,
+          "forks": 30121,
+          "starsToday": 7707,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "language": "Python",
+          "stars": 66588,
+          "forks": 11693,
+          "starsToday": 2160,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "language": "Python",
+          "stars": 54329,
+          "forks": 7785,
+          "starsToday": 2515,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "horizon-rust/horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "description": "Minecraft 26.3 rewritten in Rust.",
+          "language": "Rust",
+          "stars": 15820,
+          "forks": 2634,
+          "starsToday": 2217,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "0x4m4/hexstrike-ai",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+          "language": "Python",
+          "stars": 16467,
+          "forks": 3362,
+          "starsToday": 1867,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "language": "Python",
+          "stars": 42628,
+          "forks": 6763,
+          "starsToday": 2103,
+          "starsLabel": "this week"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
