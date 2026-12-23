@@ -894,5 +894,5 @@ These periods are scraped and stored, but they are not part of the daily totals,
 | TypeScript repositories (weekly) | elie222/rakazo | 2026-11-19 | #14 |
 | all languages repositories (weekly) | elie222/rakazo | 2026-10-24 | #15 |
 | TypeScript developers (monthly) | elie222 | 2026-12-23 | #4 |
-| all languages developers (monthly) | elie222 | 2026-12-23 | #19 |
+| all languages developers (monthly) | elie222 | 2026-12-23 | #18 |
 | TypeScript repositories (monthly) | elie222/rakazo | 2026-12-12 | #20 |
