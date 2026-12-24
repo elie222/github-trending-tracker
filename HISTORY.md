@@ -12,7 +12,7 @@ UTC day **2026-12-24**.
 
 | List | Result |
 | --- | --- |
-| TypeScript developers (daily) | **#1** elie222 · elie222/rakazo |
+| TypeScript developers (daily) | **#1** elie222 · latest scrape #5 · elie222/rakazo |
 | all languages developers (daily) | **#1** elie222 · elie222/rakazo |
 | TypeScript repositories (daily) | not listed |
 | all languages repositories (daily) | not listed |
@@ -891,10 +891,10 @@ These periods are scraped and stored, but they are not part of the daily totals,
 
 | List | Name | Date | Best rank |
 | --- | --- | --- | --- |
-| TypeScript developers (weekly) | elie222 | 2026-12-24 | #4 |
-| all languages developers (weekly) | elie222 | 2026-12-24 | #19 |
+| TypeScript developers (weekly) | elie222 | 2026-12-24 | #3 |
+| all languages developers (weekly) | elie222 | 2026-12-24 | #16 |
 | TypeScript repositories (weekly) | elie222/rakazo | 2026-11-19 | #14 |
 | all languages repositories (weekly) | elie222/rakazo | 2026-10-24 | #15 |
-| TypeScript developers (monthly) | elie222 | 2026-12-24 | #4 |
-| all languages developers (monthly) | elie222 | 2026-12-24 | #21 |
+| TypeScript developers (monthly) | elie222 | 2026-12-24 | #3 |
+| all languages developers (monthly) | elie222 | 2026-12-24 | #20 |
 | TypeScript repositories (monthly) | elie222/rakazo | 2026-12-12 | #20 |

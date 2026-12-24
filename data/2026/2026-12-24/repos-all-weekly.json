@@ -167,6 +167,179 @@
           "starsLabel": "this week"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-24T18:52:22.904Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 12225,
+          "forks": 763,
+          "starsToday": 9219,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "language": "C++",
+          "stars": 12682,
+          "forks": 1329,
+          "starsToday": 1847,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "language": "Rust",
+          "stars": 14059,
+          "forks": 1046,
+          "starsToday": 3416,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "language": "HTML",
+          "stars": 75643,
+          "forks": 7320,
+          "starsToday": 4733,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "language": "Python",
+          "stars": 9715,
+          "forks": 920,
+          "starsToday": 2748,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "description": "Skills for the Gemini API, SDK and model/agent interactions",
+          "language": "Python",
+          "stars": 8027,
+          "forks": 793,
+          "starsToday": 2498,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "description": "OpenAI Plugins",
+          "language": "JavaScript",
+          "stars": 13053,
+          "forks": 1517,
+          "starsToday": 3459,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "Ray-lea/Argus",
+          "url": "https://github.com/Ray-lea/Argus",
+          "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+          "language": "Rust",
+          "stars": 35963,
+          "forks": 1170,
+          "starsToday": 11651,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "language": "Python",
+          "stars": 43362,
+          "forks": 6823,
+          "starsToday": 2785,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "language": "Python",
+          "stars": 54884,
+          "forks": 7844,
+          "starsToday": 2983,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "0x4m4/hexstrike-ai",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+          "language": "Python",
+          "stars": 16686,
+          "forks": 3389,
+          "starsToday": 2008,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "anomalyco/rune",
+          "url": "https://github.com/anomalyco/rune",
+          "description": "Rune: Native UI framework",
+          "language": "Rust",
+          "stars": 14415,
+          "forks": 656,
+          "starsToday": 3396,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "language": "Python",
+          "stars": 66732,
+          "forks": 11704,
+          "starsToday": 1937,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "description": "High performance self-hosted photo and video management solution.",
+          "language": "TypeScript",
+          "stars": 123860,
+          "forks": 8068,
+          "starsToday": 2189,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "NVIDIA/garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "description": "the LLM vulnerability scanner",
+          "language": "Python",
+          "stars": 12988,
+          "forks": 1920,
+          "starsToday": 2364,
+          "starsLabel": "this week"
+        }
+      ]
     }
   ],
   "best": []
