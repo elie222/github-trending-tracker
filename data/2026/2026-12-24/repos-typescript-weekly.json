@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "list": "repos",
+  "language": "typescript",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending/typescript?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-24T06:17:43.292Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 11825,
+          "forks": 730,
+          "starsToday": 9219,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars": 24958,
+          "forks": 2422,
+          "starsToday": 6692,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 208743,
+          "forks": 13547,
+          "starsToday": 19541,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "yikart/AiToEarn",
+          "url": "https://github.com/yikart/AiToEarn",
+          "description": "Let's use AI to Earn!",
+          "language": "TypeScript",
+          "stars": 30998,
+          "forks": 5317,
+          "starsToday": 1590,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "CherryHQ/cherry-studio",
+          "url": "https://github.com/CherryHQ/cherry-studio",
+          "description": "Your AI workspace for models, agents, and productivity.",
+          "language": "TypeScript",
+          "stars": 54757,
+          "forks": 5441,
+          "starsToday": 334,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "bookorbit/bookorbit",
+          "url": "https://github.com/bookorbit/bookorbit",
+          "description": "BookOrbit: Your Reading Space",
+          "language": "TypeScript",
+          "stars": 8900,
+          "forks": 680,
+          "starsToday": 760,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "garrytan/gstack",
+          "url": "https://github.com/garrytan/gstack",
+          "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+          "language": "TypeScript",
+          "stars": 145584,
+          "forks": 21511,
+          "starsToday": 1292,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "description": "High performance self-hosted photo and video management solution.",
+          "language": "TypeScript",
+          "stars": 123777,
+          "forks": 8060,
+          "starsToday": 2189,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "l0ng-ai/openidea",
+          "url": "https://github.com/l0ng-ai/openidea",
+          "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+          "language": "TypeScript",
+          "stars": 16859,
+          "forks": 1669,
+          "starsToday": 1617,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "cloudflare/cloudflare-os",
+          "url": "https://github.com/cloudflare/cloudflare-os",
+          "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
+          "language": "TypeScript",
+          "stars": 12201,
+          "forks": 1542,
+          "starsToday": 168,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "elder-plinius/T3MP3ST",
+          "url": "https://github.com/elder-plinius/T3MP3ST",
+          "description": "autonomous red teaming platform; multi-agent offensive-security meta-harness",
+          "language": "TypeScript",
+          "stars": 7553,
+          "forks": 1644,
+          "starsToday": 280,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "CodebuffAI/freebuff",
+          "url": "https://github.com/CodebuffAI/freebuff",
+          "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+          "language": "TypeScript",
+          "stars": 15095,
+          "forks": 1660,
+          "starsToday": 349,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "anomalyco/models.dev",
+          "url": "https://github.com/anomalyco/models.dev",
+          "description": "An open-source database of AI models.",
+          "language": "TypeScript",
+          "stars": 8083,
+          "forks": 2472,
+          "starsToday": 120,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "jitsi/jitsi-meet",
+          "url": "https://github.com/jitsi/jitsi-meet",
+          "description": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
+          "language": "TypeScript",
+          "stars": 30496,
+          "forks": 8241,
+          "starsToday": 73,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "cline/cline",
+          "url": "https://github.com/cline/cline",
+          "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+          "language": "TypeScript",
+          "stars": 72326,
+          "forks": 8226,
+          "starsToday": 223,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "pascalorg/editor",
+          "url": "https://github.com/pascalorg/editor",
+          "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+          "language": "TypeScript",
+          "stars": 26816,
+          "forks": 3360,
+          "starsToday": 564,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 17,
+          "name": "vercel-labs/zerolang",
+          "url": "https://github.com/vercel-labs/zerolang",
+          "description": "The toolchain for agent-written machine code",
+          "language": "TypeScript",
+          "stars": 6024,
+          "forks": 378,
+          "starsToday": 372,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 18,
+          "name": "ant-design/ant-design",
+          "url": "https://github.com/ant-design/ant-design",
+          "description": "An enterprise-class UI design language and React UI library",
+          "language": "TypeScript",
+          "stars": 100728,
+          "forks": 54607,
+          "starsToday": 143,
+          "starsLabel": "this week"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "list": "repos",
+  "language": "all",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-24T06:17:43.292Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 11825,
+          "forks": 730,
+          "starsToday": 9219,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "description": "OpenAI Plugins",
+          "language": "JavaScript",
+          "stars": 12982,
+          "forks": 1508,
+          "starsToday": 3459,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "language": "HTML",
+          "stars": 75512,
+          "forks": 7304,
+          "starsToday": 4733,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "language": "C++",
+          "stars": 12603,
+          "forks": 1322,
+          "starsToday": 1847,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "language": "Rust",
+          "stars": 13853,
+          "forks": 1035,
+          "starsToday": 3416,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "description": "Skills for the Gemini API, SDK and model/agent interactions",
+          "language": "Python",
+          "stars": 7933,
+          "forks": 781,
+          "starsToday": 2498,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 23274,
+          "forks": 3952,
+          "starsToday": 5794,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "Ray-lea/Argus",
+          "url": "https://github.com/Ray-lea/Argus",
+          "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+          "language": "Rust",
+          "stars": 35049,
+          "forks": 1144,
+          "starsToday": 11651,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "language": "Python",
+          "stars": 8932,
+          "forks": 874,
+          "starsToday": 2748,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "language": "Python",
+          "stars": 66679,
+          "forks": 11703,
+          "starsToday": 1937,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "language": "Python",
+          "stars": 43215,
+          "forks": 6807,
+          "starsToday": 2785,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "language": "Python",
+          "stars": 54754,
+          "forks": 7824,
+          "starsToday": 2983,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "0x4m4/hexstrike-ai",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+          "language": "Python",
+          "stars": 16595,
+          "forks": 3379,
+          "starsToday": 2008,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars": 356411,
+          "forks": 30180,
+          "starsToday": 7195,
+          "starsLabel": "this week"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "list": "developers",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-24T06:17:43.292Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 2,
+          "username": "DouweM",
+          "name": "Douwe Maan",
+          "url": "https://github.com/DouweM",
+          "featuredRepo": {
+            "name": "DouweM/ai-harness-course",
+            "url": "https://github.com/DouweM/ai-harness-course",
+            "description": "Harness engineering with Pydantic AI: an interactive course"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "DenisSergeevitch",
+          "name": "Denis Shiryaev",
+          "url": "https://github.com/DenisSergeevitch",
+          "featuredRepo": {
+            "name": "DenisSergeevitch/ex-ussr-kinship-research",
+            "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+            "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records acro…"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "amir20",
+          "name": "Amir Raminfar",
+          "url": "https://github.com/amir20",
+          "featuredRepo": {
+            "name": "amir20/dozzle",
+            "url": "https://github.com/amir20/dozzle",
+            "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
+          }
+        },
+        {
+          "rank": 5,
+          "username": "kalil0321",
+          "name": "kalil0321",
+          "url": "https://github.com/kalil0321",
+          "featuredRepo": {
+            "name": "kalil0321/reverse-api-engineer",
+            "url": "https://github.com/kalil0321/reverse-api-engineer",
+            "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+          }
+        },
+        {
+          "rank": 6,
+          "username": "jamiepine",
+          "name": "Jamie Pine",
+          "url": "https://github.com/jamiepine",
+          "featuredRepo": {
+            "name": "jamiepine/voicebox",
+            "url": "https://github.com/jamiepine/voicebox",
+            "description": "The open-source AI voice studio. Clone, dictate, create."
+          }
+        },
+        {
+          "rank": 7,
+          "username": "mantrakp04",
+          "name": "Mantra",
+          "url": "https://github.com/mantrakp04",
+          "featuredRepo": {
+            "name": "mantrakp04/kin",
+            "url": "https://github.com/mantrakp04/kin",
+            "description": "Kin: the Contacts app, rebuilt. Stop being a shitty friend."
+          }
+        },
+        {
+          "rank": 8,
+          "username": "jamesward",
+          "name": "James Ward",
+          "url": "https://github.com/jamesward",
+          "featuredRepo": {
+            "name": "jamesward/kyo-gpui",
+            "url": "https://github.com/jamesward/kyo-gpui",
+            "description": null
+          }
+        },
+        {
+          "rank": 9,
+          "username": "andreknieriem",
+          "name": "Andre Rinas",
+          "url": "https://github.com/andreknieriem",
+          "featuredRepo": {
+            "name": "andreknieriem/open-headunit",
+            "url": "https://github.com/andreknieriem/open-headunit",
+            "description": "Headunit App for displaying Android Auto and Apple CarPlay"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "benbrandt",
+          "name": "Ben Brandt",
+          "url": "https://github.com/benbrandt",
+          "featuredRepo": {
+            "name": "benbrandt/text-splitter",
+            "url": "https://github.com/benbrandt/text-splitter",
+            "description": "Split text into semantic chunks, up to a desired chunk size. Supports calculating length by characters and tokens, and is callable from R…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "davdxpx",
+          "name": "𝕏0L0™",
+          "url": "https://github.com/davdxpx",
+          "featuredRepo": {
+            "name": "davdxpx/peanuts-native",
+            "url": "https://github.com/davdxpx/peanuts-native",
+            "description": null
+          }
+        },
+        {
+          "rank": 12,
+          "username": "maxjivi05",
+          "name": "MaxsTechReview",
+          "url": "https://github.com/maxjivi05",
+          "featuredRepo": {
+            "name": "maxjivi05/PS5-Tools",
+            "url": "https://github.com/maxjivi05/PS5-Tools",
+            "description": "Save backup, payload manager, file manager and remote access for jailbroken PS5 consoles, with an Android companion app"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "andrewnakas",
+          "name": "Andrew Nakas",
+          "url": "https://github.com/andrewnakas",
+          "featuredRepo": {
+            "name": "andrewnakas/gtav-recomp",
+            "url": "https://github.com/andrewnakas/gtav-recomp",
+            "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "1a1a11a",
+          "name": "Juncheng Yang",
+          "url": "https://github.com/1a1a11a",
+          "featuredRepo": null
+        },
+        {
+          "rank": 15,
+          "username": "backnotprop",
+          "name": "Michael Ramos",
+          "url": "https://github.com/backnotprop",
+          "featuredRepo": {
+            "name": "backnotprop/pstack",
+            "url": "https://github.com/backnotprop/pstack",
+            "description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "tontinton",
+          "name": "Tony Solomonik",
+          "url": "https://github.com/tontinton",
+          "featuredRepo": {
+            "name": "tontinton/maki",
+            "url": "https://github.com/tontinton/maki",
+            "description": "An efficient AI coding agent extendable by neovim-like Lua plugins"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "lollipopkit",
+          "name": "lollipopkit🏳️‍⚧️",
+          "url": "https://github.com/lollipopkit",
+          "featuredRepo": {
+            "name": "lollipopkit/ServerBox",
+            "url": "https://github.com/lollipopkit/ServerBox",
+            "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self…"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "vastsa",
+          "name": "Lan",
+          "url": "https://github.com/vastsa",
+          "featuredRepo": {
+            "name": "vastsa/PI-Desktop",
+            "url": "https://github.com/vastsa/PI-Desktop",
+            "description": "Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "igawa6",
+          "name": "igawa6",
+          "url": "https://github.com/igawa6",
+          "featuredRepo": {
+            "name": "igawa6/peanuts-native",
+            "url": "https://github.com/igawa6/peanuts-native",
+            "description": null
+          }
+        },
+        {
+          "rank": 20,
+          "username": "nicklockwood",
+          "name": "Nick Lockwood",
+          "url": "https://github.com/nicklockwood",
+          "featuredRepo": {
+            "name": "nicklockwood/SwiftFormat",
+            "url": "https://github.com/nicklockwood/SwiftFormat",
+            "description": "A command-line tool and Xcode Extension for formatting Swift code"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "raullenchai",
+          "name": "Raullen Chai",
+          "url": "https://github.com/raullenchai",
+          "featuredRepo": {
+            "name": "raullenchai/Rapid-MLX",
+            "url": "https://github.com/raullenchai/Rapid-MLX",
+            "description": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused o…"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "BaaRai",
+          "name": "BaaRai",
+          "url": "https://github.com/BaaRai",
+          "featuredRepo": {
+            "name": "BaaRai/ARTEX",
+            "url": "https://github.com/BaaRai/ARTEX",
+            "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-…"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "gkjohnson",
+          "name": "Garrett Johnson",
+          "url": "https://github.com/gkjohnson",
+          "featuredRepo": {
+            "name": "gkjohnson/three-gpu-pathtracer",
+            "url": "https://github.com/gkjohnson/three-gpu-pathtracer",
+            "description": "Path tracing renderer and utilities for three.js built on top of three-mesh-bvh."
+          }
+        },
+        {
+          "rank": 24,
+          "username": "ShuaixinHuang",
+          "name": "ShuaixinHuang",
+          "url": "https://github.com/ShuaixinHuang",
+          "featuredRepo": {
+            "name": "ShuaixinHuang/sculta-rattle",
+            "url": "https://github.com/ShuaixinHuang/sculta-rattle",
+            "description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check m…"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "rorygraves",
+          "name": "Rory Graves",
+          "url": "https://github.com/rorygraves",
+          "featuredRepo": null
+        }
+      ]
+    }
+  ],
+  "best": [
+    {
+      "kind": "developer",
+      "key": "elie222",
+      "url": "https://github.com/elie222",
+      "bestRank": 1,
+      "scrapedAt": "2026-12-24T06:17:43.292Z",
+      "starsToday": null,
+      "featuredRepo": "elie222/rakazo"
+    }
+  ]
+}

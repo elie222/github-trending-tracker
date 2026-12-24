@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "list": "repos",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-24T06:17:43.292Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "solidjs/solid",
+          "url": "https://github.com/solidjs/solid",
+          "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+          "language": "TypeScript",
+          "stars": 37236,
+          "forks": 1265,
+          "starsToday": 1,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "n8n-io/n8n",
+          "url": "https://github.com/n8n-io/n8n",
+          "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+          "language": "TypeScript",
+          "stars": 215240,
+          "forks": 61972,
+          "starsToday": 139,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+          "language": "TypeScript",
+          "stars": 129077,
+          "forks": 16776,
+          "starsToday": 526,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "appwrite/appwrite",
+          "url": "https://github.com/appwrite/appwrite",
+          "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+          "language": "TypeScript",
+          "stars": 59288,
+          "forks": 5942,
+          "starsToday": 34,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "storybookjs/storybook",
+          "url": "https://github.com/storybookjs/storybook",
+          "description": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation",
+          "language": "TypeScript",
+          "stars": 92082,
+          "forks": 10575,
+          "starsToday": 14,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "outline/outline",
+          "url": "https://github.com/outline/outline",
+          "description": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
+          "language": "TypeScript",
+          "stars": 41672,
+          "forks": 3741,
+          "starsToday": 15,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "jitsi/jitsi-meet",
+          "url": "https://github.com/jitsi/jitsi-meet",
+          "description": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
+          "language": "TypeScript",
+          "stars": 30496,
+          "forks": 8241,
+          "starsToday": 13,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "nrwl/nx",
+          "url": "https://github.com/nrwl/nx",
+          "description": "The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship in half the time.",
+          "language": "TypeScript",
+          "stars": 29532,
+          "forks": 2922,
+          "starsToday": 0,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "nocodb/nocodb",
+          "url": "https://github.com/nocodb/nocodb",
+          "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative",
+          "language": "TypeScript",
+          "stars": 65814,
+          "forks": 5181,
+          "starsToday": 8,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "directus/directus",
+          "url": "https://github.com/directus/directus",
+          "description": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
+          "language": "TypeScript",
+          "stars": 39375,
+          "forks": 5016,
+          "starsToday": 138,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "RocketChat/Rocket.Chat",
+          "url": "https://github.com/RocketChat/Rocket.Chat",
+          "description": "Open-source, secure collaboration for defense and government.",
+          "language": "TypeScript",
+          "stars": 46770,
+          "forks": 14359,
+          "starsToday": 16,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "nuxt/nuxt",
+          "url": "https://github.com/nuxt/nuxt",
+          "description": "The full-stack Vue framework.",
+          "language": "TypeScript",
+          "stars": 61174,
+          "forks": 5876,
+          "starsToday": 4,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "vercel-labs/zerolang",
+          "url": "https://github.com/vercel-labs/zerolang",
+          "description": "The toolchain for agent-written machine code",
+          "language": "TypeScript",
+          "stars": 6024,
+          "forks": 378,
+          "starsToday": 16,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 14,
+          "name": "onlook-dev/onlook",
+          "url": "https://github.com/onlook-dev/onlook",
+          "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
+          "language": "TypeScript",
+          "stars": 28588,
+          "forks": 2259,
+          "starsToday": 85,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 15,
+          "name": "honojs/hono",
+          "url": "https://github.com/honojs/hono",
+          "description": "Web framework built on Web Standards",
+          "language": "TypeScript",
+          "stars": 33602,
+          "forks": 1655,
+          "starsToday": 26,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 16,
+          "name": "vercel-labs/skills",
+          "url": "https://github.com/vercel-labs/skills",
+          "description": "The open agent skills tool - npx skills",
+          "language": "TypeScript",
+          "stars": 44875,
+          "forks": 4067,
+          "starsToday": 141,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 17,
+          "name": "motiondivision/motion",
+          "url": "https://github.com/motiondivision/motion",
+          "description": "A modern animation library for React and JavaScript",
+          "language": "TypeScript",
+          "stars": 37309,
+          "forks": 1808,
+          "starsToday": 86,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 18,
+          "name": "anthropics/claude-code",
+          "url": "https://github.com/anthropics/claude-code",
+          "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+          "language": "TypeScript",
+          "stars": 160272,
+          "forks": 24844,
+          "starsToday": 138,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 19,
+          "name": "tailwindlabs/tailwindcss",
+          "url": "https://github.com/tailwindlabs/tailwindcss",
+          "description": "A utility-first CSS framework for rapid UI development.",
+          "language": "TypeScript",
+          "stars": 99170,
+          "forks": 5751,
+          "starsToday": 30,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 20,
+          "name": "supabase/supabase",
+          "url": "https://github.com/supabase/supabase",
+          "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+          "language": "TypeScript",
+          "stars": 116270,
+          "forks": 14785,
+          "starsToday": 50,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 21,
+          "name": "jestjs/jest",
+          "url": "https://github.com/jestjs/jest",
+          "description": "Delightful JavaScript Testing.",
+          "language": "TypeScript",
+          "stars": 45474,
+          "forks": 6726,
+          "starsToday": 2,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
