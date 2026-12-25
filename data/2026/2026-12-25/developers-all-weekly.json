@@ -280,6 +280,289 @@
           }
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-25T18:46:43.893Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "DouweM",
+          "name": "Douwe Maan",
+          "url": "https://github.com/DouweM",
+          "featuredRepo": {
+            "name": "DouweM/ai-harness-course",
+            "url": "https://github.com/DouweM/ai-harness-course",
+            "description": "Harness engineering with Pydantic AI: an interactive course"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "kalil0321",
+          "name": "kalil0321",
+          "url": "https://github.com/kalil0321",
+          "featuredRepo": {
+            "name": "kalil0321/reverse-api-engineer",
+            "url": "https://github.com/kalil0321/reverse-api-engineer",
+            "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+          }
+        },
+        {
+          "rank": 3,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 4,
+          "username": "artokun",
+          "name": "Arthur R Longbottom",
+          "url": "https://github.com/artokun",
+          "featuredRepo": {
+            "name": "artokun/comfyui-mcp",
+            "url": "https://github.com/artokun/comfyui-mcp",
+            "description": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs w…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "eduwxyz",
+          "name": "Eduardo Machado",
+          "url": "https://github.com/eduwxyz",
+          "featuredRepo": {
+            "name": "eduwxyz/tucano",
+            "url": "https://github.com/eduwxyz/tucano",
+            "description": "Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "mxsm",
+          "name": "mxsm",
+          "url": "https://github.com/mxsm",
+          "featuredRepo": {
+            "name": "mxsm/rocketmq-rust",
+            "url": "https://github.com/mxsm/rocketmq-rust",
+            "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "amir20",
+          "name": "Amir Raminfar",
+          "url": "https://github.com/amir20",
+          "featuredRepo": {
+            "name": "amir20/dozzle",
+            "url": "https://github.com/amir20/dozzle",
+            "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
+          }
+        },
+        {
+          "rank": 8,
+          "username": "ccch1mneyyy",
+          "name": "Chimney",
+          "url": "https://github.com/ccch1mneyyy",
+          "featuredRepo": {
+            "name": "ccch1mneyyy/dsh-Go",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "lollipopkit",
+          "name": "lollipopkit🏳️‍⚧️",
+          "url": "https://github.com/lollipopkit",
+          "featuredRepo": {
+            "name": "lollipopkit/ServerBox",
+            "url": "https://github.com/lollipopkit/ServerBox",
+            "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with se…"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "t8y2",
+          "name": "t8y2",
+          "url": "https://github.com/t8y2",
+          "featuredRepo": {
+            "name": "t8y2/motty",
+            "url": "https://github.com/t8y2/motty",
+            "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a brows…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "eugenioenko",
+          "name": "Eugene Yakhnenko",
+          "url": "https://github.com/eugenioenko",
+          "featuredRepo": {
+            "name": "eugenioenko/ttt",
+            "url": "https://github.com/eugenioenko/ttt",
+            "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. S…"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "evereq",
+          "name": "Ruslan Konviser",
+          "url": "https://github.com/evereq",
+          "featuredRepo": {
+            "name": "evereq/gauzy",
+            "url": "https://github.com/evereq/gauzy",
+            "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "mantrakp04",
+          "name": "Mantra",
+          "url": "https://github.com/mantrakp04",
+          "featuredRepo": {
+            "name": "mantrakp04/kin",
+            "url": "https://github.com/mantrakp04/kin",
+            "description": "Kin: the Contacts app, rebuilt. Stop being a shitty friend."
+          }
+        },
+        {
+          "rank": 14,
+          "username": "zhukunpenglinyutong",
+          "name": "朱昆鹏",
+          "url": "https://github.com/zhukunpenglinyutong",
+          "featuredRepo": {
+            "name": "zhukunpenglinyutong/jetbrains-cc-gui",
+            "url": "https://github.com/zhukunpenglinyutong/jetbrains-cc-gui",
+            "description": "Jetbrains Claude Code and Codex GUI Plugin"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "avenoxai",
+          "name": "Avenox",
+          "url": "https://github.com/avenoxai",
+          "featuredRepo": {
+            "name": "avenoxai/avenoxbeyin",
+            "url": "https://github.com/avenoxai/avenoxbeyin",
+            "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "sattyamjjain",
+          "name": "Sattyam Jain",
+          "url": "https://github.com/sattyamjjain",
+          "featuredRepo": {
+            "name": "sattyamjjain/agent-airlock",
+            "url": "https://github.com/sattyamjjain/agent-airlock",
+            "description": "Checks every AI agent tool call before it runs: strict argument validation, policy, and path, URL and shell checks, with a fix hint the m…"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "walidboulanouar",
+          "name": "Boulanouar Walid",
+          "url": "https://github.com/walidboulanouar",
+          "featuredRepo": {
+            "name": "walidboulanouar/freefall",
+            "url": "https://github.com/walidboulanouar/freefall",
+            "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+          }
+        },
+        {
+          "rank": 18,
+          "username": "wuisabel-gif",
+          "name": "Isabel Wu",
+          "url": "https://github.com/wuisabel-gif",
+          "featuredRepo": {
+            "name": "wuisabel-gif/MemWhale",
+            "url": "https://github.com/wuisabel-gif/MemWhale",
+            "description": "Persistent, local memory for developers and their coding agents. Records commands, output, errors, and the fixes that worked into SQLite …"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "davdxpx",
+          "name": "𝕏0L0™",
+          "url": "https://github.com/davdxpx",
+          "featuredRepo": {
+            "name": "davdxpx/peanuts-native-builder",
+            "url": "https://github.com/davdxpx/peanuts-native-builder",
+            "description": "Standalone Windows & Linux desktop builder for Peanuts Native with bundled packer toolchain, and one-click game profile updates."
+          }
+        },
+        {
+          "rank": 20,
+          "username": "xXJSONDeruloXx",
+          "name": "Kurt Himebauch",
+          "url": "https://github.com/xXJSONDeruloXx",
+          "featuredRepo": {
+            "name": "xXJSONDeruloXx/decky-lsfg-vk",
+            "url": "https://github.com/xXJSONDeruloXx/decky-lsfg-vk",
+            "description": "Decky plugin to streamline installation and usage of lsfg-vk; the Lossless Scaling compatibility layer for linux"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "ccheever",
+          "name": "Charlie Cheever",
+          "url": "https://github.com/ccheever",
+          "featuredRepo": {
+            "name": "ccheever/llp",
+            "url": "https://github.com/ccheever/llp",
+            "description": "Linked Literate Programming"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "wesbos",
+          "name": "Wes Bos",
+          "url": "https://github.com/wesbos",
+          "featuredRepo": {
+            "name": "wesbos/3d-model-anything",
+            "url": "https://github.com/wesbos/3d-model-anything",
+            "description": "Capture iPhone LiDAR and photos, reconstruct editable Three.js rooms, and explore them in a browser."
+          }
+        },
+        {
+          "rank": 23,
+          "username": "DenisSergeevitch",
+          "name": "Denis Shiryaev",
+          "url": "https://github.com/DenisSergeevitch",
+          "featuredRepo": {
+            "name": "DenisSergeevitch/ex-ussr-kinship-research",
+            "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+            "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records acro…"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "Tarquinen",
+          "name": "Dan Smolsky",
+          "url": "https://github.com/Tarquinen",
+          "featuredRepo": {
+            "name": "Tarquinen/opencode-dynamic-context-pruning",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+            "description": "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "andreknieriem",
+          "name": "Andre Rinas",
+          "url": "https://github.com/andreknieriem",
+          "featuredRepo": {
+            "name": "andreknieriem/open-headunit",
+            "url": "https://github.com/andreknieriem/open-headunit",
+            "description": "Headunit App for displaying Android Auto and Apple CarPlay"
+          }
+        }
+      ]
     }
   ],
   "best": [
@@ -287,8 +570,8 @@
       "kind": "developer",
       "key": "elie222",
       "url": "https://github.com/elie222",
-      "bestRank": 16,
-      "scrapedAt": "2026-12-25T06:19:47.318Z",
+      "bestRank": 3,
+      "scrapedAt": "2026-12-25T18:46:43.893Z",
       "starsToday": null,
       "featuredRepo": "elie222/rakazo"
     }

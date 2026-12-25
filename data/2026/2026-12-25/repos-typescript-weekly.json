@@ -244,6 +244,245 @@
           "starsLabel": "this week"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-25T18:46:43.893Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 12784,
+          "forks": 795,
+          "starsToday": 9476,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "description": "High performance self-hosted photo and video management solution.",
+          "language": "TypeScript",
+          "stars": 124050,
+          "forks": 8088,
+          "starsToday": 2210,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "awslabs/aidlc-workflows",
+          "url": "https://github.com/awslabs/aidlc-workflows",
+          "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
+          "language": "TypeScript",
+          "stars": 7397,
+          "forks": 1295,
+          "starsToday": 659,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "anthropics/sandbox-runtime",
+          "url": "https://github.com/anthropics/sandbox-runtime",
+          "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+          "language": "TypeScript",
+          "stars": 8575,
+          "forks": 765,
+          "starsToday": 993,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 213115,
+          "forks": 13857,
+          "starsToday": 19389,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "vitejs/vite",
+          "url": "https://github.com/vitejs/vite",
+          "description": "Next generation frontend tooling. It's fast!",
+          "language": "TypeScript",
+          "stars": 85036,
+          "forks": 9341,
+          "starsToday": 576,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+          "language": "TypeScript",
+          "stars": 129655,
+          "forks": 16851,
+          "starsToday": 1825,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "pascalorg/editor",
+          "url": "https://github.com/pascalorg/editor",
+          "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+          "language": "TypeScript",
+          "stars": 26876,
+          "forks": 3369,
+          "starsToday": 584,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "ant-design/ant-design",
+          "url": "https://github.com/ant-design/ant-design",
+          "description": "An enterprise-class UI design language and React UI library",
+          "language": "TypeScript",
+          "stars": 100764,
+          "forks": 54617,
+          "starsToday": 145,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "pixijs/pixijs",
+          "url": "https://github.com/pixijs/pixijs",
+          "description": "The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.",
+          "language": "TypeScript",
+          "stars": 49324,
+          "forks": 5276,
+          "starsToday": 156,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "CodebuffAI/freebuff",
+          "url": "https://github.com/CodebuffAI/freebuff",
+          "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+          "language": "TypeScript",
+          "stars": 15139,
+          "forks": 1662,
+          "starsToday": 330,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "honojs/hono",
+          "url": "https://github.com/honojs/hono",
+          "description": "Web framework built on Web Standards",
+          "language": "TypeScript",
+          "stars": 33635,
+          "forks": 1662,
+          "starsToday": 207,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "trpc/trpc",
+          "url": "https://github.com/trpc/trpc",
+          "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
+          "language": "TypeScript",
+          "stars": 41102,
+          "forks": 1832,
+          "starsToday": 153,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "jitsi/jitsi-meet",
+          "url": "https://github.com/jitsi/jitsi-meet",
+          "description": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
+          "language": "TypeScript",
+          "stars": 30508,
+          "forks": 8251,
+          "starsToday": 72,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "bookorbit/bookorbit",
+          "url": "https://github.com/bookorbit/bookorbit",
+          "description": "BookOrbit: Your Reading Space",
+          "language": "TypeScript",
+          "stars": 8959,
+          "forks": 683,
+          "starsToday": 685,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "Ikaleio/dubias",
+          "url": "https://github.com/Ikaleio/dubias",
+          "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
+          "language": "TypeScript",
+          "stars": 7583,
+          "forks": 215,
+          "starsToday": 2755,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 17,
+          "name": "nestjs/nest",
+          "url": "https://github.com/nestjs/nest",
+          "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
+          "language": "TypeScript",
+          "stars": 77443,
+          "forks": 8605,
+          "starsToday": 208,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 18,
+          "name": "RocketChat/Rocket.Chat",
+          "url": "https://github.com/RocketChat/Rocket.Chat",
+          "description": "Open-source, secure collaboration for defense and government.",
+          "language": "TypeScript",
+          "stars": 46823,
+          "forks": 14372,
+          "starsToday": 174,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 19,
+          "name": "signalapp/Signal-Desktop",
+          "url": "https://github.com/signalapp/Signal-Desktop",
+          "description": "A private messenger for Windows, macOS, and Linux.",
+          "language": "TypeScript",
+          "stars": 16861,
+          "forks": 3228,
+          "starsToday": 64,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 20,
+          "name": "FxEmbed/FxEmbed",
+          "url": "https://github.com/FxEmbed/FxEmbed",
+          "description": "Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others",
+          "language": "TypeScript",
+          "stars": 6716,
+          "forks": 374,
+          "starsToday": 541,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 21,
+          "name": "nocodb/nocodb",
+          "url": "https://github.com/nocodb/nocodb",
+          "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative",
+          "language": "TypeScript",
+          "stars": 65832,
+          "forks": 5185,
+          "starsToday": 100,
+          "starsLabel": "this week"
+        }
+      ]
     }
   ],
   "best": []
