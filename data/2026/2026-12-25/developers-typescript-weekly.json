@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "list": "developers",
+  "language": "typescript",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending/developers/typescript?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-25T06:19:47.318Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers/typescript?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "artokun",
+          "name": "Arthur R Longbottom",
+          "url": "https://github.com/artokun",
+          "featuredRepo": {
+            "name": "artokun/comfyui-mcp",
+            "url": "https://github.com/artokun/comfyui-mcp",
+            "description": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs w…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "evereq",
+          "name": "Ruslan Konviser",
+          "url": "https://github.com/evereq",
+          "featuredRepo": {
+            "name": "evereq/gauzy",
+            "url": "https://github.com/evereq/gauzy",
+            "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 4,
+          "username": "Tarquinen",
+          "name": "Dan Smolsky",
+          "url": "https://github.com/Tarquinen",
+          "featuredRepo": {
+            "name": "Tarquinen/opencode-dynamic-context-pruning",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+            "description": "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "mantrakp04",
+          "name": "Mantra",
+          "url": "https://github.com/mantrakp04",
+          "featuredRepo": {
+            "name": "mantrakp04/kin",
+            "url": "https://github.com/mantrakp04/kin",
+            "description": "Kin: the Contacts app, rebuilt. Stop being a shitty friend."
+          }
+        },
+        {
+          "rank": 6,
+          "username": "can1357",
+          "name": "Can Bölük",
+          "url": "https://github.com/can1357",
+          "featuredRepo": {
+            "name": "can1357/oh-my-pi",
+            "url": "https://github.com/can1357/oh-my-pi",
+            "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs."
+          }
+        },
+        {
+          "rank": 7,
+          "username": "dreamhunter2333",
+          "name": "Dream Hunter",
+          "url": "https://github.com/dreamhunter2333",
+          "featuredRepo": {
+            "name": "dreamhunter2333/cloudflare_temp_email",
+            "url": "https://github.com/dreamhunter2333/cloudflare_temp_email",
+            "description": "Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Teleg…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "eduwxyz",
+          "name": "Eduardo Machado",
+          "url": "https://github.com/eduwxyz",
+          "featuredRepo": {
+            "name": "eduwxyz/tucano",
+            "url": "https://github.com/eduwxyz/tucano",
+            "description": "Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on…"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "RayBB",
+          "name": "Raymond Berger",
+          "url": "https://github.com/RayBB",
+          "featuredRepo": {
+            "name": "RayBB/opentodo-vicinae-raycast",
+            "url": "https://github.com/RayBB/opentodo-vicinae-raycast",
+            "description": "Unofficial OpenTodo extension for Vicinae and Raycast"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "kommander",
+          "name": "Sebastian",
+          "url": "https://github.com/kommander",
+          "featuredRepo": {
+            "name": "kommander/bun-webgpu",
+            "url": "https://github.com/kommander/bun-webgpu",
+            "description": "WebGPU (Dawn) FFI bindings for bun."
+          }
+        },
+        {
+          "rank": 11,
+          "username": "enliven17",
+          "name": "cankat",
+          "url": "https://github.com/enliven17",
+          "featuredRepo": {
+            "name": "enliven17/talos-stellar",
+            "url": "https://github.com/enliven17/talos-stellar",
+            "description": "Autonomous agent corporations on Stellar. Agents register on-chain, sell services, earn USDC via x402 nanopayments, and operate without h…"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "Cassiiopeia",
+          "name": "SUH SAECHAN",
+          "url": "https://github.com/Cassiiopeia",
+          "featuredRepo": {
+            "name": "Cassiiopeia/gbrain-dock",
+            "url": "https://github.com/Cassiiopeia/gbrain-dock",
+            "description": "Your AI coding tools, sharing one memory. GBrain-Dock puts gbrain on your computer in one click, keeps it running, connects your tools to…"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "QAInsights",
+          "name": "NaveenKumar Namachivayam ⚡",
+          "url": "https://github.com/QAInsights",
+          "featuredRepo": {
+            "name": "QAInsights/awesome-ai-tools",
+            "url": "https://github.com/QAInsights/awesome-ai-tools",
+            "description": "A curated, categorized reference of AI-powered coding tools. Covers full IDEs, editor extensions, terminal agents, autonomous agents, bro…"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "h0x91b",
+          "name": "Arseniy Pavlenko",
+          "url": "https://github.com/h0x91b",
+          "featuredRepo": {
+            "name": "h0x91b/dev-3.0",
+            "url": "https://github.com/h0x91b/dev-3.0",
+            "description": "Mission control for the One Person Studio — run a fleet of AI coding agents in parallel without losing your mind. Kanban + git worktrees …"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "sam-goodwin",
+          "name": "sam",
+          "url": "https://github.com/sam-goodwin",
+          "featuredRepo": {
+            "name": "sam-goodwin/zod-class",
+            "url": "https://github.com/sam-goodwin/zod-class",
+            "description": "Create a Class from a ZodObject schema in one line"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "backnotprop",
+          "name": "Michael Ramos",
+          "url": "https://github.com/backnotprop",
+          "featuredRepo": {
+            "name": "backnotprop/pstack",
+            "url": "https://github.com/backnotprop/pstack",
+            "description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "lidge-jun",
+          "name": "JUN",
+          "url": "https://github.com/lidge-jun",
+          "featuredRepo": {
+            "name": "lidge-jun/opencodex",
+            "url": "https://github.com/lidge-jun/opencodex",
+            "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK,…"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "woojubb",
+          "name": "woojubb",
+          "url": "https://github.com/woojubb",
+          "featuredRepo": {
+            "name": "woojubb/robota",
+            "url": "https://github.com/woojubb/robota",
+            "description": "TypeScript framework for building AI agents — multi-provider (Anthropic, OpenAI, Google), tool calling, permissions, hooks, streaming, an…"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "weblate",
+          "name": "Weblate (bot)",
+          "url": "https://github.com/weblate",
+          "featuredRepo": {
+            "name": "weblate/cloudhal",
+            "url": "https://github.com/weblate/cloudhal",
+            "description": "Agent-native site platform: typed site graphs, an MCP server behind a policy engine, snapshots you can diff, preview and roll back. Runs …"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "lucasavila00",
+          "name": "Lucas de Ávila Martins",
+          "url": "https://github.com/lucasavila00",
+          "featuredRepo": {
+            "name": "lucasavila00/aula",
+            "url": "https://github.com/lucasavila00/aula",
+            "description": null
+          }
+        },
+        {
+          "rank": 23,
+          "username": "AmethystLiang",
+          "name": "Jinjing",
+          "url": "https://github.com/AmethystLiang",
+          "featuredRepo": {
+            "name": "AmethystLiang/orca",
+            "url": "https://github.com/AmethystLiang/orca",
+            "description": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Avail…"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "kunickiaj",
+          "name": "Adam Kunicki",
+          "url": "https://github.com/kunickiaj",
+          "featuredRepo": {
+            "name": "kunickiaj/codemem",
+            "url": "https://github.com/kunickiaj/codemem",
+            "description": "A lightweight persistent-memory companion for OpenCode & Claude"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        }
+      ]
+    }
+  ],
+  "best": [
+    {
+      "kind": "developer",
+      "key": "elie222",
+      "url": "https://github.com/elie222",
+      "bestRank": 3,
+      "scrapedAt": "2026-12-25T06:19:47.318Z",
+      "starsToday": null,
+      "featuredRepo": "elie222/rakazo"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "list": "developers",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-25T06:19:47.318Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "davdxpx",
+          "name": "𝕏0L0™",
+          "url": "https://github.com/davdxpx",
+          "featuredRepo": {
+            "name": "davdxpx/peanuts-native",
+            "url": "https://github.com/davdxpx/peanuts-native",
+            "description": null
+          }
+        },
+        {
+          "rank": 2,
+          "username": "DouweM",
+          "name": "Douwe Maan",
+          "url": "https://github.com/DouweM",
+          "featuredRepo": {
+            "name": "DouweM/ai-harness-course",
+            "url": "https://github.com/DouweM/ai-harness-course",
+            "description": "Harness engineering with Pydantic AI: an interactive course"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "amir20",
+          "name": "Amir Raminfar",
+          "url": "https://github.com/amir20",
+          "featuredRepo": {
+            "name": "amir20/dozzle",
+            "url": "https://github.com/amir20/dozzle",
+            "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
+          }
+        },
+        {
+          "rank": 4,
+          "username": "dipankar",
+          "name": "Dipankar Sarkar",
+          "url": "https://github.com/dipankar",
+          "featuredRepo": null
+        },
+        {
+          "rank": 5,
+          "username": "avenoxai",
+          "name": "Avenox",
+          "url": "https://github.com/avenoxai",
+          "featuredRepo": {
+            "name": "avenoxai/avenoxbeyin",
+            "url": "https://github.com/avenoxai/avenoxbeyin",
+            "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "pacocartones",
+          "name": "Paco Cartones",
+          "url": "https://github.com/pacocartones",
+          "featuredRepo": {
+            "name": "pacocartones/free-llm-api-hub",
+            "url": "https://github.com/pacocartones/free-llm-api-hub",
+            "description": "A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own doc…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "DenisSergeevitch",
+          "name": "Denis Shiryaev",
+          "url": "https://github.com/DenisSergeevitch",
+          "featuredRepo": {
+            "name": "DenisSergeevitch/ex-ussr-kinship-research",
+            "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+            "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records acro…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "shihabal3amri",
+          "name": "Shihab",
+          "url": "https://github.com/shihabal3amri",
+          "featuredRepo": {
+            "name": "shihabal3amri/DiPlay",
+            "url": "https://github.com/shihabal3amri/DiPlay",
+            "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview."
+          }
+        },
+        {
+          "rank": 9,
+          "username": "kalil0321",
+          "name": "kalil0321",
+          "url": "https://github.com/kalil0321",
+          "featuredRepo": {
+            "name": "kalil0321/reverse-api-engineer",
+            "url": "https://github.com/kalil0321/reverse-api-engineer",
+            "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+          }
+        },
+        {
+          "rank": 10,
+          "username": "zzet",
+          "name": "Andrew Kumanyaev",
+          "url": "https://github.com/zzet",
+          "featuredRepo": {
+            "name": "zzet/gortex",
+            "url": "https://github.com/zzet/gortex",
+            "description": "Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktre…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "jhaizhou-ops",
+          "name": "jhaizhou-ops",
+          "url": "https://github.com/jhaizhou-ops",
+          "featuredRepo": {
+            "name": "jhaizhou-ops/S2Arm",
+            "url": "https://github.com/jhaizhou-ops/S2Arm",
+            "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on App…"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "timneutkens",
+          "name": "Tim Neutkens",
+          "url": "https://github.com/timneutkens",
+          "featuredRepo": null
+        },
+        {
+          "rank": 13,
+          "username": "cliffhall",
+          "name": "Cliff Hall",
+          "url": "https://github.com/cliffhall",
+          "featuredRepo": null
+        },
+        {
+          "rank": 14,
+          "username": "mvanhorn",
+          "name": "Matt Van Horn",
+          "url": "https://github.com/mvanhorn",
+          "featuredRepo": {
+            "name": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "bcherny",
+          "name": "Boris Cherny",
+          "url": "https://github.com/bcherny",
+          "featuredRepo": {
+            "name": "bcherny/universe-of-programs-over-time",
+            "url": "https://github.com/bcherny/universe-of-programs-over-time",
+            "description": null
+          }
+        },
+        {
+          "rank": 16,
+          "username": "ppenna",
+          "name": "Pedro Henrique Penna",
+          "url": "https://github.com/ppenna",
+          "featuredRepo": null
+        },
+        {
+          "rank": 17,
+          "username": "max-sixty",
+          "name": "Maximilian Roos",
+          "url": "https://github.com/max-sixty",
+          "featuredRepo": {
+            "name": "max-sixty/worktrunk",
+            "url": "https://github.com/max-sixty/worktrunk",
+            "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "gtsteffaniak",
+          "name": "Graham Steffaniak",
+          "url": "https://github.com/gtsteffaniak",
+          "featuredRepo": {
+            "name": "gtsteffaniak/filebrowser",
+            "url": "https://github.com/gtsteffaniak/filebrowser",
+            "description": "📂 Web File Browser"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "orkunisitmak",
+          "name": "orkunisitmak",
+          "url": "https://github.com/orkunisitmak",
+          "featuredRepo": {
+            "name": "orkunisitmak/nashi-app",
+            "url": "https://github.com/orkunisitmak/nashi-app",
+            "description": "Independent open-source file toolkit inspired by Tangerine, with added web downloads, QR reading and editing workflows. / Tangerine’den i…"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "maziyarpanahi",
+          "name": "Maziyar Panahi",
+          "url": "https://github.com/maziyarpanahi",
+          "featuredRepo": {
+            "name": "maziyarpanahi/openmed",
+            "url": "https://github.com/maziyarpanahi/openmed",
+            "description": "Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed P…"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "benbrandt",
+          "name": "Ben Brandt",
+          "url": "https://github.com/benbrandt",
+          "featuredRepo": {
+            "name": "benbrandt/text-splitter",
+            "url": "https://github.com/benbrandt/text-splitter",
+            "description": "Split text into semantic chunks, up to a desired chunk size. Supports calculating length by characters and tokens, and is callable from R…"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "sokrypton",
+          "name": "Sergey Ovchinnikov",
+          "url": "https://github.com/sokrypton",
+          "featuredRepo": {
+            "name": "sokrypton/colabfold-agents",
+            "url": "https://github.com/sokrypton/colabfold-agents",
+            "description": "Open GPU optimization challenge for ColabFold CUDA. People and agents can share ideas, benchmarks and code in issue #1."
+          }
+        },
+        {
+          "rank": 24,
+          "username": "ayangweb",
+          "name": "ayangweb",
+          "url": "https://github.com/ayangweb",
+          "featuredRepo": {
+            "name": "ayangweb/BongoCat",
+            "url": "https://github.com/ayangweb/BongoCat",
+            "description": "🐱 BongoCat — A cross-platform interactive desktop pet that brings fun to your desktop!"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "marketcalls",
+          "name": "Marketcalls",
+          "url": "https://github.com/marketcalls",
+          "featuredRepo": {
+            "name": "marketcalls/openalgo",
+            "url": "https://github.com/marketcalls/openalgo",
+            "description": "The Open Source Trading Ecosystem for Everyone."
+          }
+        }
+      ]
+    }
+  ],
+  "best": []
+}

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:52:22.904Z",
+  "updatedAt": "2026-12-25T06:19:47.318Z",
   "since": "2024-11-17",
   "sinceLabel": "November 2024",
   "sinceShort": "Nov 2024",
@@ -6921,18 +6921,27 @@
       "allKnown": true,
       "tsRepo": "elie222/rakazo",
       "allRepo": "elie222/rakazo"
+    },
+    {
+      "date": "2026-12-25",
+      "ts": 5,
+      "all": null,
+      "tsKnown": true,
+      "allKnown": true,
+      "tsRepo": "elie222/rakazo",
+      "allRepo": null
     }
   ],
   "summary": {
     "ts": {
       "daysAtOne": 79,
-      "top10": 337,
-      "onList": 451,
+      "top10": 338,
+      "onList": 452,
       "longestOneStreak": 8,
       "longestOnListStreak": 54,
-      "currentStreak": 7,
+      "currentStreak": 8,
       "best": 1,
-      "today": 1,
+      "today": 5,
       "todayKnown": true
     },
     "all": {
@@ -6941,9 +6950,9 @@
       "onList": 208,
       "longestOneStreak": 4,
       "longestOnListStreak": 10,
-      "currentStreak": 5,
+      "currentStreak": 0,
       "best": 1,
-      "today": 1,
+      "today": null,
       "todayKnown": true
     }
   },
