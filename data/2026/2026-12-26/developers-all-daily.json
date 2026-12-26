@@ -280,6 +280,285 @@
           }
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-26T13:21:12.573Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "MervinPraison",
+          "name": "Mervin Praison",
+          "url": "https://github.com/MervinPraison",
+          "featuredRepo": {
+            "name": "MervinPraison/PraisonAI",
+            "url": "https://github.com/MervinPraison/PraisonAI",
+            "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or full…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "DenisSergeevitch",
+          "name": "Denis Shiryaev",
+          "url": "https://github.com/DenisSergeevitch",
+          "featuredRepo": {
+            "name": "DenisSergeevitch/ex-ussr-kinship-research",
+            "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+            "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records acro…"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "kalil0321",
+          "name": "kalil0321",
+          "url": "https://github.com/kalil0321",
+          "featuredRepo": {
+            "name": "kalil0321/reverse-api-engineer",
+            "url": "https://github.com/kalil0321/reverse-api-engineer",
+            "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+          }
+        },
+        {
+          "rank": 4,
+          "username": "zzet",
+          "name": "Andrew Kumanyaev",
+          "url": "https://github.com/zzet",
+          "featuredRepo": {
+            "name": "zzet/gortex",
+            "url": "https://github.com/zzet/gortex",
+            "description": "Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktre…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "chenhg5",
+          "name": "cg33",
+          "url": "https://github.com/chenhg5",
+          "featuredRepo": {
+            "name": "chenhg5/linker",
+            "url": "https://github.com/chenhg5/linker",
+            "description": "An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app and per-site routing, a JSON CLI, local API, MCP suppo…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "777genius",
+          "name": "iliya",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "amir20",
+          "name": "Amir Raminfar",
+          "url": "https://github.com/amir20",
+          "featuredRepo": {
+            "name": "amir20/dozzle",
+            "url": "https://github.com/amir20/dozzle",
+            "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
+          }
+        },
+        {
+          "rank": 8,
+          "username": "cyriltovena",
+          "name": "Cyril Tovena",
+          "url": "https://github.com/cyriltovena",
+          "featuredRepo": {
+            "name": "cyriltovena/leech",
+            "url": "https://github.com/cyriltovena/leech",
+            "description": "A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches."
+          }
+        },
+        {
+          "rank": 9,
+          "username": "morluto",
+          "name": "morluto",
+          "url": "https://github.com/morluto",
+          "featuredRepo": {
+            "name": "morluto/rea",
+            "url": "https://github.com/morluto/rea",
+            "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "max-sixty",
+          "name": "Maximilian Roos",
+          "url": "https://github.com/max-sixty",
+          "featuredRepo": {
+            "name": "max-sixty/worktrunk",
+            "url": "https://github.com/max-sixty/worktrunk",
+            "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "perminder-klair",
+          "name": "Parminder Klair",
+          "url": "https://github.com/perminder-klair",
+          "featuredRepo": {
+            "name": "perminder-klair/subwave",
+            "url": "https://github.com/perminder-klair/subwave",
+            "description": "Personal internet radio: Agentic AI DJ"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "vshulcz",
+          "name": "Vlad Shulcz",
+          "url": "https://github.com/vshulcz",
+          "featuredRepo": {
+            "name": "vshulcz/deja-vu",
+            "url": "https://github.com/vshulcz/deja-vu",
+            "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, …"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "kixelated",
+          "name": "Luke Curley",
+          "url": "https://github.com/kixelated",
+          "featuredRepo": {
+            "name": "kixelated/mp4-atom",
+            "url": "https://github.com/kixelated/mp4-atom",
+            "description": "A Rust MP4/ISOBMFF encoder and decoder"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "avenoxai",
+          "name": "Avenox",
+          "url": "https://github.com/avenoxai",
+          "featuredRepo": {
+            "name": "avenoxai/avenoxbeyin",
+            "url": "https://github.com/avenoxai/avenoxbeyin",
+            "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "alandtse",
+          "name": "Alan Tse",
+          "url": "https://github.com/alandtse",
+          "featuredRepo": {
+            "name": "alandtse/alexa_media_player",
+            "url": "https://github.com/alandtse/alexa_media_player",
+            "description": "This is a custom component to allow control of Amazon Alexa devices in Home Assistant using the unofficial Alexa API."
+          }
+        },
+        {
+          "rank": 16,
+          "username": "igawa6",
+          "name": "igawa6",
+          "url": "https://github.com/igawa6",
+          "featuredRepo": {
+            "name": "igawa6/peanuts-native",
+            "url": "https://github.com/igawa6/peanuts-native",
+            "description": null
+          }
+        },
+        {
+          "rank": 17,
+          "username": "pacocartones",
+          "name": "Paco Cartones",
+          "url": "https://github.com/pacocartones",
+          "featuredRepo": {
+            "name": "pacocartones/free-llm-api-hub",
+            "url": "https://github.com/pacocartones/free-llm-api-hub",
+            "description": "A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own doc…"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "sokrypton",
+          "name": "Sergey Ovchinnikov",
+          "url": "https://github.com/sokrypton",
+          "featuredRepo": {
+            "name": "sokrypton/colabfold-agents",
+            "url": "https://github.com/sokrypton/colabfold-agents",
+            "description": "Open GPU optimization challenge for ColabFold CUDA. People and agents can share ideas, benchmarks and code in issue #1."
+          }
+        },
+        {
+          "rank": 19,
+          "username": "OnlyTerp",
+          "name": "TerpBot",
+          "url": "https://github.com/OnlyTerp",
+          "featuredRepo": {
+            "name": "OnlyTerp/TerpPilot",
+            "url": "https://github.com/OnlyTerp/TerpPilot",
+            "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you."
+          }
+        },
+        {
+          "rank": 20,
+          "username": "ccch1mneyyy",
+          "name": "Chimney",
+          "url": "https://github.com/ccch1mneyyy",
+          "featuredRepo": {
+            "name": "ccch1mneyyy/dsh-Go",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "shihabal3amri",
+          "name": "Shihab",
+          "url": "https://github.com/shihabal3amri",
+          "featuredRepo": {
+            "name": "shihabal3amri/DiPlay",
+            "url": "https://github.com/shihabal3amri/DiPlay",
+            "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview."
+          }
+        },
+        {
+          "rank": 22,
+          "username": "mxsm",
+          "name": "mxsm",
+          "url": "https://github.com/mxsm",
+          "featuredRepo": {
+            "name": "mxsm/rocketmq-rust",
+            "url": "https://github.com/mxsm/rocketmq-rust",
+            "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI…"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "klarkxy",
+          "name": "Klarkxy",
+          "url": "https://github.com/klarkxy",
+          "featuredRepo": {
+            "name": "klarkxy/gemini-pstack",
+            "url": "https://github.com/klarkxy/gemini-pstack",
+            "description": "Gemini App adaptation of Poteto's pstack: rigorous engineering playbooks, 24 principles, and cloud-sandbox verification"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "richiemcilroy",
+          "name": "Richie McIlroy",
+          "url": "https://github.com/richiemcilroy",
+          "featuredRepo": {
+            "name": "richiemcilroy/chippytea",
+            "url": "https://github.com/richiemcilroy/chippytea",
+            "description": "Homegrown, sovereign AI for the UK. Small, open source models that punch well above their weight."
+          }
+        },
+        {
+          "rank": 25,
+          "username": "ducha-aiki",
+          "name": "Dmytro Mishkin",
+          "url": "https://github.com/ducha-aiki",
+          "featuredRepo": null
+        }
+      ]
     }
   ],
   "best": []

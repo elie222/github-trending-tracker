@@ -284,6 +284,278 @@
           }
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-26T13:21:12.573Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "777genius",
+          "name": "iliya",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "morluto",
+          "name": "morluto",
+          "url": "https://github.com/morluto",
+          "featuredRepo": {
+            "name": "morluto/rea",
+            "url": "https://github.com/morluto/rea",
+            "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "perminder-klair",
+          "name": "Parminder Klair",
+          "url": "https://github.com/perminder-klair",
+          "featuredRepo": {
+            "name": "perminder-klair/subwave",
+            "url": "https://github.com/perminder-klair/subwave",
+            "description": "Personal internet radio: Agentic AI DJ"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "Cassiiopeia",
+          "name": "SUH SAECHAN",
+          "url": "https://github.com/Cassiiopeia",
+          "featuredRepo": {
+            "name": "Cassiiopeia/gbrain-dock",
+            "url": "https://github.com/Cassiiopeia/gbrain-dock",
+            "description": "Your AI coding tools, sharing one memory. GBrain-Dock puts gbrain on your computer in one click, keeps it running, connects your tools to…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "Tarquinen",
+          "name": "Dan Smolsky",
+          "url": "https://github.com/Tarquinen",
+          "featuredRepo": {
+            "name": "Tarquinen/opencode-dynamic-context-pruning",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+            "description": "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "bhouston",
+          "name": "Ben Houston",
+          "url": "https://github.com/bhouston",
+          "featuredRepo": {
+            "name": "bhouston/mycoder",
+            "url": "https://github.com/bhouston/mycoder",
+            "description": "Simple to install, powerful command-line based AI agent system for coding."
+          }
+        },
+        {
+          "rank": 8,
+          "username": "M4n5ter",
+          "name": "Wang",
+          "url": "https://github.com/M4n5ter",
+          "featuredRepo": {
+            "name": "M4n5ter/opencode-gateway",
+            "url": "https://github.com/M4n5ter/opencode-gateway",
+            "description": "Turn OpenCode into a local automation gateway with Telegram delivery, scheduled jobs, durable memory, and conversational ops."
+          }
+        },
+        {
+          "rank": 9,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 10,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "colbymchenry",
+          "name": "Colby Mchenry",
+          "url": "https://github.com/colbymchenry",
+          "featuredRepo": {
+            "name": "colbymchenry/codegraph",
+            "url": "https://github.com/colbymchenry/codegraph",
+            "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilo…"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "kdcokenny",
+          "name": "Kenny",
+          "url": "https://github.com/kdcokenny",
+          "featuredRepo": {
+            "name": "kdcokenny/opencode-worktree",
+            "url": "https://github.com/kdcokenny/opencode-worktree",
+            "description": "Zero-friction git worktrees for OpenCode. Auto-spawns terminals, syncs files, cleans up on exit."
+          }
+        },
+        {
+          "rank": 13,
+          "username": "artokun",
+          "name": "Arthur R Longbottom",
+          "url": "https://github.com/artokun",
+          "featuredRepo": {
+            "name": "artokun/comfyui-mcp",
+            "url": "https://github.com/artokun/comfyui-mcp",
+            "description": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs w…"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "dreamhunter2333",
+          "name": "Dream Hunter",
+          "url": "https://github.com/dreamhunter2333",
+          "featuredRepo": {
+            "name": "dreamhunter2333/cloudflare_temp_email",
+            "url": "https://github.com/dreamhunter2333/cloudflare_temp_email",
+            "description": "Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Teleg…"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "RealKai42",
+          "name": "Kai",
+          "url": "https://github.com/RealKai42",
+          "featuredRepo": {
+            "name": "RealKai42/qwerty-learner",
+            "url": "https://github.com/RealKai42/qwerty-learner",
+            "description": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "altaywtf",
+          "name": "Altay",
+          "url": "https://github.com/altaywtf",
+          "featuredRepo": {
+            "name": "altaywtf/dotfiles",
+            "url": "https://github.com/altaywtf/dotfiles",
+            "description": "Configure your shell, runtimes, and coding agents on macOS or Ubuntu."
+          }
+        },
+        {
+          "rank": 17,
+          "username": "backnotprop",
+          "name": "Michael Ramos",
+          "url": "https://github.com/backnotprop",
+          "featuredRepo": {
+            "name": "backnotprop/pstack",
+            "url": "https://github.com/backnotprop/pstack",
+            "description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "wzc520pyfm",
+          "name": "wzc520pyfm",
+          "url": "https://github.com/wzc520pyfm",
+          "featuredRepo": {
+            "name": "wzc520pyfm/open-intelligent-ui",
+            "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+            "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md."
+          }
+        },
+        {
+          "rank": 19,
+          "username": "harrisiirak",
+          "name": "Harri Siirak",
+          "url": "https://github.com/harrisiirak",
+          "featuredRepo": {
+            "name": "harrisiirak/cron-parser",
+            "url": "https://github.com/harrisiirak/cron-parser",
+            "description": "Typescript library for parsing crontab instructions"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "mcowger",
+          "name": "Matt Cowger",
+          "url": "https://github.com/mcowger",
+          "featuredRepo": {
+            "name": "mcowger/iRacingPainter",
+            "url": "https://github.com/mcowger/iRacingPainter",
+            "description": "Preview iRacing car paints from any angle, without iRacing"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "ayush-that",
+          "name": "shydev",
+          "url": "https://github.com/ayush-that",
+          "featuredRepo": {
+            "name": "ayush-that/codejeet",
+            "url": "https://github.com/ayush-that/codejeet",
+            "description": "🍿 15K+ Company-wise LeetCode Interview Questions and System Design. Filter by company, topic, and difficulty."
+          }
+        },
+        {
+          "rank": 22,
+          "username": "LionSR",
+          "name": "Sirui Lu",
+          "url": "https://github.com/LionSR",
+          "featuredRepo": {
+            "name": "LionSR/delphi.science",
+            "url": "https://github.com/LionSR/delphi.science",
+            "description": "Open research index linking papers, code, datasets, and formal proofs to post-publication technical responses and discussion, built for r…"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "ericclemmons",
+          "name": "Eric Clemmons",
+          "url": "https://github.com/ericclemmons",
+          "featuredRepo": {
+            "name": "ericclemmons/effect-ci",
+            "url": "https://github.com/ericclemmons/effect-ci",
+            "description": "README-driven testbed for authoring portable CI workflows with Effect"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "PersistentJZH",
+          "name": "PersistentJZH",
+          "url": "https://github.com/PersistentJZH",
+          "featuredRepo": {
+            "name": "PersistentJZH/dsh-cobot",
+            "url": "https://github.com/PersistentJZH/dsh-cobot",
+            "description": "DSH CoBot brings long-term memory, proactive follow-ups and coordinated bot teams to DeepSeek Harness. 在 DeepSeek Harness 中管理长期记忆、主动跟进和多 …"
+          }
+        }
+      ]
     }
   ],
   "best": [
