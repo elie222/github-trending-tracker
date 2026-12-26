@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "list": "repos",
+  "language": "all",
+  "period": "monthly",
+  "pageUrl": "https://github.com/trending?since=monthly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-26T06:06:36.893Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=monthly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+          "language": "Go",
+          "stars": 53034,
+          "forks": 19078,
+          "starsToday": 32473,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 2,
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "description": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "stars": 10069,
+          "forks": 1743,
+          "starsToday": 7891,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 3,
+          "name": "p-e-w/heretic",
+          "url": "https://github.com/p-e-w/heretic",
+          "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+          "language": "Python",
+          "stars": 49945,
+          "forks": 11397,
+          "starsToday": 6998,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 4,
+          "name": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "description": "OpenAI Plugins",
+          "language": "JavaScript",
+          "stars": 13203,
+          "forks": 1534,
+          "starsToday": 4910,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 5,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 213835,
+          "forks": 13922,
+          "starsToday": 76589,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 6,
+          "name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "language": "Python",
+          "stars": 27172,
+          "forks": 2561,
+          "starsToday": 7999,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 7,
+          "name": "MengTo/Skills",
+          "url": "https://github.com/MengTo/Skills",
+          "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+          "language": "HTML",
+          "stars": 14078,
+          "forks": 1462,
+          "starsToday": 5758,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 8,
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "language": null,
+          "stars": 146427,
+          "forks": 15629,
+          "starsToday": 17655,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 9,
+          "name": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "description": "Skills for the Gemini API, SDK and model/agent interactions",
+          "language": "Python",
+          "stars": 8242,
+          "forks": 812,
+          "starsToday": 3447,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 10,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars": 44529,
+          "forks": 2929,
+          "starsToday": 10252,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 11,
+          "name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "language": "Python",
+          "stars": 87670,
+          "forks": 7794,
+          "starsToday": 13118,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 12,
+          "name": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "language": "Python",
+          "stars": 40976,
+          "forks": 3540,
+          "starsToday": 18972,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 13,
+          "name": "ccch1mneyyy/dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+          "language": "Dart",
+          "stars": 78258,
+          "forks": 3258,
+          "starsToday": 47045,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 14,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 27808,
+          "forks": 3040,
+          "starsToday": 8439,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 15,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 26196,
+          "forks": 1720,
+          "starsToday": 10163,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 16,
+          "name": "wondelai/skills",
+          "url": "https://github.com/wondelai/skills",
+          "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+          "language": "Shell",
+          "stars": 4034,
+          "forks": 393,
+          "starsToday": 1155,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 17,
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "language": "TypeScript",
+          "stars": 19008,
+          "forks": 1656,
+          "starsToday": 6255,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 18,
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+          "language": "Python",
+          "stars": 85250,
+          "forks": 7999,
+          "starsToday": 5206,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 19,
+          "name": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "language": "TypeScript",
+          "stars": 112507,
+          "forks": 18528,
+          "starsToday": 34030,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 20,
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "language": "Python",
+          "stars": 26328,
+          "forks": 2541,
+          "starsToday": 2440,
+          "starsLabel": "this month"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
