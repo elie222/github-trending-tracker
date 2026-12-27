@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "list": "repos",
+  "language": "all",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-27T05:55:38.330Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "google/GNM",
+          "url": "https://github.com/google/GNM",
+          "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "language": "Python",
+          "stars": 10261,
+          "forks": 949,
+          "starsToday": 7764,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 13852,
+          "forks": 872,
+          "starsToday": 8807,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "language": "Python",
+          "stars": 13214,
+          "forks": 1208,
+          "starsToday": 6164,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "language": "C++",
+          "stars": 12903,
+          "forks": 1351,
+          "starsToday": 2021,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "language": "Rust",
+          "stars": 14714,
+          "forks": 1079,
+          "starsToday": 3827,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "NVIDIA/garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "description": "the LLM vulnerability scanner",
+          "language": "Python",
+          "stars": 13390,
+          "forks": 1961,
+          "starsToday": 2811,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "language": "Python",
+          "stars": 44028,
+          "forks": 6913,
+          "starsToday": 3586,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "language": "Python",
+          "stars": 55254,
+          "forks": 7916,
+          "starsToday": 3392,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+          "language": "Python",
+          "stars": 19907,
+          "forks": 2741,
+          "starsToday": 2691,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "description": "High performance self-hosted photo and video management solution.",
+          "language": "TypeScript",
+          "stars": 124338,
+          "forks": 8111,
+          "starsToday": 2331,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "language": "HTML",
+          "stars": 76215,
+          "forks": 7357,
+          "starsToday": 2180,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "Ray-lea/Argus",
+          "url": "https://github.com/Ray-lea/Argus",
+          "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+          "language": "Rust",
+          "stars": 38955,
+          "forks": 1264,
+          "starsToday": 11333,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "hacksider/Deep-Live-Cam",
+          "url": "https://github.com/hacksider/Deep-Live-Cam",
+          "description": "real time face swap and one-click video deepfake with only a single image",
+          "language": "Python",
+          "stars": 102499,
+          "forks": 14890,
+          "starsToday": 2782,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "mlflow/mlflow",
+          "url": "https://github.com/mlflow/mlflow",
+          "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+          "language": "Python",
+          "stars": 30556,
+          "forks": 6863,
+          "starsToday": 1207,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "Jakubantalik/transitions.dev",
+          "url": "https://github.com/Jakubantalik/transitions.dev",
+          "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+          "language": "HTML",
+          "stars": 8218,
+          "forks": 383,
+          "starsToday": 1165,
+          "starsLabel": "this week"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
