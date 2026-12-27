@@ -178,6 +178,146 @@
           "starsLabel": "today"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-27T13:30:59.242Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+          "language": "Python",
+          "stars": 20395,
+          "forks": 2785,
+          "starsToday": 1578,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "language": "Python",
+          "stars": 8561,
+          "forks": 800,
+          "starsToday": 770,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "language": "Python",
+          "stars": 125902,
+          "forks": 11412,
+          "starsToday": 1925,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "sergebulaev/linkedin-skills",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+          "language": "Python",
+          "stars": 7630,
+          "forks": 1131,
+          "starsToday": 679,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "google/or-tools",
+          "url": "https://github.com/google/or-tools",
+          "description": "Google's Operations Research tools:",
+          "language": "C++",
+          "stars": 15707,
+          "forks": 2717,
+          "starsToday": 645,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+          "language": "Python",
+          "stars": 86791,
+          "forks": 7088,
+          "starsToday": 962,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "google-gemini/demolab",
+          "url": "https://github.com/google-gemini/demolab",
+          "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "language": "JavaScript",
+          "stars": 11059,
+          "forks": 681,
+          "starsToday": 505,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "openai/whisper",
+          "url": "https://github.com/openai/whisper",
+          "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+          "language": "Python",
+          "stars": 115948,
+          "forks": 14084,
+          "starsToday": 249,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "HeyPuter/everything",
+          "url": "https://github.com/HeyPuter/everything",
+          "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+          "language": "JavaScript",
+          "stars": 13250,
+          "forks": 1399,
+          "starsToday": 1465,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "agegr/pi-web",
+          "url": "https://github.com/agegr/pi-web",
+          "description": "Web UI for the pi coding agent",
+          "language": "TypeScript",
+          "stars": 9440,
+          "forks": 1432,
+          "starsToday": 196,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "lusor-ai/lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "language": "TypeScript",
+          "stars": 1355,
+          "forks": 220,
+          "starsToday": 46,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "NVIDIA/warp",
+          "url": "https://github.com/NVIDIA/warp",
+          "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+          "language": "Python",
+          "stars": 7812,
+          "forks": 814,
+          "starsToday": 208,
+          "starsLabel": "today"
+        }
+      ]
     }
   ],
   "best": []

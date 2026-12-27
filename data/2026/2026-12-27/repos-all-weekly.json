@@ -178,6 +178,179 @@
           "starsLabel": "this week"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-27T13:30:59.242Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "google/GNM",
+          "url": "https://github.com/google/GNM",
+          "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "language": "Python",
+          "stars": 10383,
+          "forks": 959,
+          "starsToday": 7764,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "openhackai/OpenHack",
+          "url": "https://github.com/openhackai/OpenHack",
+          "description": "The #1 Open Source Pentest Harness",
+          "language": "TypeScript",
+          "stars": 6086,
+          "forks": 926,
+          "starsToday": 3738,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 14065,
+          "forks": 883,
+          "starsToday": 8807,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+          "language": "Python",
+          "stars": 20396,
+          "forks": 2785,
+          "starsToday": 2691,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "language": "C++",
+          "stars": 12930,
+          "forks": 1356,
+          "starsToday": 2021,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "language": "Python",
+          "stars": 13556,
+          "forks": 1246,
+          "starsToday": 6164,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "language": "Rust",
+          "stars": 14793,
+          "forks": 1080,
+          "starsToday": 3827,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "language": "Python",
+          "stars": 55332,
+          "forks": 7932,
+          "starsToday": 3392,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "language": "Python",
+          "stars": 44150,
+          "forks": 6929,
+          "starsToday": 3586,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "mlflow/mlflow",
+          "url": "https://github.com/mlflow/mlflow",
+          "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+          "language": "Python",
+          "stars": 30584,
+          "forks": 6865,
+          "starsToday": 1207,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "hacksider/Deep-Live-Cam",
+          "url": "https://github.com/hacksider/Deep-Live-Cam",
+          "description": "real time face swap and one-click video deepfake with only a single image",
+          "language": "Python",
+          "stars": 102566,
+          "forks": 14897,
+          "starsToday": 2782,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "NVIDIA/garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "description": "the LLM vulnerability scanner",
+          "language": "Python",
+          "stars": 13439,
+          "forks": 1967,
+          "starsToday": 2811,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "description": "High performance self-hosted photo and video management solution.",
+          "language": "TypeScript",
+          "stars": 124400,
+          "forks": 8115,
+          "starsToday": 2331,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "Ray-lea/Argus",
+          "url": "https://github.com/Ray-lea/Argus",
+          "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+          "language": "Rust",
+          "stars": 39451,
+          "forks": 1280,
+          "starsToday": 11333,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "Jakubantalik/transitions.dev",
+          "url": "https://github.com/Jakubantalik/transitions.dev",
+          "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+          "language": "HTML",
+          "stars": 8288,
+          "forks": 393,
+          "starsToday": 1165,
+          "starsLabel": "this week"
+        }
+      ]
     }
   ],
   "best": []
