@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "list": "developers",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-28T06:51:29.505Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "777genius",
+          "name": "iliya",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "morluto",
+          "name": "morluto",
+          "url": "https://github.com/morluto",
+          "featuredRepo": {
+            "name": "morluto/rea",
+            "url": "https://github.com/morluto/rea",
+            "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "ducha-aiki",
+          "name": "Dmytro Mishkin",
+          "url": "https://github.com/ducha-aiki",
+          "featuredRepo": null
+        },
+        {
+          "rank": 4,
+          "username": "sokrypton",
+          "name": "Sergey Ovchinnikov",
+          "url": "https://github.com/sokrypton",
+          "featuredRepo": {
+            "name": "sokrypton/colabfold-agents",
+            "url": "https://github.com/sokrypton/colabfold-agents",
+            "description": "Open GPU optimization challenge for ColabFold CUDA. People and agents can share ideas, benchmarks and code in issue #1."
+          }
+        },
+        {
+          "rank": 5,
+          "username": "DenisSergeevitch",
+          "name": "Denis Shiryaev",
+          "url": "https://github.com/DenisSergeevitch",
+          "featuredRepo": {
+            "name": "DenisSergeevitch/ex-ussr-kinship-research",
+            "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+            "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records acro…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "OnlyTerp",
+          "name": "TerpBot",
+          "url": "https://github.com/OnlyTerp",
+          "featuredRepo": {
+            "name": "OnlyTerp/TerpPilot",
+            "url": "https://github.com/OnlyTerp/TerpPilot",
+            "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you."
+          }
+        },
+        {
+          "rank": 7,
+          "username": "MervinPraison",
+          "name": "Mervin Praison",
+          "url": "https://github.com/MervinPraison",
+          "featuredRepo": {
+            "name": "MervinPraison/PraisonAI",
+            "url": "https://github.com/MervinPraison/PraisonAI",
+            "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or full…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "max-sixty",
+          "name": "Maximilian Roos",
+          "url": "https://github.com/max-sixty",
+          "featuredRepo": {
+            "name": "max-sixty/worktrunk",
+            "url": "https://github.com/max-sixty/worktrunk",
+            "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "Shubhamsaboo",
+          "name": "Shubham Saboo",
+          "url": "https://github.com/Shubhamsaboo",
+          "featuredRepo": {
+            "name": "Shubhamsaboo/awesome-llm-apps",
+            "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+            "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
+          }
+        },
+        {
+          "rank": 10,
+          "username": "mateusseiboth",
+          "name": "Mateus Seiboth",
+          "url": "https://github.com/mateusseiboth",
+          "featuredRepo": {
+            "name": "mateusseiboth/android_device_pc_x86_64",
+            "url": "https://github.com/mateusseiboth/android_device_pc_x86_64",
+            "description": "Árvore de dispositivo do LineageOS 24.0 para PCs x86_64 (instalação em pasta, boot pelo GRUB)"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "cixzhang",
+          "name": "Cindy Zhang",
+          "url": "https://github.com/cixzhang",
+          "featuredRepo": null
+        },
+        {
+          "rank": 12,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "dhh",
+          "name": "David Heinemeier Hansson",
+          "url": "https://github.com/dhh",
+          "featuredRepo": {
+            "name": "dhh/omarchy-zonda-zoom-theme",
+            "url": "https://github.com/dhh/omarchy-zonda-zoom-theme",
+            "description": "A cool, carbon-black Pagani Zonda theme for Omarchy"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "igorlukanin",
+          "name": "Igor Lukanin",
+          "url": "https://github.com/igorlukanin",
+          "featuredRepo": null
+        },
+        {
+          "rank": 15,
+          "username": "vshulcz",
+          "name": "Vlad Shulcz",
+          "url": "https://github.com/vshulcz",
+          "featuredRepo": {
+            "name": "vshulcz/deja-vu",
+            "url": "https://github.com/vshulcz/deja-vu",
+            "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, …"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "kalil0321",
+          "name": "kalil0321",
+          "url": "https://github.com/kalil0321",
+          "featuredRepo": {
+            "name": "kalil0321/reverse-api-engineer",
+            "url": "https://github.com/kalil0321/reverse-api-engineer",
+            "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+          }
+        },
+        {
+          "rank": 17,
+          "username": "mertkayacs",
+          "name": "Mert Kaya",
+          "url": "https://github.com/mertkayacs",
+          "featuredRepo": {
+            "name": "mertkayacs/tholos",
+            "url": "https://github.com/mertkayacs/tholos",
+            "description": "A local workspace where small AI assistants share tables, notes and tasks, with schedules and per-action approval rules."
+          }
+        },
+        {
+          "rank": 18,
+          "username": "runkids",
+          "name": "Willie",
+          "url": "https://github.com/runkids",
+          "featuredRepo": {
+            "name": "runkids/skillshare",
+            "url": "https://github.com/runkids/skillshare",
+            "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
+          }
+        },
+        {
+          "rank": 19,
+          "username": "BaaRai",
+          "name": "BaaRai",
+          "url": "https://github.com/BaaRai",
+          "featuredRepo": {
+            "name": "BaaRai/ARTEX",
+            "url": "https://github.com/BaaRai/ARTEX",
+            "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-…"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "odykyi",
+          "name": "odykyi",
+          "url": "https://github.com/odykyi",
+          "featuredRepo": {
+            "name": "odykyi/HealthLog",
+            "url": "https://github.com/odykyi/HealthLog",
+            "description": "Self-hosted, privacy-first health tracking PWA — weight, blood pressure, glucose, sleep, mood, medications, cycle. Withings, WHOOP, Fitbi…"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "colbymchenry",
+          "name": "Colby Mchenry",
+          "url": "https://github.com/colbymchenry",
+          "featuredRepo": {
+            "name": "colbymchenry/codegraph",
+            "url": "https://github.com/colbymchenry/codegraph",
+            "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilo…"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "avenoxai",
+          "name": "Avenox",
+          "url": "https://github.com/avenoxai",
+          "featuredRepo": {
+            "name": "avenoxai/avenoxbeyin",
+            "url": "https://github.com/avenoxai/avenoxbeyin",
+            "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "sQVe",
+          "name": "Oskar Grunning",
+          "url": "https://github.com/sQVe",
+          "featuredRepo": {
+            "name": "sQVe/sort.nvim",
+            "url": "https://github.com/sQVe/sort.nvim",
+            "description": "Sorting plugin for Neovim that supports line-wise and delimiter sorting."
+          }
+        },
+        {
+          "rank": 24,
+          "username": "mattsse",
+          "name": "Matthias Seitz",
+          "url": "https://github.com/mattsse",
+          "featuredRepo": {
+            "name": "mattsse/chromiumoxide",
+            "url": "https://github.com/mattsse/chromiumoxide",
+            "description": "Chrome Devtools Protocol rust API"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "ccheever",
+          "name": "Charlie Cheever",
+          "url": "https://github.com/ccheever",
+          "featuredRepo": {
+            "name": "ccheever/llp",
+            "url": "https://github.com/ccheever/llp",
+            "description": "Linked Literate Programming"
+          }
+        }
+      ]
+    }
+  ],
+  "best": []
+}

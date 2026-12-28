@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "list": "repos",
+  "language": "typescript",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending/typescript?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-28T06:51:29.505Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "openhackai/OpenHack",
+          "url": "https://github.com/openhackai/OpenHack",
+          "description": "The #1 Open Source Pentest Harness",
+          "language": "TypeScript",
+          "stars": 6312,
+          "forks": 949,
+          "starsToday": 3707,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 14689,
+          "forks": 930,
+          "starsToday": 8024,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "description": "High performance self-hosted photo and video management solution.",
+          "language": "TypeScript",
+          "stars": 124540,
+          "forks": 8121,
+          "starsToday": 1863,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "anthropics/sandbox-runtime",
+          "url": "https://github.com/anthropics/sandbox-runtime",
+          "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+          "language": "TypeScript",
+          "stars": 8650,
+          "forks": 776,
+          "starsToday": 1042,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "vitejs/vite",
+          "url": "https://github.com/vitejs/vite",
+          "description": "Next generation frontend tooling. It's fast!",
+          "language": "TypeScript",
+          "stars": 85093,
+          "forks": 9352,
+          "starsToday": 592,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+          "language": "TypeScript",
+          "stars": 130077,
+          "forks": 16943,
+          "starsToday": 2225,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "vercel-labs/zerolang",
+          "url": "https://github.com/vercel-labs/zerolang",
+          "description": "The toolchain for agent-written machine code",
+          "language": "TypeScript",
+          "stars": 6113,
+          "forks": 387,
+          "starsToday": 275,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "pixijs/pixijs",
+          "url": "https://github.com/pixijs/pixijs",
+          "description": "The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.",
+          "language": "TypeScript",
+          "stars": 49373,
+          "forks": 5289,
+          "starsToday": 170,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "Ikaleio/dubias",
+          "url": "https://github.com/Ikaleio/dubias",
+          "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
+          "language": "TypeScript",
+          "stars": 8202,
+          "forks": 230,
+          "starsToday": 2769,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "ant-design/ant-design",
+          "url": "https://github.com/ant-design/ant-design",
+          "description": "An enterprise-class UI design language and React UI library",
+          "language": "TypeScript",
+          "stars": 100813,
+          "forks": 54651,
+          "starsToday": 156,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "jitsi/jitsi-meet",
+          "url": "https://github.com/jitsi/jitsi-meet",
+          "description": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
+          "language": "TypeScript",
+          "stars": 30517,
+          "forks": 8249,
+          "starsToday": 74,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "trpc/trpc",
+          "url": "https://github.com/trpc/trpc",
+          "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
+          "language": "TypeScript",
+          "stars": 41132,
+          "forks": 1837,
+          "starsToday": 140,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "solidjs/solid",
+          "url": "https://github.com/solidjs/solid",
+          "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+          "language": "TypeScript",
+          "stars": 37299,
+          "forks": 1279,
+          "starsToday": 175,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "pascalorg/editor",
+          "url": "https://github.com/pascalorg/editor",
+          "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+          "language": "TypeScript",
+          "stars": 26990,
+          "forks": 3384,
+          "starsToday": 557,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "awslabs/aidlc-workflows",
+          "url": "https://github.com/awslabs/aidlc-workflows",
+          "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
+          "language": "TypeScript",
+          "stars": 7547,
+          "forks": 1313,
+          "starsToday": 879,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "honojs/hono",
+          "url": "https://github.com/honojs/hono",
+          "description": "Web framework built on Web Standards",
+          "language": "TypeScript",
+          "stars": 33693,
+          "forks": 1674,
+          "starsToday": 214,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 17,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 218127,
+          "forks": 14233,
+          "starsToday": 18778,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 18,
+          "name": "socketio/socket.io",
+          "url": "https://github.com/socketio/socket.io",
+          "description": "Bidirectional and low-latency communication for every platform",
+          "language": "TypeScript",
+          "stars": 63319,
+          "forks": 10199,
+          "starsToday": 53,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 19,
+          "name": "anthropics/claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "description": null,
+          "language": "TypeScript",
+          "stars": 11231,
+          "forks": 2439,
+          "starsToday": 777,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 20,
+          "name": "EKKOLearnAI/ekko-studio",
+          "url": "https://github.com/EKKOLearnAI/ekko-studio",
+          "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
+          "language": "TypeScript",
+          "stars": 12158,
+          "forks": 1509,
+          "starsToday": 143,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 21,
+          "name": "FxEmbed/FxEmbed",
+          "url": "https://github.com/FxEmbed/FxEmbed",
+          "description": "Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others",
+          "language": "TypeScript",
+          "stars": 6766,
+          "forks": 380,
+          "starsToday": 584,
+          "starsLabel": "this week"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "list": "repos",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-28T06:51:29.505Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+          "language": "Python",
+          "stars": 21650,
+          "forks": 2887,
+          "starsToday": 1579,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "language": "Python",
+          "stars": 9557,
+          "forks": 857,
+          "starsToday": 770,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "language": "Python",
+          "stars": 127443,
+          "forks": 11536,
+          "starsToday": 1913,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "sergebulaev/linkedin-skills",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+          "language": "Python",
+          "stars": 8306,
+          "forks": 1165,
+          "starsToday": 675,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "google/or-tools",
+          "url": "https://github.com/google/or-tools",
+          "description": "Google's Operations Research tools:",
+          "language": "C++",
+          "stars": 16147,
+          "forks": 2769,
+          "starsToday": 649,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+          "language": "Python",
+          "stars": 87541,
+          "forks": 7125,
+          "starsToday": 963,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "google-gemini/demolab",
+          "url": "https://github.com/google-gemini/demolab",
+          "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "language": "JavaScript",
+          "stars": 11470,
+          "forks": 707,
+          "starsToday": 504,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "openai/whisper",
+          "url": "https://github.com/openai/whisper",
+          "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+          "language": "Python",
+          "stars": 116512,
+          "forks": 14130,
+          "starsToday": 204,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "yushui2022/Moltskin-Browser",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+          "language": "Python",
+          "stars": 1398,
+          "forks": 255,
+          "starsToday": 227,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "HeyPuter/everything",
+          "url": "https://github.com/HeyPuter/everything",
+          "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+          "language": "JavaScript",
+          "stars": 15225,
+          "forks": 1527,
+          "starsToday": 1529,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "agegr/pi-web",
+          "url": "https://github.com/agegr/pi-web",
+          "description": "Web UI for the pi coding agent",
+          "language": "TypeScript",
+          "stars": 9641,
+          "forks": 1456,
+          "starsToday": 200,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "lusor-ai/lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "language": "TypeScript",
+          "stars": 1999,
+          "forks": 259,
+          "starsToday": 58,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "NVIDIA/warp",
+          "url": "https://github.com/NVIDIA/warp",
+          "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+          "language": "Python",
+          "stars": 8231,
+          "forks": 844,
+          "starsToday": 230,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

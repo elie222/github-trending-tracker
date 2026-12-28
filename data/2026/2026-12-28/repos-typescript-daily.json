@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "list": "repos",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-28T06:51:29.505Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "agegr/pi-web",
+          "url": "https://github.com/agegr/pi-web",
+          "description": "Web UI for the pi coding agent",
+          "language": "TypeScript",
+          "stars": 9641,
+          "forks": 1456,
+          "starsToday": 200,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "lusor-ai/lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "language": "TypeScript",
+          "stars": 1999,
+          "forks": 259,
+          "starsToday": 58,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "anhao/ai-pose-gallery-zh",
+          "url": "https://github.com/anhao/ai-pose-gallery-zh",
+          "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+          "language": "TypeScript",
+          "stars": 12260,
+          "forks": 3148,
+          "starsToday": 492,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 27533,
+          "forks": 1791,
+          "starsToday": 783,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "cheaper-inference/OmniRoute",
+          "url": "https://github.com/cheaper-inference/OmniRoute",
+          "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+          "language": "TypeScript",
+          "stars": 97085,
+          "forks": 15576,
+          "starsToday": 318,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "WhiskeySockets/Baileys",
+          "url": "https://github.com/WhiskeySockets/Baileys",
+          "description": "Socket-based TS/JavaScript API for WhatsApp Web",
+          "language": "TypeScript",
+          "stars": 12131,
+          "forks": 3644,
+          "starsToday": 35,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 115173,
+          "forks": 11044,
+          "starsToday": 606,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "microsoft/playwright",
+          "url": "https://github.com/microsoft/playwright",
+          "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
+          "language": "TypeScript",
+          "stars": 103667,
+          "forks": 7343,
+          "starsToday": 99,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "bex-co/beancount-io",
+          "url": "https://github.com/bex-co/beancount-io",
+          "description": "💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo.",
+          "language": "TypeScript",
+          "stars": 2454,
+          "forks": 125,
+          "starsToday": 72,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "ccch1mneyyy/dsh-TUI",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+          "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+          "language": "TypeScript",
+          "stars": 9838,
+          "forks": 485,
+          "starsToday": 40,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "TanStack/query",
+          "url": "https://github.com/TanStack/query",
+          "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
+          "language": "TypeScript",
+          "stars": 50905,
+          "forks": 4230,
+          "starsToday": 26,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "description": "The open-source app everyone uses to manage agents at work",
+          "language": "TypeScript",
+          "stars": 124860,
+          "forks": 20829,
+          "starsToday": 212,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "meta/astryx",
+          "url": "https://github.com/meta/astryx",
+          "description": "An open source design system that's fully customizable and agent ready",
+          "language": "TypeScript",
+          "stars": 38091,
+          "forks": 2895,
+          "starsToday": 366,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 14,
+          "name": "LodyAI/Lody",
+          "url": "https://github.com/LodyAI/Lody",
+          "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
+          "language": "TypeScript",
+          "stars": 2235,
+          "forks": 257,
+          "starsToday": 26,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 15,
+          "name": "anthropics/claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "description": null,
+          "language": "TypeScript",
+          "stars": 11231,
+          "forks": 2439,
+          "starsToday": 287,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 16,
+          "name": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+          "language": "TypeScript",
+          "stars": 513076,
+          "forks": 121682,
+          "starsToday": 1019,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 17,
+          "name": "garrytan/gbrain",
+          "url": "https://github.com/garrytan/gbrain",
+          "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
+          "language": "TypeScript",
+          "stars": 34912,
+          "forks": 5152,
+          "starsToday": 178,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 18,
+          "name": "typeorm/typeorm",
+          "url": "https://github.com/typeorm/typeorm",
+          "description": "TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.",
+          "language": "TypeScript",
+          "stars": 36742,
+          "forks": 6757,
+          "starsToday": 10,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 19,
+          "name": "seerr-team/seerr",
+          "url": "https://github.com/seerr-team/seerr",
+          "description": "Open-source media request and discovery manager for Jellyfin, Plex, and Emby.",
+          "language": "TypeScript",
+          "stars": 13651,
+          "forks": 1205,
+          "starsToday": 15,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 20,
+          "name": "ant-design/ant-design",
+          "url": "https://github.com/ant-design/ant-design",
+          "description": "An enterprise-class UI design language and React UI library",
+          "language": "TypeScript",
+          "stars": 100813,
+          "forks": 54651,
+          "starsToday": 26,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

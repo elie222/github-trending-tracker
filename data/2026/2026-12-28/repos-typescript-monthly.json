@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "list": "repos",
+  "language": "typescript",
+  "period": "monthly",
+  "pageUrl": "https://github.com/trending/typescript?since=monthly",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-28T06:51:29.505Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=monthly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 218127,
+          "forks": 14233,
+          "starsToday": 75708,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 2,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 27533,
+          "forks": 1791,
+          "starsToday": 11767,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 3,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 28163,
+          "forks": 3082,
+          "starsToday": 8280,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 4,
+          "name": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "language": "TypeScript",
+          "stars": 114588,
+          "forks": 18791,
+          "starsToday": 33103,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 5,
+          "name": "arjun988/blender-skills",
+          "url": "https://github.com/arjun988/blender-skills",
+          "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+          "language": "TypeScript",
+          "stars": 9976,
+          "forks": 815,
+          "starsToday": 4758,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 6,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 115173,
+          "forks": 11044,
+          "starsToday": 24087,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 7,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 96302,
+          "forks": 14757,
+          "starsToday": 5346,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 8,
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "language": "TypeScript",
+          "stars": 19100,
+          "forks": 1662,
+          "starsToday": 5677,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 9,
+          "name": "THU-MAIC/OpenMAIC",
+          "url": "https://github.com/THU-MAIC/OpenMAIC",
+          "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+          "language": "TypeScript",
+          "stars": 49491,
+          "forks": 7575,
+          "starsToday": 4766,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 10,
+          "name": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "description": "High performance self-hosted photo and video management solution.",
+          "language": "TypeScript",
+          "stars": 124540,
+          "forks": 8121,
+          "starsToday": 4564,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 11,
+          "name": "honojs/hono",
+          "url": "https://github.com/honojs/hono",
+          "description": "Web framework built on Web Standards",
+          "language": "TypeScript",
+          "stars": 33693,
+          "forks": 1674,
+          "starsToday": 858,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 12,
+          "name": "vercel-labs/skills",
+          "url": "https://github.com/vercel-labs/skills",
+          "description": "The open agent skills tool - npx skills",
+          "language": "TypeScript",
+          "stars": 45407,
+          "forks": 4164,
+          "starsToday": 4358,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 13,
+          "name": "motiondivision/motion",
+          "url": "https://github.com/motiondivision/motion",
+          "description": "A modern animation library for React and JavaScript",
+          "language": "TypeScript",
+          "stars": 37561,
+          "forks": 1829,
+          "starsToday": 1975,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 14,
+          "name": "trpc/trpc",
+          "url": "https://github.com/trpc/trpc",
+          "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
+          "language": "TypeScript",
+          "stars": 41132,
+          "forks": 1837,
+          "starsToday": 553,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 15,
+          "name": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+          "language": "TypeScript",
+          "stars": 83391,
+          "forks": 6036,
+          "starsToday": 4304,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 16,
+          "name": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "language": "TypeScript",
+          "stars": 55348,
+          "forks": 6527,
+          "starsToday": 3129,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 17,
+          "name": "yc-software/qm",
+          "url": "https://github.com/yc-software/qm",
+          "description": "Multiplayer agent harness for teams",
+          "language": "TypeScript",
+          "stars": 16724,
+          "forks": 2076,
+          "starsToday": 968,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 18,
+          "name": "google-labs-code/design.md",
+          "url": "https://github.com/google-labs-code/design.md",
+          "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
+          "language": "TypeScript",
+          "stars": 30305,
+          "forks": 2377,
+          "starsToday": 1218,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 19,
+          "name": "CherryHQ/cherry-studio",
+          "url": "https://github.com/CherryHQ/cherry-studio",
+          "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+          "language": "TypeScript",
+          "stars": 54875,
+          "forks": 5472,
+          "starsToday": 1165,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 20,
+          "name": "n8n-io/nod",
+          "url": "https://github.com/n8n-io/nod",
+          "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+          "language": "TypeScript",
+          "stars": 8108,
+          "forks": 1218,
+          "starsToday": 3900,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 21,
+          "name": "ant-design/ant-design",
+          "url": "https://github.com/ant-design/ant-design",
+          "description": "An enterprise-class UI design language and React UI library",
+          "language": "TypeScript",
+          "stars": 100813,
+          "forks": 54651,
+          "starsToday": 521,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 22,
+          "name": "l0ng-ai/openidea",
+          "url": "https://github.com/l0ng-ai/openidea",
+          "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
+          "language": "TypeScript",
+          "stars": 17418,
+          "forks": 1758,
+          "starsToday": 6991,
+          "starsLabel": "this month"
+        },
+        {
+          "rank": 23,
+          "name": "Marker-Inc-Korea/AutoRAG",
+          "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+          "description": "Local RAG that overfits to your files, emails & chats via on-device small-model fine-tuning (LTR + Query-LoRA). Search PDFs, Office/HWP, audio, Slack, Discord & coding sessions — no Docker.",
+          "language": "TypeScript",
+          "stars": 6179,
+          "forks": 581,
+          "starsToday": 1802,
+          "starsLabel": "this month"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
