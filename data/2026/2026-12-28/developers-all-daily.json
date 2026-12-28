@@ -276,6 +276,285 @@
           }
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-28T22:36:47.667Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "igorlukanin",
+          "name": "Igor Lukanin",
+          "url": "https://github.com/igorlukanin",
+          "featuredRepo": null
+        },
+        {
+          "rank": 2,
+          "username": "InlitX",
+          "name": "InlitX",
+          "url": "https://github.com/InlitX",
+          "featuredRepo": {
+            "name": "InlitX/GymMane",
+            "url": "https://github.com/InlitX/GymMane",
+            "description": "Offline gym log for Android. No account, no ads, no internet."
+          }
+        },
+        {
+          "rank": 3,
+          "username": "mertkayacs",
+          "name": "Mert Kaya",
+          "url": "https://github.com/mertkayacs",
+          "featuredRepo": {
+            "name": "mertkayacs/tholos",
+            "url": "https://github.com/mertkayacs/tholos",
+            "description": "A local workspace where small AI assistants share tables, notes and tasks, with schedules and per-action approval rules."
+          }
+        },
+        {
+          "rank": 4,
+          "username": "thisnick",
+          "name": "Nick Yu",
+          "url": "https://github.com/thisnick",
+          "featuredRepo": {
+            "name": "thisnick/agent-wechat",
+            "url": "https://github.com/thisnick/agent-wechat",
+            "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "sokrypton",
+          "name": "Sergey Ovchinnikov",
+          "url": "https://github.com/sokrypton",
+          "featuredRepo": {
+            "name": "sokrypton/colabfold-agents",
+            "url": "https://github.com/sokrypton/colabfold-agents",
+            "description": "Open GPU optimization challenge for ColabFold CUDA. People and agents can share ideas, benchmarks and code in issue #1."
+          }
+        },
+        {
+          "rank": 7,
+          "username": "boykopovar",
+          "name": "boykopovar",
+          "url": "https://github.com/boykopovar",
+          "featuredRepo": {
+            "name": "boykopovar/AnyPS5",
+            "url": "https://github.com/boykopovar/AnyPS5",
+            "description": "Tool for automatic PS5 executables porting to Linux and Windows"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "majiayu000",
+          "name": "lif",
+          "url": "https://github.com/majiayu000",
+          "featuredRepo": {
+            "name": "majiayu000/claude-skill-registry",
+            "url": "https://github.com/majiayu000/claude-skill-registry",
+            "description": "Searchable Claude Code skills catalog with source-linked guides and generated registry artifacts"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "mxsm",
+          "name": "mxsm",
+          "url": "https://github.com/mxsm",
+          "featuredRepo": {
+            "name": "mxsm/rocketmq-rust",
+            "url": "https://github.com/mxsm/rocketmq-rust",
+            "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI…"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "MervinPraison",
+          "name": "Mervin Praison",
+          "url": "https://github.com/MervinPraison",
+          "featuredRepo": {
+            "name": "MervinPraison/PraisonAI",
+            "url": "https://github.com/MervinPraison/PraisonAI",
+            "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or full…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "Aaqibhafeezkhan",
+          "name": "Aaqibhafeez Khan",
+          "url": "https://github.com/Aaqibhafeezkhan",
+          "featuredRepo": {
+            "name": "Aaqibhafeezkhan/DeHTML",
+            "url": "https://github.com/Aaqibhafeezkhan/DeHTML",
+            "description": "Modern React and Vite toolkit for stripping HTML, encoding and decoding entities, formatting HTML, and comparing code with a built-in dif…"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "kunchenguid",
+          "name": "Kun Chen",
+          "url": "https://github.com/kunchenguid",
+          "featuredRepo": {
+            "name": "kunchenguid/reav",
+            "url": "https://github.com/kunchenguid/reav",
+            "description": "Agent skill that reverse engineers any video - its hook, pacing, edit, camera, look, text and sound - with timecoded evidence, and writes…"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "RealKai42",
+          "name": "Kai",
+          "url": "https://github.com/RealKai42",
+          "featuredRepo": {
+            "name": "RealKai42/qwerty-learner",
+            "url": "https://github.com/RealKai42/qwerty-learner",
+            "description": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "kixelated",
+          "name": "Luke Curley",
+          "url": "https://github.com/kixelated",
+          "featuredRepo": {
+            "name": "kixelated/mp4-atom",
+            "url": "https://github.com/kixelated/mp4-atom",
+            "description": "A Rust MP4/ISOBMFF encoder and decoder"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "777genius",
+          "name": "iliya",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "koala73",
+          "name": "Elie Habib",
+          "url": "https://github.com/koala73",
+          "featuredRepo": {
+            "name": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "runkids",
+          "name": "Willie",
+          "url": "https://github.com/runkids",
+          "featuredRepo": {
+            "name": "runkids/skillshare",
+            "url": "https://github.com/runkids/skillshare",
+            "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
+          }
+        },
+        {
+          "rank": 18,
+          "username": "mvanhorn",
+          "name": "Matt Van Horn",
+          "url": "https://github.com/mvanhorn",
+          "featuredRepo": {
+            "name": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "vshulcz",
+          "name": "Vlad Shulcz",
+          "url": "https://github.com/vshulcz",
+          "featuredRepo": {
+            "name": "vshulcz/deja-vu",
+            "url": "https://github.com/vshulcz/deja-vu",
+            "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, …"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "phantomptr",
+          "name": "PhantomPtr",
+          "url": "https://github.com/phantomptr",
+          "featuredRepo": {
+            "name": "phantomptr/ps5upload",
+            "url": "https://github.com/phantomptr/ps5upload",
+            "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser."
+          }
+        },
+        {
+          "rank": 21,
+          "username": "BaaRai",
+          "name": "BaaRai",
+          "url": "https://github.com/BaaRai",
+          "featuredRepo": {
+            "name": "BaaRai/ARTEX",
+            "url": "https://github.com/BaaRai/ARTEX",
+            "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-…"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "iqui27",
+          "name": "Henrique Rocha",
+          "url": "https://github.com/iqui27",
+          "featuredRepo": {
+            "name": "iqui27/nuvio-native-legacy",
+            "url": "https://github.com/iqui27/nuvio-native-legacy",
+            "description": "Unofficial native Nuvio client for LG webOS 3+, Samsung Tizen 4+, GoogleTV 7+. C/SDL2/GLES2 on LG and on Samsung (native .tpk, Tizen 4.0-…"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "chenhg5",
+          "name": "cg33",
+          "url": "https://github.com/chenhg5",
+          "featuredRepo": {
+            "name": "chenhg5/linker",
+            "url": "https://github.com/chenhg5/linker",
+            "description": "An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app and per-site routing, a JSON CLI, local API, MCP suppo…"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "lalalune",
+          "name": "Shaw",
+          "url": "https://github.com/lalalune",
+          "featuredRepo": {
+            "name": "lalalune/hyperliquid-source",
+            "url": "https://github.com/lalalune/hyperliquid-source",
+            "description": "Independent Hyperliquid reconstruction research: verified binary evidence, pinned source references, and reproducible static analysis."
+          }
+        },
+        {
+          "rank": 25,
+          "username": "KanishJebaMathewM",
+          "name": "Kanish Jeba Mathew M",
+          "url": "https://github.com/KanishJebaMathewM",
+          "featuredRepo": {
+            "name": "KanishJebaMathewM/DSA_Studio",
+            "url": "https://github.com/KanishJebaMathewM/DSA_Studio",
+            "description": "DSA Studio is a roadmap-driven practice tracker designed to help you upskill in Data Structures and Algorithms from scratch"
+          }
+        }
+      ]
     }
   ],
   "best": []

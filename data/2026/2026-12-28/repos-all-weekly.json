@@ -178,6 +178,190 @@
           "starsLabel": "this week"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-28T22:36:47.667Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+          "language": "Python",
+          "stars": 22575,
+          "forks": 2957,
+          "starsToday": 4365,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "google/GNM",
+          "url": "https://github.com/google/GNM",
+          "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "language": "Python",
+          "stars": 11018,
+          "forks": 1019,
+          "starsToday": 6797,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "language": "Python",
+          "stars": 14652,
+          "forks": 1372,
+          "starsToday": 7331,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 15156,
+          "forks": 958,
+          "starsToday": 8024,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "language": "C++",
+          "stars": 13044,
+          "forks": 1367,
+          "starsToday": 2004,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "openhackai/OpenHack",
+          "url": "https://github.com/openhackai/OpenHack",
+          "description": "The #1 Open Source Pentest Harness",
+          "language": "TypeScript",
+          "stars": 6460,
+          "forks": 965,
+          "starsToday": 3707,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "language": "Rust",
+          "stars": 15145,
+          "forks": 1106,
+          "starsToday": 3474,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "language": "Python",
+          "stars": 44593,
+          "forks": 6978,
+          "starsToday": 3217,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "hacksider/Deep-Live-Cam",
+          "url": "https://github.com/hacksider/Deep-Live-Cam",
+          "description": "real time face swap and one-click video deepfake with only a single image",
+          "language": "Python",
+          "stars": 102930,
+          "forks": 14934,
+          "starsToday": 2940,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "mlflow/mlflow",
+          "url": "https://github.com/mlflow/mlflow",
+          "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+          "language": "Python",
+          "stars": 30752,
+          "forks": 6874,
+          "starsToday": 1320,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "language": "Python",
+          "stars": 10632,
+          "forks": 918,
+          "starsToday": 1780,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "Jakubantalik/transitions.dev",
+          "url": "https://github.com/Jakubantalik/transitions.dev",
+          "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+          "language": "HTML",
+          "stars": 8565,
+          "forks": 399,
+          "starsToday": 1326,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "language": "Python",
+          "stars": 174726,
+          "forks": 18100,
+          "starsToday": 7935,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "NVIDIA/garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "description": "the LLM vulnerability scanner",
+          "language": "Python",
+          "stars": 13627,
+          "forks": 1984,
+          "starsToday": 2921,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "Gamer92000/echo-dot-assist",
+          "url": "https://github.com/Gamer92000/echo-dot-assist",
+          "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+          "language": "C",
+          "stars": 4372,
+          "forks": 394,
+          "starsToday": 1523,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 16,
+          "name": "Ray-lea/Argus",
+          "url": "https://github.com/Ray-lea/Argus",
+          "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+          "language": "Rust",
+          "stars": 41711,
+          "forks": 1349,
+          "starsToday": 11111,
+          "starsLabel": "this week"
+        }
+      ]
     }
   ],
   "best": []
