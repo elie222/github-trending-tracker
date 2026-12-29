@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "list": "developers",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-29T07:18:30.986Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "RealKai42",
+          "name": "Kai",
+          "url": "https://github.com/RealKai42",
+          "featuredRepo": {
+            "name": "RealKai42/qwerty-learner",
+            "url": "https://github.com/RealKai42/qwerty-learner",
+            "description": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "777genius",
+          "name": "iliya",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "koala73",
+          "name": "Elie Habib",
+          "url": "https://github.com/koala73",
+          "featuredRepo": {
+            "name": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "phantomptr",
+          "name": "PhantomPtr",
+          "url": "https://github.com/phantomptr",
+          "featuredRepo": {
+            "name": "phantomptr/ps5upload",
+            "url": "https://github.com/phantomptr/ps5upload",
+            "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser."
+          }
+        },
+        {
+          "rank": 6,
+          "username": "KanishJebaMathewM",
+          "name": "Kanish Jeba Mathew M",
+          "url": "https://github.com/KanishJebaMathewM",
+          "featuredRepo": {
+            "name": "KanishJebaMathewM/DSA_Studio",
+            "url": "https://github.com/KanishJebaMathewM/DSA_Studio",
+            "description": "DSA Studio is a roadmap-driven practice tracker designed to help you upskill in Data Structures and Algorithms from scratch"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "odykyi",
+          "name": "odykyi",
+          "url": "https://github.com/odykyi",
+          "featuredRepo": {
+            "name": "odykyi/HealthLog",
+            "url": "https://github.com/odykyi/HealthLog",
+            "description": "Self-hosted, privacy-first health tracking PWA — weight, blood pressure, glucose, sleep, mood, medications, cycle. Withings, WHOOP, Fitbi…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "chthollyphile",
+          "name": "冬霧",
+          "url": "https://github.com/chthollyphile",
+          "featuredRepo": {
+            "name": "chthollyphile/folia-major",
+            "url": "https://github.com/chthollyphile/folia-major",
+            "description": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featur…"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "dsfaccini",
+          "name": "David SF",
+          "url": "https://github.com/dsfaccini",
+          "featuredRepo": {
+            "name": "dsfaccini/scro",
+            "url": "https://github.com/dsfaccini/scro",
+            "description": "scro is a self-hosted credential broker for AI coding agents: they use your keys without holding them, and risky actions wait for a passk…"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "morluto",
+          "name": "morluto",
+          "url": "https://github.com/morluto",
+          "featuredRepo": {
+            "name": "morluto/rea",
+            "url": "https://github.com/morluto/rea",
+            "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 12,
+          "username": "lidge-jun",
+          "name": "JUN",
+          "url": "https://github.com/lidge-jun",
+          "featuredRepo": {
+            "name": "lidge-jun/opencodex",
+            "url": "https://github.com/lidge-jun/opencodex",
+            "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK,…"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "floze-the-genius",
+          "name": "Floze",
+          "url": "https://github.com/floze-the-genius",
+          "featuredRepo": {
+            "name": "floze-the-genius/opencode-multi-auth-codex",
+            "url": "https://github.com/floze-the-genius/opencode-multi-auth-codex",
+            "description": "OpenCode account routing, session controls, dashboard, and reliability tooling for Codex OAuth"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "artokun",
+          "name": "Arthur R Longbottom",
+          "url": "https://github.com/artokun",
+          "featuredRepo": {
+            "name": "artokun/comfyui-mcp",
+            "url": "https://github.com/artokun/comfyui-mcp",
+            "description": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs w…"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "backnotprop",
+          "name": "Michael Ramos",
+          "url": "https://github.com/backnotprop",
+          "featuredRepo": {
+            "name": "backnotprop/pstack",
+            "url": "https://github.com/backnotprop/pstack",
+            "description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "XY-code1",
+          "name": "XY",
+          "url": "https://github.com/XY-code1",
+          "featuredRepo": {
+            "name": "XY-code1/Nexora",
+            "url": "https://github.com/XY-code1/Nexora",
+            "description": "Local-first, model-agnostic personal AI profile framework"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "mrgoonie",
+          "name": "Duy /zuey/",
+          "url": "https://github.com/mrgoonie",
+          "featuredRepo": {
+            "name": "mrgoonie/multix-cli",
+            "url": "https://github.com/mrgoonie/multix-cli",
+            "description": "AI multimodal CLI & MCP server — Seedance, Gemini, MiniMax, OpenRouter, ffmpeg, ImageMagick, doc-to-md"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "wesbos",
+          "name": "Wes Bos",
+          "url": "https://github.com/wesbos",
+          "featuredRepo": {
+            "name": "wesbos/freshbos",
+            "url": "https://github.com/wesbos/freshbos",
+            "description": "Self-hosted invoicing and accounting software for Freshbooks refugees"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "liguobao",
+          "name": "李国宝",
+          "url": "https://github.com/liguobao",
+          "featuredRepo": {
+            "name": "liguobao/ds-harness-remote",
+            "url": "https://github.com/liguobao/ds-harness-remote",
+            "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek H…"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "jay23606",
+          "name": "Jay",
+          "url": "https://github.com/jay23606",
+          "featuredRepo": {
+            "name": "jay23606/Pivot",
+            "url": "https://github.com/jay23606/Pivot",
+            "description": "A local-first robotics IDE with LazyVim, MuJoCo, and live telemetry."
+          }
+        },
+        {
+          "rank": 21,
+          "username": "benawad",
+          "name": "Ben Awad",
+          "url": "https://github.com/benawad",
+          "featuredRepo": {
+            "name": "benawad/vsinder",
+            "url": "https://github.com/benawad/vsinder",
+            "description": "Dating App for VSCode"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "ctate",
+          "name": "Chris Tate",
+          "url": "https://github.com/ctate",
+          "featuredRepo": {
+            "name": "ctate/3d-model-generator",
+            "url": "https://github.com/ctate/3d-model-generator",
+            "description": "Generate 3D models with AI"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "sx4im",
+          "name": "Saim Shafique",
+          "url": "https://github.com/sx4im",
+          "featuredRepo": {
+            "name": "sx4im/skillcheck",
+            "url": "https://github.com/sx4im/skillcheck",
+            "description": "Blind A/B testing for AI agent skills. Benchmark SKILL.md, AGENTS.md, CLAUDE.md and Cursor rules. Compare pass rates with 95% confidence …"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "eduwxyz",
+          "name": "Eduardo Machado",
+          "url": "https://github.com/eduwxyz",
+          "featuredRepo": {
+            "name": "eduwxyz/tucano",
+            "url": "https://github.com/eduwxyz/tucano",
+            "description": "Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on…"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "lfnovo",
+          "name": "Luis Novo",
+          "url": "https://github.com/lfnovo",
+          "featuredRepo": {
+            "name": "lfnovo/open-notebook",
+            "url": "https://github.com/lfnovo/open-notebook",
+            "description": "An Open Source implementation of Notebook LM with more flexibility and features"
+          }
+        }
+      ]
+    }
+  ],
+  "best": [
+    {
+      "kind": "developer",
+      "key": "elie222",
+      "url": "https://github.com/elie222",
+      "bestRank": 11,
+      "scrapedAt": "2026-12-29T07:18:30.986Z",
+      "starsToday": null,
+      "featuredRepo": "elie222/rakazo"
+    }
+  ]
+}
