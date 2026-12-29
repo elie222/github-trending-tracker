@@ -134,6 +134,135 @@
           "starsLabel": "today"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-29T20:04:57.418Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "language": "Python",
+          "stars": 12774,
+          "forks": 1058,
+          "starsToday": 2028,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 30039,
+          "forks": 5293,
+          "starsToday": 2514,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+          "language": "Python",
+          "stars": 23627,
+          "forks": 3058,
+          "starsToday": 1223,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "thisnick/agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+          "language": "Rust",
+          "stars": 5050,
+          "forks": 2100,
+          "starsToday": 1875,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "shinyobjectz/raea",
+          "url": "https://github.com/shinyobjectz/raea",
+          "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "language": "TypeScript",
+          "stars": 7541,
+          "forks": 585,
+          "starsToday": 222,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+          "language": "Go",
+          "stars": 96578,
+          "forks": 11846,
+          "starsToday": 273,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "language": "Python",
+          "stars": 130064,
+          "forks": 11681,
+          "starsToday": 1682,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars": 360579,
+          "forks": 30518,
+          "starsToday": 1073,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+          "language": "Rust",
+          "stars": 132847,
+          "forks": 8144,
+          "starsToday": 528,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "HeyPuter/everything",
+          "url": "https://github.com/HeyPuter/everything",
+          "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+          "language": "JavaScript",
+          "stars": 17160,
+          "forks": 1664,
+          "starsToday": 865,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description": "The agent that grows with you",
+          "language": "Python",
+          "stars": 277393,
+          "forks": 63804,
+          "starsToday": 365,
+          "starsLabel": "today"
+        }
+      ]
     }
   ],
   "best": []
