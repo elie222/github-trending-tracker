@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "list": "repos",
+  "language": "typescript",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/typescript?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2026-12-30T06:43:11.782Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "shinyobjectz/raea",
+          "url": "https://github.com/shinyobjectz/raea",
+          "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "language": "TypeScript",
+          "stars": 8252,
+          "forks": 620,
+          "starsToday": 295,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "lusor-ai/lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "language": "TypeScript",
+          "stars": 3123,
+          "forks": 444,
+          "starsToday": 662,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "anhao/ai-pose-gallery-zh",
+          "url": "https://github.com/anhao/ai-pose-gallery-zh",
+          "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+          "language": "TypeScript",
+          "stars": 13146,
+          "forks": 3360,
+          "starsToday": 377,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "language": "TypeScript",
+          "stars": 4498,
+          "forks": 489,
+          "starsToday": 89,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "EthanYoQ/Pagekin",
+          "url": "https://github.com/EthanYoQ/Pagekin",
+          "description": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo.",
+          "language": "TypeScript",
+          "stars": 3980,
+          "forks": 455,
+          "starsToday": 128,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "Bennettxai/FounderOS",
+          "url": "https://github.com/Bennettxai/FounderOS",
+          "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+          "language": "TypeScript",
+          "stars": 2945,
+          "forks": 675,
+          "starsToday": 179,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 116525,
+          "forks": 11299,
+          "starsToday": 722,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "remotion-dev/remotion",
+          "url": "https://github.com/remotion-dev/remotion",
+          "description": "🎥 Make videos programmatically with React",
+          "language": "TypeScript",
+          "stars": 82391,
+          "forks": 7362,
+          "starsToday": 220,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "BytePioneer-AI/codex-host",
+          "url": "https://github.com/BytePioneer-AI/codex-host",
+          "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+          "language": "TypeScript",
+          "stars": 4682,
+          "forks": 500,
+          "starsToday": 77,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 28561,
+          "forks": 1844,
+          "starsToday": 409,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "tashfeenahmed/freellmapi",
+          "url": "https://github.com/tashfeenahmed/freellmapi",
+          "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+          "language": "TypeScript",
+          "stars": 70563,
+          "forks": 10961,
+          "starsToday": 393,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+          "language": "TypeScript",
+          "stars": 85650,
+          "forks": 10068,
+          "starsToday": 94,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "langfuse/langfuse",
+          "url": "https://github.com/langfuse/langfuse",
+          "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+          "language": "TypeScript",
+          "stars": 39202,
+          "forks": 4558,
+          "starsToday": 43,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 14,
+          "name": "tobi/qmd",
+          "url": "https://github.com/tobi/qmd",
+          "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local",
+          "language": "TypeScript",
+          "stars": 32417,
+          "forks": 2056,
+          "starsToday": 38,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 15,
+          "name": "agegr/pi-web",
+          "url": "https://github.com/agegr/pi-web",
+          "description": "Web UI for the pi coding agent",
+          "language": "TypeScript",
+          "stars": 9834,
+          "forks": 1485,
+          "starsToday": 88,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 16,
+          "name": "codeforreal1/compressO",
+          "url": "https://github.com/codeforreal1/compressO",
+          "description": "Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux.",
+          "language": "TypeScript",
+          "stars": 5239,
+          "forks": 412,
+          "starsToday": 12,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 17,
+          "name": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "language": "TypeScript",
+          "stars": 117455,
+          "forks": 19149,
+          "starsToday": 1526,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}
