@@ -211,6 +211,157 @@
           "starsLabel": "this week"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-30T19:40:01.055Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+          "language": "Python",
+          "stars": 24504,
+          "forks": 3158,
+          "starsToday": 7285,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "language": "Python",
+          "stars": 14631,
+          "forks": 1179,
+          "starsToday": 5225,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "language": "Python",
+          "stars": 15985,
+          "forks": 1487,
+          "starsToday": 8120,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+          "language": "Python",
+          "stars": 14922,
+          "forks": 1355,
+          "starsToday": 7007,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "language": "Python",
+          "stars": 176522,
+          "forks": 18235,
+          "starsToday": 8920,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "language": "Python",
+          "stars": 131173,
+          "forks": 11758,
+          "starsToday": 6938,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+          "language": "Python",
+          "stars": 89555,
+          "forks": 7216,
+          "starsToday": 3455,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "sergebulaev/linkedin-skills",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+          "language": "Python",
+          "stars": 9569,
+          "forks": 1229,
+          "starsToday": 2594,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "hacksider/Deep-Live-Cam",
+          "url": "https://github.com/hacksider/Deep-Live-Cam",
+          "description": "real time face swap and one-click video deepfake with only a single image",
+          "language": "Python",
+          "stars": 103518,
+          "forks": 14989,
+          "starsToday": 2906,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "anhao/ai-pose-gallery-zh",
+          "url": "https://github.com/anhao/ai-pose-gallery-zh",
+          "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+          "language": "TypeScript",
+          "stars": 13335,
+          "forks": 3390,
+          "starsToday": 2195,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "Gamer92000/echo-dot-assist",
+          "url": "https://github.com/Gamer92000/echo-dot-assist",
+          "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+          "language": "C",
+          "stars": 4663,
+          "forks": 418,
+          "starsToday": 1641,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 31833,
+          "forks": 5589,
+          "starsToday": 7201,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 16294,
+          "forks": 1048,
+          "starsToday": 5743,
+          "starsLabel": "this week"
+        }
+      ]
     }
   ],
   "best": []

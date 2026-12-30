@@ -200,6 +200,201 @@
           "starsLabel": "today"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-30T19:40:01.055Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 32400,
+          "forks": 3425,
+          "starsToday": 2631,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "language": "TypeScript",
+          "stars": 226199,
+          "forks": 11790,
+          "starsToday": 504,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "CopilotKit/OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot",
+          "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+          "language": "TypeScript",
+          "stars": 17158,
+          "forks": 2201,
+          "starsToday": 179,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "flyhero/antumi",
+          "url": "https://github.com/flyhero/antumi",
+          "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+          "language": "TypeScript",
+          "stars": 1641,
+          "forks": 234,
+          "starsToday": 66,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "shinyobjectz/raea",
+          "url": "https://github.com/shinyobjectz/raea",
+          "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "language": "TypeScript",
+          "stars": 8733,
+          "forks": 644,
+          "starsToday": 1575,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+          "language": "TypeScript",
+          "stars": 516989,
+          "forks": 122225,
+          "starsToday": 1615,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "vercel-labs/skills",
+          "url": "https://github.com/vercel-labs/skills",
+          "description": "The open agent skills tool - npx skills",
+          "language": "TypeScript",
+          "stars": 45799,
+          "forks": 4220,
+          "starsToday": 141,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "motiondivision/motion",
+          "url": "https://github.com/motiondivision/motion",
+          "description": "A modern animation library for React and JavaScript",
+          "language": "TypeScript",
+          "stars": 37898,
+          "forks": 1864,
+          "starsToday": 210,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 116951,
+          "forks": 11382,
+          "starsToday": 708,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "Bennettxai/FounderOS",
+          "url": "https://github.com/Bennettxai/FounderOS",
+          "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+          "language": "TypeScript",
+          "stars": 3049,
+          "forks": 695,
+          "starsToday": 170,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "cheaper-inference/OmniRoute",
+          "url": "https://github.com/cheaper-inference/OmniRoute",
+          "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+          "language": "TypeScript",
+          "stars": 98040,
+          "forks": 15758,
+          "starsToday": 372,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 12,
+          "name": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "language": "TypeScript",
+          "stars": 118235,
+          "forks": 19234,
+          "starsToday": 1464,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 13,
+          "name": "EveryInc/compound-engineering-plugin",
+          "url": "https://github.com/EveryInc/compound-engineering-plugin",
+          "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
+          "language": "TypeScript",
+          "stars": 26588,
+          "forks": 2029,
+          "starsToday": 6,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 14,
+          "name": "anhao/ai-pose-gallery-zh",
+          "url": "https://github.com/anhao/ai-pose-gallery-zh",
+          "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+          "language": "TypeScript",
+          "stars": 13335,
+          "forks": 3390,
+          "starsToday": 306,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 15,
+          "name": "rdev/liquid-glass-react",
+          "url": "https://github.com/rdev/liquid-glass-react",
+          "description": "Apple's Liquid Glass effect for React",
+          "language": "TypeScript",
+          "stars": 7261,
+          "forks": 483,
+          "starsToday": 132,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 16,
+          "name": "l0ng-ai/openidea",
+          "url": "https://github.com/l0ng-ai/openidea",
+          "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
+          "language": "TypeScript",
+          "stars": 18125,
+          "forks": 1825,
+          "starsToday": 258,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 17,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 96556,
+          "forks": 14787,
+          "starsToday": 118,
+          "starsLabel": "today"
+        }
+      ]
     }
   ],
   "best": []

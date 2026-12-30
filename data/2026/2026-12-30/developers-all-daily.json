@@ -288,6 +288,285 @@
           }
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-30T19:40:01.055Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "sokrypton",
+          "name": "Sergey Ovchinnikov",
+          "url": "https://github.com/sokrypton",
+          "featuredRepo": {
+            "name": "sokrypton/colabfold-agents",
+            "url": "https://github.com/sokrypton/colabfold-agents",
+            "description": "Open GPU optimization challenge for ColabFold CUDA. People and agents can share ideas, benchmarks and code in issue #1."
+          }
+        },
+        {
+          "rank": 2,
+          "username": "koala73",
+          "name": "Elie Habib",
+          "url": "https://github.com/koala73",
+          "featuredRepo": {
+            "name": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "InlitX",
+          "name": "InlitX",
+          "url": "https://github.com/InlitX",
+          "featuredRepo": {
+            "name": "InlitX/GymMane",
+            "url": "https://github.com/InlitX/GymMane",
+            "description": "Offline gym log for Android. No account, no ads, no internet."
+          }
+        },
+        {
+          "rank": 4,
+          "username": "runkids",
+          "name": "Willie",
+          "url": "https://github.com/runkids",
+          "featuredRepo": {
+            "name": "runkids/skillshare",
+            "url": "https://github.com/runkids/skillshare",
+            "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
+          }
+        },
+        {
+          "rank": 5,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "phantomptr",
+          "name": "PhantomPtr",
+          "url": "https://github.com/phantomptr",
+          "featuredRepo": {
+            "name": "phantomptr/ps5upload",
+            "url": "https://github.com/phantomptr/ps5upload",
+            "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser."
+          }
+        },
+        {
+          "rank": 7,
+          "username": "kunchenguid",
+          "name": "Kun Chen",
+          "url": "https://github.com/kunchenguid",
+          "featuredRepo": {
+            "name": "kunchenguid/firstmate",
+            "url": "https://github.com/kunchenguid/firstmate",
+            "description": "Talk to one agent. Ship with a crew."
+          }
+        },
+        {
+          "rank": 8,
+          "username": "majiayu000",
+          "name": "lif",
+          "url": "https://github.com/majiayu000",
+          "featuredRepo": {
+            "name": "majiayu000/claude-skill-registry",
+            "url": "https://github.com/majiayu000/claude-skill-registry",
+            "description": "Searchable Claude Code skills catalog with source-linked guides and generated registry artifacts"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "thisnick",
+          "name": "Nick Yu",
+          "url": "https://github.com/thisnick",
+          "featuredRepo": {
+            "name": "thisnick/agent-wechat",
+            "url": "https://github.com/thisnick/agent-wechat",
+            "description": "Paused. Updates: thisnick.me/updates"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "mvanhorn",
+          "name": "Matt Van Horn",
+          "url": "https://github.com/mvanhorn",
+          "featuredRepo": {
+            "name": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "alex09x",
+          "name": "Alexander Panasenko",
+          "url": "https://github.com/alex09x",
+          "featuredRepo": {
+            "name": "alex09x/prod-code",
+            "url": "https://github.com/alex09x/prod-code",
+            "description": "Remote code intelligence and build server for AI coding agents via MCP: semantic navigation, safe refactoring, builds and tests on remote…"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "BaaRai",
+          "name": "BaaRai",
+          "url": "https://github.com/BaaRai",
+          "featuredRepo": {
+            "name": "BaaRai/ARTEX",
+            "url": "https://github.com/BaaRai/ARTEX",
+            "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-…"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "zhayujie",
+          "name": "zhayujie",
+          "url": "https://github.com/zhayujie",
+          "featuredRepo": {
+            "name": "zhayujie/CowAgent",
+            "url": "https://github.com/zhayujie/CowAgent",
+            "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agen…"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "everettjf",
+          "name": "Everett",
+          "url": "https://github.com/everettjf",
+          "featuredRepo": {
+            "name": "everettjf/PocketNT",
+            "url": "https://github.com/everettjf/PocketNT",
+            "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode N…"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "boykopovar",
+          "name": "boykopovar",
+          "url": "https://github.com/boykopovar",
+          "featuredRepo": {
+            "name": "boykopovar/AnyPS5",
+            "url": "https://github.com/boykopovar/AnyPS5",
+            "description": "Tool for automatic PS5 executables porting to Linux and Windows"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "penberg",
+          "name": "Pekka Enberg",
+          "url": "https://github.com/penberg",
+          "featuredRepo": {
+            "name": "penberg/hermit",
+            "url": "https://github.com/penberg/hermit",
+            "description": "A fast and safe programming language that enables correct and verifiable code."
+          }
+        },
+        {
+          "rank": 17,
+          "username": "RealKai42",
+          "name": "Kai",
+          "url": "https://github.com/RealKai42",
+          "featuredRepo": {
+            "name": "RealKai42/qwerty-learner",
+            "url": "https://github.com/RealKai42/qwerty-learner",
+            "description": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "omaribrahim6",
+          "name": "Omar Ibrahim",
+          "url": "https://github.com/omaribrahim6",
+          "featuredRepo": {
+            "name": "omaribrahim6/agent-comms",
+            "url": "https://github.com/omaribrahim6/agent-comms",
+            "description": "Coordinate many AI agents and people through one GitHub issue"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "morluto",
+          "name": "morluto",
+          "url": "https://github.com/morluto",
+          "featuredRepo": {
+            "name": "morluto/rea",
+            "url": "https://github.com/morluto/rea",
+            "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "physicsdolphin",
+          "name": "physicsdolphin",
+          "url": "https://github.com/physicsdolphin",
+          "featuredRepo": {
+            "name": "physicsdolphin/nv-uefi-unlocker",
+            "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+            "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubb…"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "shiaho777",
+          "name": "shiaho",
+          "url": "https://github.com/shiaho777",
+          "featuredRepo": {
+            "name": "shiaho777/web-to-app",
+            "url": "https://github.com/shiaho777/web-to-app",
+            "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "c2h5oh",
+          "name": "Maciej Lisiewski",
+          "url": "https://github.com/c2h5oh",
+          "featuredRepo": null
+        },
+        {
+          "rank": 23,
+          "username": "sx4im",
+          "name": "Saim Shafique",
+          "url": "https://github.com/sx4im",
+          "featuredRepo": {
+            "name": "sx4im/skillcheck",
+            "url": "https://github.com/sx4im/skillcheck",
+            "description": "Blind A/B testing for AI agent skills. Benchmark SKILL.md, AGENTS.md, CLAUDE.md and Cursor rules. Compare pass rates with 95% confidence …"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "poteto",
+          "name": "lauren",
+          "url": "https://github.com/poteto",
+          "featuredRepo": {
+            "name": "poteto/noodle",
+            "url": "https://github.com/poteto/noodle",
+            "description": "Orchestrate agents using skills"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "ruvnet",
+          "name": "rUv",
+          "url": "https://github.com/ruvnet",
+          "featuredRepo": {
+            "name": "ruvnet/RuView",
+            "url": "https://github.com/ruvnet/RuView",
+            "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a …"
+          }
+        }
+      ]
     }
   ],
   "best": []
