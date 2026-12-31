@@ -200,6 +200,179 @@
           "starsLabel": "this week"
         }
       ]
+    },
+    {
+      "scrapedAt": "2026-12-31T19:56:43.021Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/typescript?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "anhao/ai-pose-gallery-zh",
+          "url": "https://github.com/anhao/ai-pose-gallery-zh",
+          "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+          "language": "TypeScript",
+          "stars": 13694,
+          "forks": 3442,
+          "starsToday": 2377,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 2,
+          "name": "shinyobjectz/raea",
+          "url": "https://github.com/shinyobjectz/raea",
+          "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "language": "TypeScript",
+          "stars": 9364,
+          "forks": 681,
+          "starsToday": 2202,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 3,
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 16867,
+          "forks": 1089,
+          "starsToday": 5078,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 4,
+          "name": "anthropics/claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "description": null,
+          "language": "TypeScript",
+          "stars": 11328,
+          "forks": 2453,
+          "starsToday": 920,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 5,
+          "name": "cheaper-inference/OmniRoute",
+          "url": "https://github.com/cheaper-inference/OmniRoute",
+          "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+          "language": "TypeScript",
+          "stars": 98394,
+          "forks": 15802,
+          "starsToday": 2275,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 6,
+          "name": "ccch1mneyyy/dsh-TUI",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+          "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+          "language": "TypeScript",
+          "stars": 9998,
+          "forks": 495,
+          "starsToday": 691,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 7,
+          "name": "nab138/iloader",
+          "url": "https://github.com/nab138/iloader",
+          "description": "User friendly sideloader",
+          "language": "TypeScript",
+          "stars": 6550,
+          "forks": 513,
+          "starsToday": 342,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 8,
+          "name": "Bennettxai/FounderOS",
+          "url": "https://github.com/Bennettxai/FounderOS",
+          "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+          "language": "TypeScript",
+          "stars": 3236,
+          "forks": 733,
+          "starsToday": 830,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 9,
+          "name": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "language": "TypeScript",
+          "stars": 119385,
+          "forks": 19403,
+          "starsToday": 8903,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 10,
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 117572,
+          "forks": 11501,
+          "starsToday": 4309,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 11,
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 228137,
+          "forks": 14922,
+          "starsToday": 18603,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 12,
+          "name": "agegr/pi-web",
+          "url": "https://github.com/agegr/pi-web",
+          "description": "Web UI for the pi coding agent",
+          "language": "TypeScript",
+          "stars": 9938,
+          "forks": 1496,
+          "starsToday": 1098,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 13,
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 33873,
+          "forks": 3611,
+          "starsToday": 6169,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 14,
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 29099,
+          "forks": 1876,
+          "starsToday": 3899,
+          "starsLabel": "this week"
+        },
+        {
+          "rank": 15,
+          "name": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+          "language": "TypeScript",
+          "stars": 130895,
+          "forks": 17076,
+          "starsToday": 1979,
+          "starsLabel": "this week"
+        }
+      ]
     }
   ],
   "best": []
