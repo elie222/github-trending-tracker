@@ -284,6 +284,285 @@
           }
         }
       ]
+    },
+    {
+      "scrapedAt": "2027-01-01T19:57:40.220Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "ruvnet",
+          "name": "rUv",
+          "url": "https://github.com/ruvnet",
+          "featuredRepo": {
+            "name": "ruvnet/ruflo",
+            "url": "https://github.com/ruvnet/ruflo",
+            "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI system…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "thelegendtubaguy",
+          "name": "TheLegendTubaGuy",
+          "url": "https://github.com/thelegendtubaguy",
+          "featuredRepo": {
+            "name": "thelegendtubaguy/Valve-Oil",
+            "url": "https://github.com/thelegendtubaguy/Valve-Oil",
+            "description": "Valve Oil keeps the printers running"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "MervinPraison",
+          "name": "Mervin Praison",
+          "url": "https://github.com/MervinPraison",
+          "featuredRepo": {
+            "name": "MervinPraison/PraisonAI",
+            "url": "https://github.com/MervinPraison/PraisonAI",
+            "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or full…"
+          }
+        },
+        {
+          "rank": 4,
+          "username": "DeanChensj",
+          "name": "Shangjie Chen",
+          "url": "https://github.com/DeanChensj",
+          "featuredRepo": {
+            "name": "DeanChensj/jiangshan-map",
+            "url": "https://github.com/DeanChensj/jiangshan-map",
+            "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "raullenchai",
+          "name": "Raullen Chai",
+          "url": "https://github.com/raullenchai",
+          "featuredRepo": {
+            "name": "raullenchai/esp32-thinks",
+            "url": "https://github.com/raullenchai/esp32-thinks",
+            "description": "A multi-model Muse: personal AI voice assistant on ESP32 - wake word or knob, any OpenAI-compatible brain (STT/chat/TTS mix-and-match), s…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "alex09x",
+          "name": "Alexander Panasenko",
+          "url": "https://github.com/alex09x",
+          "featuredRepo": {
+            "name": "alex09x/prod-code",
+            "url": "https://github.com/alex09x/prod-code",
+            "description": "Remote code intelligence and build server for AI coding agents via MCP: semantic navigation, safe refactoring, builds and tests on remote…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "everettjf",
+          "name": "Everett",
+          "url": "https://github.com/everettjf",
+          "featuredRepo": {
+            "name": "everettjf/PocketNT",
+            "url": "https://github.com/everettjf/PocketNT",
+            "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode N…"
+          }
+        },
+        {
+          "rank": 9,
+          "username": "zhayujie",
+          "name": "zhayujie",
+          "url": "https://github.com/zhayujie",
+          "featuredRepo": {
+            "name": "zhayujie/CowAgent",
+            "url": "https://github.com/zhayujie/CowAgent",
+            "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agen…"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "koala73",
+          "name": "Elie Habib",
+          "url": "https://github.com/koala73",
+          "featuredRepo": {
+            "name": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "physicsdolphin",
+          "name": "physicsdolphin",
+          "url": "https://github.com/physicsdolphin",
+          "featuredRepo": {
+            "name": "physicsdolphin/nv-uefi-unlocker",
+            "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+            "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubb…"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "martinfrancois",
+          "name": "François Martin",
+          "url": "https://github.com/martinfrancois",
+          "featuredRepo": {
+            "name": "martinfrancois/outlook-to-imap",
+            "url": "https://github.com/martinfrancois/outlook-to-imap",
+            "description": "Copies mail from Outlook.com and Hotmail folders into any IMAP server through Microsoft Graph. Not affiliated with Microsoft."
+          }
+        },
+        {
+          "rank": 13,
+          "username": "BaaRai",
+          "name": "BaaRai",
+          "url": "https://github.com/BaaRai",
+          "featuredRepo": {
+            "name": "BaaRai/ARTEX",
+            "url": "https://github.com/BaaRai/ARTEX",
+            "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes."
+          }
+        },
+        {
+          "rank": 14,
+          "username": "kunchenguid",
+          "name": "Kun Chen",
+          "url": "https://github.com/kunchenguid",
+          "featuredRepo": {
+            "name": "kunchenguid/firstmate",
+            "url": "https://github.com/kunchenguid/firstmate",
+            "description": "Talk to one agent. Ship with a crew."
+          }
+        },
+        {
+          "rank": 15,
+          "username": "runkids",
+          "name": "Willie",
+          "url": "https://github.com/runkids",
+          "featuredRepo": {
+            "name": "runkids/skillshare",
+            "url": "https://github.com/runkids/skillshare",
+            "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
+          }
+        },
+        {
+          "rank": 16,
+          "username": "tc-mb",
+          "name": "tc-mb",
+          "url": "https://github.com/tc-mb",
+          "featuredRepo": {
+            "name": "tc-mb/llama.cpp-omni",
+            "url": "https://github.com/tc-mb/llama.cpp-omni",
+            "description": "Omni inference in C/C++"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "davsclaus",
+          "name": "Claus Ibsen",
+          "url": "https://github.com/davsclaus",
+          "featuredRepo": null
+        },
+        {
+          "rank": 19,
+          "username": "poteto",
+          "name": "lauren",
+          "url": "https://github.com/poteto",
+          "featuredRepo": {
+            "name": "poteto/noodle",
+            "url": "https://github.com/poteto/noodle",
+            "description": "Orchestrate agents using skills"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "Wei-Shaw",
+          "name": "Wesley Liddick",
+          "url": "https://github.com/Wei-Shaw",
+          "featuredRepo": {
+            "name": "Wei-Shaw/sub2api",
+            "url": "https://github.com/Wei-Shaw/sub2api",
+            "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "RealKai42",
+          "name": "Kai",
+          "url": "https://github.com/RealKai42",
+          "featuredRepo": {
+            "name": "RealKai42/qwerty-learner",
+            "url": "https://github.com/RealKai42/qwerty-learner",
+            "description": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "zhukunpenglinyutong",
+          "name": "朱昆鹏",
+          "url": "https://github.com/zhukunpenglinyutong",
+          "featuredRepo": {
+            "name": "zhukunpenglinyutong/jetbrains-cc-gui",
+            "url": "https://github.com/zhukunpenglinyutong/jetbrains-cc-gui",
+            "description": "Jetbrains Claude Code and Codex GUI Plugin"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "teng-lin",
+          "name": "Teng Lin",
+          "url": "https://github.com/teng-lin",
+          "featuredRepo": {
+            "name": "teng-lin/notebooklm-py",
+            "url": "https://github.com/teng-lin/notebooklm-py",
+            "description": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capa…"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "78",
+          "name": "Xiaoxia",
+          "url": "https://github.com/78",
+          "featuredRepo": {
+            "name": "78/xiaozhi-esp32",
+            "url": "https://github.com/78/xiaozhi-esp32",
+            "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (c…"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "tt-a1i",
+          "name": "tt-a1i",
+          "url": "https://github.com/tt-a1i",
+          "featuredRepo": {
+            "name": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video an…"
+          }
+        }
+      ]
     }
   ],
   "best": []

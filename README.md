@@ -32,14 +32,14 @@ UTC day **2027-01-01**.
 
 | List | Result |
 | --- | --- |
-| TypeScript developers (daily) | **#18** elie222 · elie222/rakazo |
+| TypeScript developers (daily) | **#7** elie222 · elie222/rakazo |
 | all languages developers (daily) | not listed |
 | TypeScript repositories (daily) | not listed |
 | all languages repositories (daily) | not listed |
 
 | Name | List | Days listed | Days #1 | Days top 10 | Best | Current on-list streak | Longest on-list streak | Current #1 streak | Longest #1 streak |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
-| elie222 | TypeScript developers (daily) | 459 | 79 | 341 | #1 | 15 days (2026-12-18 – 2027-01-01) | 54 days (2026-09-27 – 2026-11-19) | 0 days | 8 days (2025-07-08 – 2025-07-15) |
+| elie222 | TypeScript developers (daily) | 459 | 79 | 342 | #1 | 15 days (2026-12-18 – 2027-01-01) | 54 days (2026-09-27 – 2026-11-19) | 0 days | 8 days (2025-07-08 – 2025-07-15) |
 | elie222 | all languages developers (daily) | 208 | 29 | 127 | #1 | 0 days | 10 days (2026-11-09 – 2026-11-18) | 0 days | 4 days (2026-12-21 – 2026-12-24) |
 | elie222/inbox-zero | TypeScript repositories (daily) | 24 | 3 | 17 | #1 | 0 days | 4 days (2025-04-03 – 2025-04-06) | 0 days | 2 days (2025-04-04 – 2025-04-05) |
 | elie222/inbox-zero | all languages repositories (daily) | 6 | 0 | 5 | #2 | 0 days | 3 days (2025-04-03 – 2025-04-05) | 0 days | 0 days |
