@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "list": "developers",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending/developers?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2027-01-01T07:07:44.241Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "koala73",
+          "name": "Elie Habib",
+          "url": "https://github.com/koala73",
+          "featuredRepo": {
+            "name": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "MervinPraison",
+          "name": "Mervin Praison",
+          "url": "https://github.com/MervinPraison",
+          "featuredRepo": {
+            "name": "MervinPraison/PraisonAI",
+            "url": "https://github.com/MervinPraison/PraisonAI",
+            "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or full…"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "MuncleUscles",
+          "name": "Edgars Nemše",
+          "url": "https://github.com/MuncleUscles",
+          "featuredRepo": {
+            "name": "MuncleUscles/verified-ethereum",
+            "url": "https://github.com/MuncleUscles/verified-ethereum",
+            "description": "Formal conformance proofs for Ethereum’s post-quantum cryptographic infrastructure. An open research track on pnp.fun."
+          }
+        },
+        {
+          "rank": 4,
+          "username": "ruvnet",
+          "name": "rUv",
+          "url": "https://github.com/ruvnet",
+          "featuredRepo": {
+            "name": "ruvnet/RuView",
+            "url": "https://github.com/ruvnet/RuView",
+            "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a …"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "martian56",
+          "name": "Martian",
+          "url": "https://github.com/martian56",
+          "featuredRepo": {
+            "name": "martian56/redcell",
+            "url": "https://github.com/martian56/redcell",
+            "description": "AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the report. LangGraph pla…"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "runkids",
+          "name": "Willie",
+          "url": "https://github.com/runkids",
+          "featuredRepo": {
+            "name": "runkids/skillshare",
+            "url": "https://github.com/runkids/skillshare",
+            "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
+          }
+        },
+        {
+          "rank": 7,
+          "username": "zhayujie",
+          "name": "zhayujie",
+          "url": "https://github.com/zhayujie",
+          "featuredRepo": {
+            "name": "zhayujie/CowAgent",
+            "url": "https://github.com/zhayujie/CowAgent",
+            "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agen…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "InlitX",
+          "name": "InlitX",
+          "url": "https://github.com/InlitX",
+          "featuredRepo": {
+            "name": "InlitX/GymMane",
+            "url": "https://github.com/InlitX/GymMane",
+            "description": "Offline gym log for Android. No account, no ads, no internet."
+          }
+        },
+        {
+          "rank": 9,
+          "username": "c2h5oh",
+          "name": "Maciej Lisiewski",
+          "url": "https://github.com/c2h5oh",
+          "featuredRepo": null
+        },
+        {
+          "rank": 10,
+          "username": "max-sixty",
+          "name": "Maximilian Roos",
+          "url": "https://github.com/max-sixty",
+          "featuredRepo": {
+            "name": "max-sixty/worktrunk",
+            "url": "https://github.com/max-sixty/worktrunk",
+            "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "zerx-lab",
+          "name": "zerx-lab",
+          "url": "https://github.com/zerx-lab",
+          "featuredRepo": {
+            "name": "zerx-lab/FluxDown",
+            "url": "https://github.com/zerx-lab/FluxDown",
+            "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "everettjf",
+          "name": "Everett",
+          "url": "https://github.com/everettjf",
+          "featuredRepo": {
+            "name": "everettjf/PocketNT",
+            "url": "https://github.com/everettjf/PocketNT",
+            "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode N…"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "zhukunpenglinyutong",
+          "name": "朱昆鹏",
+          "url": "https://github.com/zhukunpenglinyutong",
+          "featuredRepo": {
+            "name": "zhukunpenglinyutong/jetbrains-cc-gui",
+            "url": "https://github.com/zhukunpenglinyutong/jetbrains-cc-gui",
+            "description": "Jetbrains Claude Code and Codex GUI Plugin"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "RealKai42",
+          "name": "Kai",
+          "url": "https://github.com/RealKai42",
+          "featuredRepo": {
+            "name": "RealKai42/qwerty-learner",
+            "url": "https://github.com/RealKai42/qwerty-learner",
+            "description": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "morluto",
+          "name": "morluto",
+          "url": "https://github.com/morluto",
+          "featuredRepo": {
+            "name": "morluto/rea",
+            "url": "https://github.com/morluto/rea",
+            "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "clubanderson",
+          "name": "Andy Anderson",
+          "url": "https://github.com/clubanderson",
+          "featuredRepo": {
+            "name": "clubanderson/clubTivi",
+            "url": "https://github.com/clubanderson/clubTivi",
+            "description": "Open-source cross-platform IPTV player with intelligent EPG mapping, multi-provider stream failover, and remote control support. Built wi…"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "kunchenguid",
+          "name": "Kun Chen",
+          "url": "https://github.com/kunchenguid",
+          "featuredRepo": {
+            "name": "kunchenguid/firstmate",
+            "url": "https://github.com/kunchenguid/firstmate",
+            "description": "Talk to one agent. Ship with a crew."
+          }
+        },
+        {
+          "rank": 18,
+          "username": "physicsdolphin",
+          "name": "physicsdolphin",
+          "url": "https://github.com/physicsdolphin",
+          "featuredRepo": {
+            "name": "physicsdolphin/nv-uefi-unlocker",
+            "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+            "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubb…"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "flaviomartil",
+          "name": "Flávio Martil",
+          "url": "https://github.com/flaviomartil",
+          "featuredRepo": {
+            "name": "flaviomartil/personal-pin",
+            "url": "https://github.com/flaviomartil/personal-pin",
+            "description": "Claude Code mod that pins Artifacts and Remote Control (/rc) to a designated account while keeping inference on the active session account."
+          }
+        },
+        {
+          "rank": 20,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "stefanpenner",
+          "name": "Stefan Penner",
+          "url": "https://github.com/stefanpenner",
+          "featuredRepo": {
+            "name": "stefanpenner/carnage",
+            "url": "https://github.com/stefanpenner/carnage",
+            "description": "Experimental: Rustlang \\w Fast Iteration"
+          }
+        },
+        {
+          "rank": 22,
+          "username": "krishhgg",
+          "name": "Krish Garg",
+          "url": "https://github.com/krishhgg",
+          "featuredRepo": {
+            "name": "krishhgg/Insomnia",
+            "url": "https://github.com/krishhgg/Insomnia",
+            "description": "A macOS menu bar app that safely keeps your MacBook awake with the lid closed, for timed agent sessions."
+          }
+        },
+        {
+          "rank": 23,
+          "username": "Wei-Shaw",
+          "name": "Wesley Liddick",
+          "url": "https://github.com/Wei-Shaw",
+          "featuredRepo": {
+            "name": "Wei-Shaw/sub2api",
+            "url": "https://github.com/Wei-Shaw/sub2api",
+            "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "DeanChensj",
+          "name": "Shangjie Chen",
+          "url": "https://github.com/DeanChensj",
+          "featuredRepo": {
+            "name": "DeanChensj/jiangshan-map",
+            "url": "https://github.com/DeanChensj/jiangshan-map",
+            "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-…"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "raullenchai",
+          "name": "Raullen Chai",
+          "url": "https://github.com/raullenchai",
+          "featuredRepo": {
+            "name": "raullenchai/esp32-thinks",
+            "url": "https://github.com/raullenchai/esp32-thinks",
+            "description": "A multi-model Muse: personal AI voice assistant on ESP32 - wake word or knob, any OpenAI-compatible brain (STT/chat/TTS mix-and-match), s…"
+          }
+        }
+      ]
+    }
+  ],
+  "best": []
+}

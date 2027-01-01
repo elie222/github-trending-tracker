@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "list": "repos",
+  "language": "all",
+  "period": "daily",
+  "pageUrl": "https://github.com/trending?since=daily",
+  "scrapes": [
+    {
+      "scrapedAt": "2027-01-01T07:07:44.241Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending?since=daily",
+      "entries": [
+        {
+          "rank": 1,
+          "name": "0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "language": "Python",
+          "stars": 16186,
+          "forks": 1312,
+          "starsToday": 1260,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 2,
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars": 363846,
+          "forks": 30770,
+          "starsToday": 1489,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 3,
+          "name": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "language": "TypeScript",
+          "stars": 56109,
+          "forks": 6624,
+          "starsToday": 207,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 4,
+          "name": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+          "language": "Python",
+          "stars": 90764,
+          "forks": 7285,
+          "starsToday": 968,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 5,
+          "name": "soxoj/maigret",
+          "url": "https://github.com/soxoj/maigret",
+          "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+          "language": "Python",
+          "stars": 43131,
+          "forks": 3586,
+          "starsToday": 152,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 6,
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "language": "TypeScript",
+          "stars": 227593,
+          "forks": 11872,
+          "starsToday": 1189,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 7,
+          "name": "shinyobjectz/raea",
+          "url": "https://github.com/shinyobjectz/raea",
+          "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "language": "TypeScript",
+          "stars": 9851,
+          "forks": 703,
+          "starsToday": 318,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 8,
+          "name": "hatchet-dev/hatchet",
+          "url": "https://github.com/hatchet-dev/hatchet",
+          "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+          "language": "Go",
+          "stars": 8846,
+          "forks": 603,
+          "starsToday": 35,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 9,
+          "name": "bytedance/deer-flow",
+          "url": "https://github.com/bytedance/deer-flow",
+          "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+          "language": "Python",
+          "stars": 88420,
+          "forks": 12668,
+          "starsToday": 376,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 10,
+          "name": "physicsdolphin/nv-uefi-unlocker",
+          "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+          "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+          "language": "Rust",
+          "stars": 8099,
+          "forks": 567,
+          "starsToday": 1774,
+          "starsLabel": "today"
+        },
+        {
+          "rank": 11,
+          "name": "OpenBMB/MiniCPM-o",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "description": "See, listen, and speak while thinking and acting.",
+          "language": "Python",
+          "stars": 28139,
+          "forks": 2215,
+          "starsToday": 213,
+          "starsLabel": "today"
+        }
+      ]
+    }
+  ],
+  "best": []
+}

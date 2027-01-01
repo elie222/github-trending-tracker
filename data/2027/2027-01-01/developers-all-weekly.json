@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "list": "developers",
+  "language": "all",
+  "period": "weekly",
+  "pageUrl": "https://github.com/trending/developers?since=weekly",
+  "scrapes": [
+    {
+      "scrapedAt": "2027-01-01T07:07:44.241Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers?since=weekly",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "DenisSergeevitch",
+          "name": "Denis Shiryaev",
+          "url": "https://github.com/DenisSergeevitch",
+          "featuredRepo": {
+            "name": "DenisSergeevitch/ex-ussr-kinship-research",
+            "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+            "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records acro…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "alex09x",
+          "name": "Alexander Panasenko",
+          "url": "https://github.com/alex09x",
+          "featuredRepo": {
+            "name": "alex09x/prod-code",
+            "url": "https://github.com/alex09x/prod-code",
+            "description": "Remote code intelligence and build server for AI coding agents via MCP: semantic navigation, safe refactoring, builds and tests on remote…"
+          }
+        },
+        {
+          "rank": 3,
+          "username": "kalil0321",
+          "name": "kalil0321",
+          "url": "https://github.com/kalil0321",
+          "featuredRepo": {
+            "name": "kalil0321/reverse-api-engineer",
+            "url": "https://github.com/kalil0321/reverse-api-engineer",
+            "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+          }
+        },
+        {
+          "rank": 4,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 5,
+          "username": "kixelated",
+          "name": "Luke Curley",
+          "url": "https://github.com/kixelated",
+          "featuredRepo": {
+            "name": "kixelated/mp4-atom",
+            "url": "https://github.com/kixelated/mp4-atom",
+            "description": "A Rust MP4/ISOBMFF encoder and decoder"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "BaaRai",
+          "name": "BaaRai",
+          "url": "https://github.com/BaaRai",
+          "featuredRepo": {
+            "name": "BaaRai/ARTEX",
+            "url": "https://github.com/BaaRai/ARTEX",
+            "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "majiayu000",
+          "name": "lif",
+          "url": "https://github.com/majiayu000",
+          "featuredRepo": {
+            "name": "majiayu000/awesome-grok-bot",
+            "url": "https://github.com/majiayu000/awesome-grok-bot",
+            "description": "Searchable catalog of Grok Bot share pages, with curated collections, field cases, and bilingual guides."
+          }
+        },
+        {
+          "rank": 8,
+          "username": "nwparker",
+          "name": "Neil",
+          "url": "https://github.com/nwparker",
+          "featuredRepo": {
+            "name": "nwparker/awesome-ai-dev-tools",
+            "url": "https://github.com/nwparker/awesome-ai-dev-tools",
+            "description": "A curated list of powerful and innovative AI-powered development tools, including code editors, plugins, and productivity enhancers."
+          }
+        },
+        {
+          "rank": 9,
+          "username": "mertkayacs",
+          "name": "Mert Kaya",
+          "url": "https://github.com/mertkayacs",
+          "featuredRepo": {
+            "name": "mertkayacs/jevalt",
+            "url": "https://github.com/mertkayacs/jevalt",
+            "description": "Three 4B decision models for English, Turkish and German, with per-option probabilities, GGUF builds and the Jev API."
+          }
+        },
+        {
+          "rank": 10,
+          "username": "max-sixty",
+          "name": "Maximilian Roos",
+          "url": "https://github.com/max-sixty",
+          "featuredRepo": {
+            "name": "max-sixty/worktrunk",
+            "url": "https://github.com/max-sixty/worktrunk",
+            "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "dipankar",
+          "name": "Dipankar Sarkar",
+          "url": "https://github.com/dipankar",
+          "featuredRepo": null
+        },
+        {
+          "rank": 12,
+          "username": "MervinPraison",
+          "name": "Mervin Praison",
+          "url": "https://github.com/MervinPraison",
+          "featuredRepo": {
+            "name": "MervinPraison/PraisonAI",
+            "url": "https://github.com/MervinPraison/PraisonAI",
+            "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or full…"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "phantomptr",
+          "name": "PhantomPtr",
+          "url": "https://github.com/phantomptr",
+          "featuredRepo": {
+            "name": "phantomptr/ps5upload",
+            "url": "https://github.com/phantomptr/ps5upload",
+            "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser."
+          }
+        },
+        {
+          "rank": 14,
+          "username": "frostney",
+          "name": "Johannes Stein",
+          "url": "https://github.com/frostney",
+          "featuredRepo": {
+            "name": "frostney/GocciaScript",
+            "url": "https://github.com/frostney/GocciaScript",
+            "description": "An ECMAScript engine for embedding, with sensible defaults that are easy to customize: host-set capabilities and limits, a Vitest-compati…"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "KanishJebaMathewM",
+          "name": "Kanish Jeba Mathew M",
+          "url": "https://github.com/KanishJebaMathewM",
+          "featuredRepo": {
+            "name": "KanishJebaMathewM/DSA_Studio",
+            "url": "https://github.com/KanishJebaMathewM/DSA_Studio",
+            "description": "DSA Studio is a roadmap-driven practice tracker designed to help you upskill in Data Structures and Algorithms from scratch"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "ccch1mneyyy",
+          "name": "Chimney",
+          "url": "https://github.com/ccch1mneyyy",
+          "featuredRepo": {
+            "name": "ccch1mneyyy/dsh-Go",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+          }
+        },
+        {
+          "rank": 17,
+          "username": "physicsdolphin",
+          "name": "physicsdolphin",
+          "url": "https://github.com/physicsdolphin",
+          "featuredRepo": {
+            "name": "physicsdolphin/nv-uefi-unlocker",
+            "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+            "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubb…"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "yetone",
+          "name": "yetone",
+          "url": "https://github.com/yetone",
+          "featuredRepo": {
+            "name": "yetone/magpie",
+            "url": "https://github.com/yetone/magpie",
+            "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Cod…"
+          }
+        },
+        {
+          "rank": 19,
+          "username": "777genius",
+          "name": "iliya",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Ask your leads for results. Fre…"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "Shubhamsaboo",
+          "name": "Shubham Saboo",
+          "url": "https://github.com/Shubhamsaboo",
+          "featuredRepo": {
+            "name": "Shubhamsaboo/awesome-llm-apps",
+            "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+            "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
+          }
+        },
+        {
+          "rank": 21,
+          "username": "Koimsurai",
+          "name": "Koimsurai",
+          "url": "https://github.com/Koimsurai",
+          "featuredRepo": {
+            "name": "Koimsurai/Arke",
+            "url": "https://github.com/Koimsurai/Arke",
+            "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI."
+          }
+        },
+        {
+          "rank": 22,
+          "username": "chenhg5",
+          "name": "cg33",
+          "url": "https://github.com/chenhg5",
+          "featuredRepo": {
+            "name": "chenhg5/linker",
+            "url": "https://github.com/chenhg5/linker",
+            "description": "An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app and per-site routing, a JSON CLI, local API, MCP suppo…"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "avenoxai",
+          "name": "Avenox",
+          "url": "https://github.com/avenoxai",
+          "featuredRepo": {
+            "name": "avenoxai/avenoxbeyin",
+            "url": "https://github.com/avenoxai/avenoxbeyin",
+            "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "zhayujie",
+          "name": "zhayujie",
+          "url": "https://github.com/zhayujie",
+          "featuredRepo": {
+            "name": "zhayujie/CowAgent",
+            "url": "https://github.com/zhayujie/CowAgent",
+            "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agen…"
+          }
+        },
+        {
+          "rank": 25,
+          "username": "artokun",
+          "name": "Arthur R Longbottom",
+          "url": "https://github.com/artokun",
+          "featuredRepo": {
+            "name": "artokun/comfyui-mcp",
+            "url": "https://github.com/artokun/comfyui-mcp",
+            "description": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs w…"
+          }
+        }
+      ]
+    }
+  ],
+  "best": []
+}
