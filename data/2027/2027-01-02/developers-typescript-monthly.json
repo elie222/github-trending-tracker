@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "list": "developers",
+  "language": "typescript",
+  "period": "monthly",
+  "pageUrl": "https://github.com/trending/developers/typescript?since=monthly",
+  "scrapes": [
+    {
+      "scrapedAt": "2027-01-02T06:38:56.502Z",
+      "scrapedAtPrecision": "instant",
+      "source": "live",
+      "sourceUrl": "https://github.com/trending/developers/typescript?since=monthly",
+      "entries": [
+        {
+          "rank": 1,
+          "username": "deepcoldy",
+          "name": "DeepCold",
+          "url": "https://github.com/deepcoldy",
+          "featuredRepo": {
+            "name": "deepcoldy/botmux",
+            "url": "https://github.com/deepcoldy/botmux",
+            "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
+          }
+        },
+        {
+          "rank": 2,
+          "username": "mantrakp04",
+          "name": "Mantra",
+          "url": "https://github.com/mantrakp04",
+          "featuredRepo": {
+            "name": "mantrakp04/kin",
+            "url": "https://github.com/mantrakp04/kin",
+            "description": "Kin: the Contacts app, rebuilt. Stop being a shitty friend."
+          }
+        },
+        {
+          "rank": 3,
+          "username": "phantomptr",
+          "name": "PhantomPtr",
+          "url": "https://github.com/phantomptr",
+          "featuredRepo": {
+            "name": "phantomptr/ps5upload",
+            "url": "https://github.com/phantomptr/ps5upload",
+            "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser."
+          }
+        },
+        {
+          "rank": 4,
+          "username": "code-yeongyu",
+          "name": "YeonGyu-Kim",
+          "url": "https://github.com/code-yeongyu",
+          "featuredRepo": {
+            "name": "code-yeongyu/oh-my-openagent",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent",
+            "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+          }
+        },
+        {
+          "rank": 5,
+          "username": "RealKai42",
+          "name": "Kai",
+          "url": "https://github.com/RealKai42",
+          "featuredRepo": {
+            "name": "RealKai42/qwerty-learner",
+            "url": "https://github.com/RealKai42/qwerty-learner",
+            "description": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers"
+          }
+        },
+        {
+          "rank": 6,
+          "username": "garrytan",
+          "name": "Garry Tan",
+          "url": "https://github.com/garrytan",
+          "featuredRepo": {
+            "name": "garrytan/gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+          }
+        },
+        {
+          "rank": 7,
+          "username": "koala73",
+          "name": "Elie Habib",
+          "url": "https://github.com/koala73",
+          "featuredRepo": {
+            "name": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+          }
+        },
+        {
+          "rank": 8,
+          "username": "elie222",
+          "name": "Elie Steinbock",
+          "url": "https://github.com/elie222",
+          "featuredRepo": {
+            "name": "elie222/rakazo",
+            "url": "https://github.com/elie222/rakazo",
+            "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+          }
+        },
+        {
+          "rank": 9,
+          "username": "MrLesk",
+          "name": "Alex Gavrilescu",
+          "url": "https://github.com/MrLesk",
+          "featuredRepo": {
+            "name": "MrLesk/Backlog.md",
+            "url": "https://github.com/MrLesk/Backlog.md",
+            "description": "Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem"
+          }
+        },
+        {
+          "rank": 10,
+          "username": "perminder-klair",
+          "name": "Parminder Klair",
+          "url": "https://github.com/perminder-klair",
+          "featuredRepo": {
+            "name": "perminder-klair/subwave",
+            "url": "https://github.com/perminder-klair/subwave",
+            "description": "Personal internet radio: Agentic AI DJ"
+          }
+        },
+        {
+          "rank": 11,
+          "username": "AmethystLiang",
+          "name": "Jinjing",
+          "url": "https://github.com/AmethystLiang",
+          "featuredRepo": {
+            "name": "AmethystLiang/orca",
+            "url": "https://github.com/AmethystLiang/orca",
+            "description": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Avail…"
+          }
+        },
+        {
+          "rank": 12,
+          "username": "evereq",
+          "name": "Ruslan Konviser",
+          "url": "https://github.com/evereq",
+          "featuredRepo": {
+            "name": "evereq/gauzy",
+            "url": "https://github.com/evereq/gauzy",
+            "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co"
+          }
+        },
+        {
+          "rank": 13,
+          "username": "backnotprop",
+          "name": "Michael Ramos",
+          "url": "https://github.com/backnotprop",
+          "featuredRepo": {
+            "name": "backnotprop/plannotator",
+            "url": "https://github.com/backnotprop/plannotator",
+            "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send…"
+          }
+        },
+        {
+          "rank": 14,
+          "username": "haelyra",
+          "name": "haelyra",
+          "url": "https://github.com/haelyra",
+          "featuredRepo": {
+            "name": "haelyra/Kairos-IDE",
+            "url": "https://github.com/haelyra/Kairos-IDE",
+            "description": "A context engine for coding agents. Kairos saves the decisions, rules and preferences you give one agent, then briefs the next with what …"
+          }
+        },
+        {
+          "rank": 15,
+          "username": "philschmid",
+          "name": "Philipp Schmid",
+          "url": "https://github.com/philschmid",
+          "featuredRepo": {
+            "name": "philschmid/mcp-cli",
+            "url": "https://github.com/philschmid/mcp-cli",
+            "description": "Lighweight CLI to interact with MCP servers"
+          }
+        },
+        {
+          "rank": 16,
+          "username": "leecalcote",
+          "name": "Lee Calcote",
+          "url": "https://github.com/leecalcote",
+          "featuredRepo": {
+            "name": "leecalcote/infinitary-apps",
+            "url": "https://github.com/leecalcote/infinitary-apps",
+            "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion."
+          }
+        },
+        {
+          "rank": 17,
+          "username": "Hao0321",
+          "name": "Hao0321",
+          "url": "https://github.com/Hao0321",
+          "featuredRepo": {
+            "name": "Hao0321/Editkin",
+            "url": "https://github.com/Hao0321/Editkin",
+            "description": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands"
+          }
+        },
+        {
+          "rank": 18,
+          "username": "sx4im",
+          "name": "Saim Shafique",
+          "url": "https://github.com/sx4im",
+          "featuredRepo": {
+            "name": "sx4im/programming-books-pdf",
+            "url": "https://github.com/sx4im/programming-books-pdf",
+            "description": "Curated programming books for 32 languages, beginner to advanced. Searchable library for Python, JavaScript, Rust, Go, and more."
+          }
+        },
+        {
+          "rank": 19,
+          "username": "kommander",
+          "name": "Sebastian",
+          "url": "https://github.com/kommander",
+          "featuredRepo": {
+            "name": "kommander/oc-plugin-vault-tec",
+            "url": "https://github.com/kommander/oc-plugin-vault-tec",
+            "description": "A RobCo terminal personality that rewires your coding agent into a cheerful Vault-Tec Overseer -- bugs are containment breaches, deploys …"
+          }
+        },
+        {
+          "rank": 20,
+          "username": "dsfaccini",
+          "name": "David SF",
+          "url": "https://github.com/dsfaccini",
+          "featuredRepo": {
+            "name": "dsfaccini/scro",
+            "url": "https://github.com/dsfaccini/scro",
+            "description": "scro is a self-hosted credential broker for AI coding agents: they use your keys without holding them, and risky actions wait for a passk…"
+          }
+        },
+        {
+          "rank": 21,
+          "username": "daniel-lxs",
+          "name": "Daniel",
+          "url": "https://github.com/daniel-lxs",
+          "featuredRepo": null
+        },
+        {
+          "rank": 22,
+          "username": "tobi",
+          "name": "Tobias Lütke",
+          "url": "https://github.com/tobi",
+          "featuredRepo": {
+            "name": "tobi/qmd",
+            "url": "https://github.com/tobi/qmd",
+            "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local"
+          }
+        },
+        {
+          "rank": 23,
+          "username": "lidge-jun",
+          "name": "JUN",
+          "url": "https://github.com/lidge-jun",
+          "featuredRepo": {
+            "name": "lidge-jun/opencodex",
+            "url": "https://github.com/lidge-jun/opencodex",
+            "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK,…"
+          }
+        },
+        {
+          "rank": 24,
+          "username": "cv",
+          "name": "Carlos Villela",
+          "url": "https://github.com/cv",
+          "featuredRepo": {
+            "name": "cv/pit",
+            "url": "https://github.com/cv/pit",
+            "description": "Give Pi one typed tool instead of a toolbox."
+          }
+        },
+        {
+          "rank": 25,
+          "username": "777genius",
+          "name": "iliya",
+          "url": "https://github.com/777genius",
+          "featuredRepo": {
+            "name": "777genius/agent-teams-ai",
+            "url": "https://github.com/777genius/agent-teams-ai",
+            "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Ask your leads for results. Fre…"
+          }
+        }
+      ]
+    }
+  ],
+  "best": [
+    {
+      "kind": "developer",
+      "key": "elie222",
+      "url": "https://github.com/elie222",
+      "bestRank": 8,
+      "scrapedAt": "2027-01-02T06:38:56.502Z",
+      "starsToday": null,
+      "featuredRepo": "elie222/rakazo"
+    }
+  ]
+}
